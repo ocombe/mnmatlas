@@ -84,12 +84,18 @@
  ],
  "between": {
   "exit-great-cavern-sea": {
-   "exit-ail-vorith": 854
+   "exit-ail-vorith": 854,
+   "community-1989": 1073
   },
   "exit-ail-vorith": {
-   "exit-great-cavern-sea": 762
+   "exit-great-cavern-sea": 762,
+   "community-1989": 622
+  },
+  "community-1989": {
+   "exit-great-cavern-sea": 988,
+   "exit-ail-vorith": 622
   }
  },
- "betweenKey": "3932743151-2248772835",
+ "betweenKey": "3744157121-0992703021",
  "unreached": []
 }

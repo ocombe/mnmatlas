@@ -12,5 +12,9 @@
   "shallow-shoals": {
     "npc-a-goods-merchant": "A merchant kind the wiki shares between zones; Zaedin's Landing's goods merchant is on our merchants marker there.",
     "npc-a-used-weapons-dealer": "A merchant kind the wiki shares between zones; Zaedin's Landing's dealer is on our merchants marker there."
+  },
+  "keepers-bight": {
+    "npc-belthakar-dunecaller": "Pinned on Blacktide Bay's Keeper's Bight caves sheet (the orc caves), which this board does not check.",
+    "npc-rarthan-wartide": "Pinned on Blacktide Bay's Keeper's Bight caves sheet (the orc caves), which this board does not check."
   }
 }

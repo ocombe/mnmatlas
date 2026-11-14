@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "date": "2026-11-14",
+   "title": "Blind Midden: both ways in from Ail’Vorith",
+   "text": "The way in from behind the Ail’Vorith waterfall now shows on Blind Midden’s Ground floor: a small cave chamber off the pool room and the winding tunnel that leads to it. The hidden tunnel by Cook Vashuk’s kitchen in the Foreign Quarter leads to the Basement, and both exits now take you to the right place.",
+   "maps": [
+    "blind-midden",
+    "ail-vorith"
+   ]
+  },
+  {
    "date": "2026-11-03",
    "title": "Fallen Pass: the Escapee hill and caves",
    "text": "The Escapee hill is drawn as it stands: a clear edge along its north side, a flat plateau top with a marked step where it meets the ramp, and the high wall west of the lower caves. Underground, the camp under the rock slab and the Escapee campfires are in, the long tunnel shows as the ramp it is, a missing entrance is back, and Elder Luh'Kan sits in his cave. A new sea crossing links the beach south of Fallen Pass with Shaded Dunes.",

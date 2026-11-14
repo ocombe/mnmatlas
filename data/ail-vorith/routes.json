@@ -61,12 +61,18 @@
  ],
  "between": {
   "to-great-cavern-sea": {
-   "community-81": 1393
+   "community-81": 1393,
+   "community-2017": 1169
   },
   "community-81": {
-   "to-great-cavern-sea": 1415
+   "to-great-cavern-sea": 1415,
+   "community-2017": 559
+  },
+  "community-2017": {
+   "to-great-cavern-sea": 1203,
+   "community-81": 556
   }
  },
- "betweenKey": "0057508002-1508295886",
+ "betweenKey": "0615400174-3848750354",
  "unreached": []
 }

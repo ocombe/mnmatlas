@@ -3367,5 +3367,18 @@
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/bubbles",
     "wikiId": "npc-bubbles"
+  },
+  {
+    "id": "community-2017",
+    "community": true,
+    "name": "to Blind Midden",
+    "category": "Exit",
+    "travel": "Exit",
+    "level": "tunnels",
+    "x": 372,
+    "y": 268,
+    "note": "",
+    "toMap": "blind-midden",
+    "toPlace": "exit-ail-vorith"
   }
 ]

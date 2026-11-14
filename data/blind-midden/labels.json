@@ -1,6 +1,6 @@
 {
   "map": "blind-midden",
-  "tileRevision": "v5",
+  "tileRevision": "v6",
   "coordinateZoom": 4,
   "labels": [
     {
@@ -31,10 +31,26 @@
       "arrow": "east",
       "travel": "Exit",
       "toMap": "ail-vorith",
-      "toPlace": "community-81",
+      "toPlace": "community-2017",
       "approximate": true,
       "note": "",
       "community": true
+    },
+    {
+      "id": "community-1989",
+      "community": true,
+      "name": "to Ail’Vorith",
+      "level": "ground",
+      "x": 2282,
+      "y": 2726,
+      "kind": "exit",
+      "priority": 95,
+      "minZoom": 1.5,
+      "arrow": "southwest",
+      "travel": "Exit",
+      "toMap": "ail-vorith",
+      "toPlace": "community-81",
+      "note": ""
     }
   ],
   "trainers": []
