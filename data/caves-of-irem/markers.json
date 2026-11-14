@@ -1386,5 +1386,23 @@
     "x": 1364,
     "y": 5347,
     "category": "Notable NPC"
+  },
+  {
+    "id": "community-2176",
+    "community": true,
+    "name": "Fishing spot",
+    "note": "Able to fish here at 161 skill.",
+    "x": 1437,
+    "y": 4887,
+    "category": "Fishing spot"
+  },
+  {
+    "id": "community-2177",
+    "community": true,
+    "name": "Fishing spot",
+    "note": "",
+    "x": 2317,
+    "y": 4493,
+    "category": "Fishing spot"
   }
 ]

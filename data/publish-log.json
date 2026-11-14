@@ -1,424 +1,5 @@
 [
   {
-    "at": "2026-10-27T08:15:16.692Z",
-    "rows": [
-      {
-        "id": 1327,
-        "payloadHash": "7dc3874e11a4360098cfe5e4ac083fc4f7d1911ef1fee5fa0f370f2c2c558931",
-        "updatedAt": "2026-10-27T07:08:23.368644+00:00",
-        "version": {
-          "map": "glass-flats",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "community-357",
-          "payload": {
-            "from": {
-              "x": 3743,
-              "y": 5429,
-              "name": "Master Tracker Lark (level 45)",
-              "note": "",
-              "wiki": "https://monstersandmemories.wiki/npcs/master-tracker-lark",
-              "wikiId": "npc-master-tracker-lark",
-              "classes": [
-                "Beastmaster"
-              ],
-              "category": "Class trainer"
-            },
-            "name": "Master Tracker Lark (level 45)",
-            "ambush": false,
-            "levels": [
-              45,
-              45
-            ],
-            "classes": null,
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1329,
-        "payloadHash": "3294e272448ab31eacfb00fbbb430c65afb62a4a467092df911688942942eaf4",
-        "updatedAt": "2026-10-27T07:09:17.313243+00:00",
-        "version": {
-          "map": "glass-flats",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "hovarth-ezzadel",
-          "payload": {
-            "to": [
-              3113,
-              4932
-            ],
-            "from": [
-              3256,
-              5074
-            ],
-            "name": "Hovarth Ezzadel"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1330,
-        "payloadHash": "a63f85a0764ceb165ab106caeab418e86c464e416c5b3c9a123ab11088e2d3a6",
-        "updatedAt": "2026-10-27T07:09:27.604351+00:00",
-        "version": {
-          "map": "glass-flats",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "community-358",
-          "payload": {
-            "to": [
-              3092,
-              4903
-            ],
-            "from": [
-              3250,
-              4993
-            ],
-            "name": "Adept Kossco (levels ~51–52)"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1337,
-        "payloadHash": "c871923bf2910d3d3d329533027203daf4c1ee5b3ce1a712edf234e7fbe204c8",
-        "updatedAt": "2026-10-27T07:09:39.076143+00:00",
-        "version": {
-          "map": "glass-flats",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "quartermaster-girault",
-          "payload": {
-            "to": [
-              3303,
-              5376
-            ],
-            "from": [
-              3126,
-              4864
-            ],
-            "name": "Quartermaster Girault"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1338,
-        "payloadHash": "86689fb28bd15ed5055d07694c82a84d06babfa9d7a7cd7261d54dde20579f3c",
-        "updatedAt": "2026-10-27T07:09:45.562619+00:00",
-        "version": {
-          "map": "glass-flats",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "seneschal-kazmer",
-          "payload": {
-            "to": [
-              3297,
-              5360
-            ],
-            "from": [
-              3136,
-              4994
-            ],
-            "name": "Seneschal Kazmer"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1339,
-        "payloadHash": "f34637fbabbcdc0872fbeabc6e1cdcb71f7077888245d61c5b9d214f0c8687c1",
-        "updatedAt": "2026-10-27T07:10:03.772023+00:00",
-        "version": {
-          "map": "glass-flats",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3838,
-            "y": 4877,
-            "name": "War Wizard Leonath",
-            "note": "War Wizard Leonath spawns inside the broken tower on broken tower hill.",
-            "wiki": "https://monstersandmemories.wiki/npcs/war-wizard-leonath",
-            "bounty": "npc-war-wizard-leonath",
-            "wikiId": "npc-war-wizard-leonath",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1340,
-        "payloadHash": "b94188776a61538e72774260019bdeec9f335052afbf46fcdac373892d62b818",
-        "updatedAt": "2026-10-27T07:10:20.19205+00:00",
-        "version": {
-          "map": "glass-flats",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "crystallized-35-39-2",
-          "payload": {
-            "to": [
-              8921,
-              5953
-            ],
-            "from": [
-              7568,
-              4714
-            ],
-            "name": "Crystallized skeletons"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1419,
-        "payloadHash": "902c12854bcae3d3bb50f00beee7962a75aef98d1f5688603bedd1955fbce94d",
-        "updatedAt": "2026-10-27T07:10:37.881195+00:00",
-        "version": {
-          "map": "glass-flats",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "shattershriek",
-          "payload": {
-            "from": {
-              "x": 8086,
-              "y": 4235,
-              "name": "Shattershriek",
-              "note": "At the very back of the crystal caves.",
-              "wiki": "https://monstersandmemories.wiki/npcs/shattershriek",
-              "levels": [
-                35,
-                35
-              ],
-              "wikiId": "npc-shattershriek",
-              "minZoom": 3,
-              "category": "Named mob",
-              "approximate": true
-            },
-            "name": "Shattershriek",
-            "note": "At the very back of the crystal caves. Shard bat place holder. 10 minute respawn."
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1427,
-        "payloadHash": "224d4c93d1ecc2c2f7ff5e45d3794c7c73284515ee7a41fd1260b470b1e5494c",
-        "updatedAt": "2026-10-27T07:10:44.576628+00:00",
-        "version": {
-          "map": "glass-flats",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3283,
-            "y": 4920,
-            "name": "Captain Brey",
-            "note": "Ground floor of the tower",
-            "wiki": "https://monstersandmemories.wiki/npcs/captain-brey",
-            "bounty": "npc-captain-brey",
-            "wikiId": "npc-captain-brey",
-            "category": "Quest NPC"
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1497,
-        "payloadHash": "98fa407b380998acbf49b23babe11060f5afcdc999830ef70c59ca3e557a5fa0",
-        "updatedAt": "2026-10-27T07:10:55.16105+00:00",
-        "version": {
-          "map": "grain-cellar",
-          "level": "cellar",
-          "kind": "move-marker",
-          "target_id": "a-sneaky-rat",
-          "payload": {
-            "to": [
-              2444,
-              1488
-            ],
-            "from": [
-              2444,
-              1488
-            ],
-            "name": "A sneaky rat",
-            "approximate": false
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1508,
-        "payloadHash": "f44943a6ca39cdc9e20fc3b104ddc11c242583839e4e981bfeb6b1d0e7b7f760",
-        "updatedAt": "2026-10-27T07:06:43.703839+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 713,
-            "y": 1691,
-            "name": "Lady Tristanya Thrym",
-            "note": "",
-            "wiki": "https://monstersandmemories.wiki/npcs/lady-tristanya-thrym",
-            "bounty": "npc-lady-tristanya-thrym",
-            "levels": [
-              45,
-              45
-            ],
-            "wikiId": "npc-lady-tristanya-thrym",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1509,
-        "payloadHash": "b9c49b1d376c2d0784ef563d0ffdf4c29a10730fbe25cf39a9b8a86ffdc98d20",
-        "updatedAt": "2026-10-27T07:07:34.940016+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1664,
-            "y": 1295,
-            "name": "Elder Luh'Kan",
-            "note": "At the very top of the mountain inside the cave",
-            "wiki": "https://monstersandmemories.wiki/npcs/elder-luhkan",
-            "bounty": "npc-elder-luhkan",
-            "levels": [
-              39,
-              39
-            ],
-            "wikiId": "npc-elder-luhkan",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1524,
-        "payloadHash": "23da4ee5b71a8b77c461141f99c7cdd290179b43e100c9571dbbeb7436208b0a",
-        "updatedAt": "2026-10-27T07:03:05.903474+00:00",
-        "version": {
-          "map": "ail-vorith",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 6606,
-            "y": 2068,
-            "name": "Wizard Exodus",
-            "note": "Where wizards go when using exodus in this zone",
-            "category": "Respawn point"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1527,
-        "payloadHash": "127ea03144910c1a811cc3293bf501abc71e20e0f31255dc86b029216f992496",
-        "updatedAt": "2026-10-27T07:04:07.333155+00:00",
-        "version": {
-          "map": "blacktide-bay",
-          "level": "floor-1",
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 2063,
-            "y": 518,
-            "name": "Wizard Exodus",
-            "note": "Wizards and their evacuated group members will teleport here.",
-            "level": "floor-1",
-            "category": "Respawn point"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1528,
-        "payloadHash": "0f746b4f13f7de8100c0ab58f8c18938ebf2218c85275d576f7612b0413944e4",
-        "updatedAt": "2026-10-27T07:08:07.489954+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "community-988",
-          "payload": {
-            "from": {
-              "x": 1854,
-              "y": 2910,
-              "name": "Sivah Arjun (level 32)",
-              "note": "Spawns in the 3rd floor area.",
-              "wiki": "https://monstersandmemories.wiki/npcs/sivah-arjun",
-              "levels": [
-                32,
-                32
-              ],
-              "wikiId": "npc-sivah-arjun",
-              "category": "Named mob"
-            },
-            "name": "Sivah Arjun (level 32)",
-            "note": "Spawns on the 1st floor at the camp fire. Adept is the PH."
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1529,
-        "payloadHash": "6a7c87f7fc3c53aa8121afc02a8b349ca6abcf99ce84b30a9f4af45d499f060e",
-        "updatedAt": "2026-10-27T07:03:14.195209+00:00",
-        "version": {
-          "map": "ail-vorith",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "toilmaster-vorith",
-          "payload": {
-            "from": {
-              "x": 5096,
-              "y": 3911,
-              "name": "Toilmaster Vorith",
-              "note": "At the bridge. Starter quest.",
-              "category": "Quest NPC"
-            },
-            "name": "Toilmaster Verith"
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1531,
-        "payloadHash": "dee590efdbf712fa3d5f9272aa676c64d245e7f05fb65e3a33665c5062828d40",
-        "updatedAt": "2026-10-27T07:03:48.254749+00:00",
-        "version": {
-          "map": "blacktide-bay",
-          "level": "floor-1",
-          "kind": "move-marker",
-          "target_id": "ew-lifts-floor-1",
-          "payload": {
-            "to": [
-              2142,
-              489
-            ],
-            "from": [
-              2073,
-              476
-            ],
-            "name": "Lifts - up to the Evershade Weald caves",
-            "approximate": false
-          },
-          "credit": false
-        }
-      }
-    ]
-  },
-  {
     "at": "2026-10-27T10:33:29.176Z",
     "rows": [
       {
@@ -17476,6 +17057,543 @@
             "category": "Notable NPC"
           },
           "credit": false
+        }
+      }
+    ]
+  },
+  {
+    "at": "2026-11-14T21:29:16.705Z",
+    "rows": [
+      {
+        "id": 1989,
+        "payloadHash": "3d63b7274e6105c50a56303efa6037a5bfa4429d8fe1fe6de5759936ac9b771b",
+        "updatedAt": "2026-11-14T18:42:13.11396+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "ground",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2489,
+            "y": 2448,
+            "name": "Blind Midden Entrance",
+            "note": "",
+            "level": "ground",
+            "toMap": "ail-vorith",
+            "travel": "Exit",
+            "category": "Personal",
+            "noteType": "exit"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2017,
+        "payloadHash": "c767722b52fdc678bd1bc20b89435f7b6cd7e4f5a58c8fb92edb1506fbf736c3",
+        "updatedAt": "2026-11-14T18:42:13.121256+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "tunnels",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 372,
+            "y": 268,
+            "name": "to Blind Midden",
+            "note": "",
+            "level": "tunnels",
+            "toMap": "blind-midden",
+            "travel": "Exit",
+            "toPlace": "exit-ail-vorith",
+            "category": "Exit"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2096,
+        "payloadHash": "bd1318ecc21f1dcd2c001076d10803fccbf0aca62cd077db318ffd0d11d1fe65",
+        "updatedAt": "2026-11-14T18:42:13.122214+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "tunnels",
+          "kind": "edit-marker",
+          "target_id": "community-2017",
+          "payload": {
+            "from": {
+              "x": 372,
+              "y": 268,
+              "name": "to Blind Midden",
+              "note": ""
+            },
+            "name": "to Blind Midden"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2176,
+        "payloadHash": "909658e06ce3a8c001040f076c9324349bba3dfb9469f9227acc10759905ade4",
+        "updatedAt": "2026-11-14T19:06:50.787118+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1437,
+            "y": 4887,
+            "name": "Fishing spot",
+            "note": "Able to fish here at 161 skill.",
+            "category": "Fishing spot"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2177,
+        "payloadHash": "10fe95868ebfe58b30e26d12e477753dd085164be0e450def9041a661ca872d7",
+        "updatedAt": "2026-11-14T19:06:50.789008+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2317,
+            "y": 4493,
+            "name": "Fishing spot",
+            "note": "",
+            "category": "Fishing spot"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2178,
+        "payloadHash": "1c9a9b5880cbd6a342e4bf3e56ad26139084b2743ce3b571590a37af019e9ef9",
+        "updatedAt": "2026-11-14T19:06:50.789138+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "tunnels",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 587,
+            "y": 346,
+            "name": "A shady peddler",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-shady-peddler-ailvorith",
+            "level": "tunnels",
+            "vendor": "Shady merchant",
+            "wikiId": "npc-a-shady-peddler-2",
+            "category": "Vendor"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2179,
+        "payloadHash": "97a7230820dcc63b778a5b8cdf6b835540b7cb247dbdf4e06618baee57e3d80b",
+        "updatedAt": "2026-11-14T19:06:50.789255+00:00",
+        "version": {
+          "map": "fallen-pass",
+          "level": "ground",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3441,
+            "y": 1834,
+            "name": "Magistrate Sivash",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/magistrate-sivash",
+            "level": "ground",
+            "bounty": "npc-magistrate-sivash",
+            "wikiId": "npc-magistrate-sivash",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2180,
+        "payloadHash": "e180a0dda768652a516b00b9f7ba31f417f02d5d43bed8ae4187248b7af5c75b",
+        "updatedAt": "2026-11-14T19:06:50.789616+00:00",
+        "version": {
+          "map": "glinting-hollow",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4762,
+            "y": 2407,
+            "name": "Gazer",
+            "note": "An evil eye",
+            "wiki": "https://monstersandmemories.wiki/npcs/gazer",
+            "bounty": "npc-gazer",
+            "levels": [
+              47,
+              47
+            ],
+            "wikiId": "npc-gazer",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2181,
+        "payloadHash": "20f2d5ac4a37fb017fd3aeb9d1f45f126935147b1e598fd2c15e63bb0885a553",
+        "updatedAt": "2026-11-14T19:06:50.789751+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "tunnels",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 485,
+            "y": 530,
+            "name": "a rogue instructor",
+            "note": "",
+            "level": "tunnels",
+            "classes": [
+              "Rogue"
+            ],
+            "category": "Class trainer"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2182,
+        "payloadHash": "b5d43b052ad7609f18467ad50d90c8af481ebc8f0e3aa87eda6ef5dfc832c4f0",
+        "updatedAt": "2026-11-14T19:06:50.789868+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "tunnels",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 350,
+            "y": 465,
+            "name": "a shadowknight instructor",
+            "note": "a shadowknight instructor with spells",
+            "level": "tunnels",
+            "classes": [
+              "Shadow Knight"
+            ],
+            "category": "Class trainer"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2183,
+        "payloadHash": "344d4c4447fec0ef34a9558271263714251a29d1fe5463b420237663bdc10447",
+        "updatedAt": "2026-11-14T19:06:50.790668+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "tunnels",
+          "kind": "move-marker",
+          "target_id": "cook-vashuk",
+          "payload": {
+            "to": [
+              490,
+              219
+            ],
+            "from": [
+              456,
+              205
+            ],
+            "name": "Cook Vashuk",
+            "approximate": false
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2184,
+        "payloadHash": "e736c855790d99dd7ee948d581cf8c4a21791de2ba787f17e62b512b2eae4717",
+        "updatedAt": "2026-11-14T19:06:50.791327+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "tunnels",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 451,
+            "y": 259,
+            "name": "False wall to tunnels from kitchen",
+            "note": "When standing in the kitchen, there is a false wall at this location. From the tunnels, there is no false wall, and you can see into the kitchen.",
+            "level": "tunnels",
+            "category": "Secret"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2185,
+        "payloadHash": "c53aa62352ea96f0ea6d7dc0fc194922e9bde0786097ae5842d24afb72b7dd9f",
+        "updatedAt": "2026-11-14T19:06:50.791469+00:00",
+        "version": {
+          "map": "great-cavern-sea",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "community-1392",
+          "payload": {
+            "to": [
+              2426,
+              6196
+            ],
+            "from": [
+              2782,
+              6192
+            ],
+            "name": "Foreman Vikkit",
+            "approximate": false
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2186,
+        "payloadHash": "68fd72f5d41bcce06552966eef2e2c6736e35d446b079785496f690add16f9eb",
+        "updatedAt": "2026-11-14T19:06:50.792823+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "tunnels",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 357,
+            "y": 419,
+            "name": "a poison maker",
+            "note": "a poison maker vendor",
+            "level": "tunnels",
+            "vendor": "Poison maker",
+            "category": "Vendor"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2187,
+        "payloadHash": "10c2638f86ede7b9bc7f233c2e22670402944e9c76e605085893f23de720fd15",
+        "updatedAt": "2026-11-14T19:06:50.793139+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4697,
+            "y": 6864,
+            "name": "A hired thug",
+            "note": "30-90 copper a kill",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-hired-thug",
+            "bounty": "npc-a-hired-thug",
+            "wikiId": "npc-a-hired-thug",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2190,
+        "payloadHash": "641a41670e741a693b431b15e79a5a2b16a0142a7efddb10246c77892bdc8220",
+        "updatedAt": "2026-11-14T19:06:50.793345+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 5527,
+            "y": 3090,
+            "name": "A cave myconid",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-cave-myconid",
+            "level": "city",
+            "bounty": "npc-a-cave-myconid",
+            "wikiId": "npc-a-cave-myconid",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2192,
+        "payloadHash": "cc8e1bfe4b98038ea205acf1e4ad86fc48bceee21f98b11065ea51b147adc9e5",
+        "updatedAt": "2026-11-14T19:06:50.793696+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3465,
+            "y": 3707,
+            "name": "A separated skull",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-separated-skull",
+            "level": "city",
+            "bounty": "npc-a-separated-skull",
+            "wikiId": "npc-a-separated-skull",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2193,
+        "payloadHash": "b72d2a58685bad37e25f11b392bb8ac4c4ee5638c7f1f0709b8975cd2f1c08af",
+        "updatedAt": "2026-11-14T19:06:50.794616+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3434,
+            "y": 3715,
+            "name": "A spectral remnant",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-spectral-remnant",
+            "level": "city",
+            "bounty": "npc-a-spectral-remnant",
+            "wikiId": "npc-a-spectral-remnant",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2194,
+        "payloadHash": "a4dae22904025cf65c36dadbb7912b6cf407898fd9cdd01439d361ed4512b663",
+        "updatedAt": "2026-11-14T19:06:50.795502+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2675,
+            "y": 5173,
+            "name": "Nibrek Bitterleaf",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/nibrek-bitterleaf",
+            "level": "lower",
+            "bounty": "npc-nibrek-bitterleaf",
+            "wikiId": "npc-nibrek-bitterleaf",
+            "category": "Vendor",
+            "priority": true
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2195,
+        "payloadHash": "1ee1cbed18e55a646afe8398af869f6765e0ac314c047e02383a762c6d04254e",
+        "updatedAt": "2026-11-14T19:06:50.795799+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1756,
+            "y": 2121,
+            "name": "A Deepgulp warrior",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-deepgulp-warrior",
+            "level": "city",
+            "bounty": "npc-1790076502237-wipid",
+            "wikiId": "npc-1790076502237-wipid",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2197,
+        "payloadHash": "de312e81ade100745fcc1163f09b0afd538e94a63c781d741492354355a54bd0",
+        "updatedAt": "2026-11-14T19:06:50.796113+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1138,
+            "y": 3729,
+            "mobs": [
+              {
+                "name": "A withered rootkeeper",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-withered-rootkeeper",
+                "wikiId": "npc-a-withered-rootkeeper"
+              },
+              {
+                "name": "A blighted warden",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-blighted-warden",
+                "wikiId": "npc-a-blighted-warden"
+              },
+              {
+                "name": "a desiccated dryad",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-desiccated-dryad",
+                "wikiId": "npc-a-desiccated-dryad"
+              }
+            ],
+            "name": "Dryads",
+            "note": "",
+            "level": "level-1",
+            "levels": [
+              36,
+              39
+            ],
+            "category": "Mob camp"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2198,
+        "payloadHash": "f35e797ac0d1576da4d22d3fa883f8785f9e0b0753771363e61da9fe6fbcb5cf",
+        "updatedAt": "2026-11-14T19:06:50.797577+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3707,
+            "y": 3572,
+            "mobs": [
+              {
+                "name": "A broken acolyte",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-broken-acolyte",
+                "wikiId": "npc-a-broken-acolyte"
+              },
+              {
+                "name": "A withered corpse",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-withered-corpse",
+                "wikiId": "npc-a-withered-corpse"
+              },
+              {
+                "name": "a thirsting feeder",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-thirsting-feeder",
+                "wikiId": "npc-a-thirsting-feeder"
+              }
+            ],
+            "name": "Skeletons",
+            "note": "",
+            "level": "level-1",
+            "levels": [
+              36,
+              38
+            ],
+            "category": "Mob camp"
+          },
+          "credit": true
         }
       }
     ]

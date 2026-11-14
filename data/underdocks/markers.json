@@ -2023,5 +2023,17 @@
     "level": "lower",
     "category": "Tradeskill",
     "trade": "Carpentry / Woodworking"
+  },
+  {
+    "id": "community-2194",
+    "community": true,
+    "name": "Nibrek Bitterleaf",
+    "note": "",
+    "x": 2675,
+    "y": 5173,
+    "level": "lower",
+    "category": "Vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/nibrek-bitterleaf",
+    "wikiId": "npc-nibrek-bitterleaf"
   }
 ]

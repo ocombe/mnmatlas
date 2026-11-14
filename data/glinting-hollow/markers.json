@@ -54,5 +54,20 @@
       45,
       45
     ]
+  },
+  {
+    "id": "community-2180",
+    "community": true,
+    "name": "Gazer",
+    "note": "An evil eye",
+    "x": 4762,
+    "y": 2407,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/gazer",
+    "wikiId": "npc-gazer",
+    "levels": [
+      47,
+      47
+    ]
   }
 ]

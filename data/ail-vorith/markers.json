@@ -346,11 +346,12 @@
     "id": "cook-vashuk",
     "name": "Cook Vashuk",
     "category": "Tradeskill",
-    "x": 456,
-    "y": 205,
+    "x": 490,
+    "y": 219,
     "note": "Downstairs; follow the stairs down.",
     "level": "tunnels",
-    "approximate": true
+    "approximate": false,
+    "community": true
   },
   {
     "id": "nyxia-ak-kin",
@@ -3380,5 +3381,113 @@
     "note": "",
     "toMap": "blind-midden",
     "toPlace": "exit-ail-vorith"
+  },
+  {
+    "id": "community-2178",
+    "community": true,
+    "name": "A shady peddler",
+    "note": "",
+    "x": 587,
+    "y": 346,
+    "level": "tunnels",
+    "category": "Vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-shady-peddler-ailvorith",
+    "wikiId": "npc-a-shady-peddler-2",
+    "vendor": "Shady merchant"
+  },
+  {
+    "id": "community-2181",
+    "community": true,
+    "name": "a rogue instructor",
+    "note": "",
+    "x": 485,
+    "y": 530,
+    "level": "tunnels",
+    "category": "Class trainer",
+    "classes": [
+      "Rogue"
+    ]
+  },
+  {
+    "id": "community-2182",
+    "community": true,
+    "name": "a shadowknight instructor",
+    "note": "a shadowknight instructor with spells",
+    "x": 350,
+    "y": 465,
+    "level": "tunnels",
+    "category": "Class trainer",
+    "classes": [
+      "Shadow Knight"
+    ]
+  },
+  {
+    "id": "community-2184",
+    "community": true,
+    "name": "False wall to tunnels from kitchen",
+    "note": "When standing in the kitchen, there is a false wall at this location. From the tunnels, there is no false wall, and you can see into the kitchen.",
+    "x": 451,
+    "y": 259,
+    "level": "tunnels",
+    "category": "Secret"
+  },
+  {
+    "id": "community-2186",
+    "community": true,
+    "name": "a poison maker",
+    "note": "a poison maker vendor",
+    "x": 357,
+    "y": 419,
+    "level": "tunnels",
+    "category": "Vendor",
+    "vendor": "Poison maker"
+  },
+  {
+    "id": "community-2190",
+    "community": true,
+    "name": "A cave myconid",
+    "note": "",
+    "x": 5527,
+    "y": 3090,
+    "level": "city",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-cave-myconid",
+    "wikiId": "npc-a-cave-myconid"
+  },
+  {
+    "id": "community-2192",
+    "community": true,
+    "name": "A separated skull",
+    "note": "",
+    "x": 3465,
+    "y": 3707,
+    "level": "city",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-separated-skull",
+    "wikiId": "npc-a-separated-skull"
+  },
+  {
+    "id": "community-2193",
+    "community": true,
+    "name": "A spectral remnant",
+    "note": "",
+    "x": 3434,
+    "y": 3715,
+    "level": "city",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-spectral-remnant",
+    "wikiId": "npc-a-spectral-remnant"
+  },
+  {
+    "id": "community-2195",
+    "community": true,
+    "name": "A Deepgulp warrior",
+    "note": "",
+    "x": 1756,
+    "y": 2121,
+    "level": "city",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-deepgulp-warrior",
+    "wikiId": "npc-1790076502237-wipid"
   }
 ]

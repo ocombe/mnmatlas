@@ -540,8 +540,8 @@
   "community": true,
   "name": "Foreman Vikkit",
   "note": "",
-  "x": 2782,
-  "y": 6192,
+  "x": 2426,
+  "y": 6196,
   "category": "Named mob",
   "wiki": "https://monstersandmemories.wiki/npcs/foreman-vikkit",
   "wikiId": "npc-foreman-vikkit",
@@ -550,7 +550,7 @@
    24
   ],
   "ambush": false,
-  "approximate": true
+  "approximate": false
  },
  {
   "id": "community-1393",

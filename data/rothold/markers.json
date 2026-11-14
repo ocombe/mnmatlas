@@ -297,5 +297,67 @@
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/a-destitute-chaplain",
     "wikiId": "npc-a-destitute-chaplain"
+  },
+  {
+    "id": "community-2197",
+    "community": true,
+    "name": "Dryads",
+    "note": "",
+    "x": 1138,
+    "y": 3729,
+    "level": "level-1",
+    "category": "Mob camp",
+    "levels": [
+      36,
+      39
+    ],
+    "mobs": [
+      {
+        "name": "A withered rootkeeper",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-withered-rootkeeper",
+        "wikiId": "npc-a-withered-rootkeeper"
+      },
+      {
+        "name": "A blighted warden",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-blighted-warden",
+        "wikiId": "npc-a-blighted-warden"
+      },
+      {
+        "name": "a desiccated dryad",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-desiccated-dryad",
+        "wikiId": "npc-a-desiccated-dryad"
+      }
+    ]
+  },
+  {
+    "id": "community-2198",
+    "community": true,
+    "name": "Skeletons",
+    "note": "",
+    "x": 3707,
+    "y": 3572,
+    "level": "level-1",
+    "category": "Mob camp",
+    "levels": [
+      36,
+      38
+    ],
+    "mobs": [
+      {
+        "name": "A broken acolyte",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-broken-acolyte",
+        "wikiId": "npc-a-broken-acolyte"
+      },
+      {
+        "name": "A withered corpse",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-withered-corpse",
+        "wikiId": "npc-a-withered-corpse"
+      },
+      {
+        "name": "a thirsting feeder",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-thirsting-feeder",
+        "wikiId": "npc-a-thirsting-feeder"
+      }
+    ]
   }
 ]

@@ -1636,5 +1636,16 @@
   "x": 1724,
   "y": 4405,
   "category": "Quest"
+ },
+ {
+  "id": "community-2187",
+  "community": true,
+  "name": "A hired thug",
+  "note": "30-90 copper a kill",
+  "x": 4697,
+  "y": 6864,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-hired-thug",
+  "wikiId": "npc-a-hired-thug"
  }
 ]

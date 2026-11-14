@@ -2667,5 +2667,17 @@
    41
   ],
   "ambush": false
+ },
+ {
+  "id": "community-2179",
+  "community": true,
+  "name": "Magistrate Sivash",
+  "note": "",
+  "x": 3441,
+  "y": 1834,
+  "level": "ground",
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/magistrate-sivash",
+  "wikiId": "npc-magistrate-sivash"
  }
 ]

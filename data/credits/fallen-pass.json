@@ -684,5 +684,11 @@
       "name": "darkhayn",
       "what": "added"
     }
+  ],
+  "marker:community-2179": [
+    {
+      "name": "moff_lamp",
+      "what": "added"
+    }
   ]
 }
