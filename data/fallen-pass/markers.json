@@ -2638,5 +2638,34 @@
   "y": 404,
   "level": "ground",
   "category": "Respawn point"
+ },
+ {
+  "id": "community-2052",
+  "community": true,
+  "name": "Mirrielle Brom",
+  "note": "",
+  "x": 2856,
+  "y": 1985,
+  "level": "ground",
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/mirrielle-brom",
+  "wikiId": "npc-mirrielle-brom"
+ },
+ {
+  "id": "community-2094",
+  "community": true,
+  "name": "Taskmaster Nor'Tap",
+  "note": "Spawns from any of the taskmasters at the rat camps.",
+  "x": 1054,
+  "y": 2409,
+  "level": "ground",
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/taskmaster-nortap",
+  "wikiId": "npc-taskmaster-nortap",
+  "levels": [
+   41,
+   41
+  ],
+  "ambush": false
  }
 ]

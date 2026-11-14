@@ -333,6 +333,10 @@
     {
       "name": null,
       "what": "edited"
+    },
+    {
+      "name": null,
+      "what": "moved"
     }
   ],
   "marker:community-1469": [
@@ -432,6 +436,12 @@
   "marker:community-1987": [
     {
       "name": "riyujyn",
+      "what": "added"
+    }
+  ],
+  "marker:community-2048": [
+    {
+      "name": "darkhayn",
       "what": "added"
     }
   ]

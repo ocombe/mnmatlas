@@ -666,5 +666,23 @@
       "name": null,
       "what": "moved"
     }
+  ],
+  "label:to-vale-of-zintar#ground": [
+    {
+      "name": "shifty.9724",
+      "what": "moved"
+    }
+  ],
+  "marker:community-2052": [
+    {
+      "name": "moff_lamp",
+      "what": "added"
+    }
+  ],
+  "marker:community-2094": [
+    {
+      "name": "darkhayn",
+      "what": "added"
+    }
   ]
 }

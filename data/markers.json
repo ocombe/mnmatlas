@@ -30,7 +30,10 @@
     "category": "Stable",
     "x": 897,
     "y": 1213,
-    "note": ""
+    "note": "",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-stablemaster",
+    "wikiId": "npc-a-stablemaster",
+    "community": true
   },
   {
     "id": "wiki-6",
@@ -3608,5 +3611,313 @@
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/sir-allan-fortir",
     "wikiId": "npc-sir-allan-fortir"
+  },
+  {
+    "id": "community-2068",
+    "community": true,
+    "name": "Diseased rats and desert bats",
+    "note": "For the catacomb quest.",
+    "x": 1443,
+    "y": 1188,
+    "category": "Mob camp",
+    "levels": [
+      1,
+      1
+    ],
+    "mobs": [
+      {
+        "name": "A diseased rat",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-diseased-rat",
+        "wikiId": "npc-a-diseased-rat"
+      },
+      {
+        "name": "A desert bat",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-desert-bat",
+        "wikiId": "npc-a-desert-bat"
+      }
+    ]
+  },
+  {
+    "id": "community-2074",
+    "community": true,
+    "name": "Fishing pond",
+    "note": "",
+    "x": 1488,
+    "y": 1608,
+    "category": "Fishing spot",
+    "fish": [
+      {
+        "name": "Grouper",
+        "wiki": "https://monstersandmemories.wiki/items/grouper",
+        "wikiId": "item-grouper"
+      },
+      {
+        "name": "Tattered Cloth Boots",
+        "wiki": "https://monstersandmemories.wiki/items/tattered-cloth-boots",
+        "wikiId": "item-tattered-cloth-boots"
+      },
+      {
+        "name": "Whitefish",
+        "wiki": "https://monstersandmemories.wiki/items/whitefish",
+        "wikiId": "item-whitefish"
+      },
+      {
+        "name": "Raw Bay Crab",
+        "wiki": "https://monstersandmemories.wiki/items/raw-bay-crab",
+        "wikiId": "item-raw-bay-crab"
+      },
+      {
+        "name": "Basa",
+        "wiki": "https://monstersandmemories.wiki/items/basa",
+        "wikiId": "item-basa"
+      }
+    ]
+  },
+  {
+    "id": "community-2144",
+    "community": true,
+    "name": "A wizard scribe",
+    "note": "",
+    "x": 2138,
+    "y": 1097,
+    "category": "Vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-wizard-scribe",
+    "wikiId": "npc-a-wizard-scribe",
+    "vendor": "Spell scribe"
+  },
+  {
+    "id": "community-2145",
+    "community": true,
+    "name": "Reza Ilfara",
+    "note": "",
+    "x": 1522,
+    "y": 1702,
+    "category": "Vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/reza-ilfara",
+    "wikiId": "npc-reza-ilfara"
+  },
+  {
+    "id": "community-2146",
+    "community": true,
+    "name": "Petra Gyle",
+    "note": "on top of the wall",
+    "x": 2255,
+    "y": 1026,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/petra-gyle",
+    "wikiId": "npc-petra-gyle"
+  },
+  {
+    "id": "community-2148",
+    "community": true,
+    "name": "Instructor Afzal",
+    "note": "inside the building",
+    "x": 2263,
+    "y": 1018,
+    "category": "Class trainer",
+    "wiki": "https://monstersandmemories.wiki/npcs/instructor-afzal",
+    "wikiId": "npc-instructor-afzal",
+    "classes": [
+      "Enchanter"
+    ]
+  },
+  {
+    "id": "community-2149",
+    "community": true,
+    "name": "Enchanter Haffiz",
+    "note": "",
+    "x": 2231,
+    "y": 980,
+    "category": "Tradeskill",
+    "wiki": "https://monstersandmemories.wiki/npcs/enchanter-haffiz",
+    "wikiId": "npc-enchanter-haffiz",
+    "trade": "(Dis)Enchanting"
+  },
+  {
+    "id": "community-2154",
+    "community": true,
+    "name": "Guard Andreas",
+    "note": "",
+    "x": 899,
+    "y": 1291,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/guard-andreas",
+    "wikiId": "npc-guard-andreas"
+  },
+  {
+    "id": "community-2155",
+    "community": true,
+    "name": "Guard Xavier",
+    "note": "",
+    "x": 901,
+    "y": 1313,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/guard-xavier",
+    "wikiId": "npc-guard-xavier"
+  },
+  {
+    "id": "community-2156",
+    "community": true,
+    "name": "Inquisitor Selpha",
+    "note": "",
+    "x": 2195,
+    "y": 1032,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/inquisitor-selpha",
+    "wikiId": "npc-inquisitor-selpha"
+  },
+  {
+    "id": "community-2157",
+    "community": true,
+    "name": "Registrar Vauquelin",
+    "note": "",
+    "x": 2244,
+    "y": 1021,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/registrar-vauquelin",
+    "wikiId": "npc-registrar-vauquelin"
+  },
+  {
+    "id": "community-2158",
+    "community": true,
+    "name": "Spellbinder Kharash",
+    "note": "",
+    "x": 2264,
+    "y": 967,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/spellbinder-kharash",
+    "wikiId": "npc-spellbinder-kharash"
+  },
+  {
+    "id": "community-2159",
+    "community": true,
+    "name": "Rallin Wizzentrop",
+    "note": "further up the tower, in a \"between\" floor",
+    "x": 2139,
+    "y": 1089,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/rallin-wizzentrop",
+    "wikiId": "npc-rallin-wizzentrop"
+  },
+  {
+    "id": "community-2160",
+    "community": true,
+    "name": "Domas Starseeker",
+    "note": "at the teleport location when moving up the tower",
+    "x": 2134,
+    "y": 1086,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/domas-starseeker",
+    "wikiId": "npc-domas-starseeker"
+  },
+  {
+    "id": "community-2161",
+    "community": true,
+    "name": "Jabir Il-hamar",
+    "note": "on the balcony next to the teleporter, almost at the top of the tower",
+    "x": 2130,
+    "y": 1091,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/jabir-il-hamar",
+    "wikiId": "npc-jabir-il-hamar"
+  },
+  {
+    "id": "community-2162",
+    "community": true,
+    "name": "Olvin Viscus",
+    "note": "",
+    "x": 2136,
+    "y": 1096,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/olvin-viscus",
+    "wikiId": "npc-olvin-viscus"
+  },
+  {
+    "id": "community-2163",
+    "community": true,
+    "name": "Veygan Antorious",
+    "note": "",
+    "x": 2143,
+    "y": 1093,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/veygan-antorious",
+    "wikiId": "npc-veygan-antorious"
+  },
+  {
+    "id": "community-2164",
+    "community": true,
+    "name": "Tralin",
+    "note": "",
+    "x": 1560,
+    "y": 1551,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/tralin",
+    "wikiId": "npc-tralin"
+  },
+  {
+    "id": "community-2166",
+    "community": true,
+    "name": "Ringmaster Vorn",
+    "note": "Access to the underground through the Claw Compound (building with the yellow banners and Claw Enforcers).\nTo gain access, one needs to loot a \"Gilded Claw Compound Key\"\n\nhttps://monstersandmemories.wiki/items/gilded-claw-compound-key",
+    "x": 1191,
+    "y": 1591,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/ringmaster-vorn",
+    "wikiId": "npc-ringmaster-vorn"
+  },
+  {
+    "id": "community-2168",
+    "community": true,
+    "name": "Ripper",
+    "note": "sitting in the water, having a bath",
+    "x": 781,
+    "y": 1949,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/ripper",
+    "wikiId": "npc-ripper"
+  },
+  {
+    "id": "community-2169",
+    "community": true,
+    "name": "Assistant Researcher Nimvari",
+    "note": "",
+    "x": 592,
+    "y": 1126,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/assistant-researcher-nimvari",
+    "wikiId": "npc-assistant-researcher-nimvari"
+  },
+  {
+    "id": "community-2170",
+    "community": true,
+    "name": "A priest of The Matswar",
+    "note": "Hall of Hallowed Bones, in the Necropolis",
+    "x": 1261,
+    "y": 900,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-priest-of-the-matswar",
+    "wikiId": "npc-a-priest-of-the-matswar"
+  },
+  {
+    "id": "community-2171",
+    "community": true,
+    "name": "Guard Adnan",
+    "note": "",
+    "x": 902,
+    "y": 1470,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/guard-adnan",
+    "wikiId": "npc-guard-adnan"
+  },
+  {
+    "id": "community-2172",
+    "community": true,
+    "name": "Guard Amir",
+    "note": "",
+    "x": 901,
+    "y": 1445,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/guard-amir",
+    "wikiId": "npc-guard-amir"
   }
 ]

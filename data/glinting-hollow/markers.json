@@ -39,5 +39,20 @@
       41,
       41
     ]
+  },
+  {
+    "id": "community-2122",
+    "community": true,
+    "name": "Hrask",
+    "note": "",
+    "x": 745,
+    "y": 2053,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/hrask",
+    "wikiId": "npc-hrask",
+    "levels": [
+      45,
+      45
+    ]
   }
 ]

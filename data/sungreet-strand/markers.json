@@ -760,7 +760,11 @@
   "x": 4490,
   "y": 7881,
   "wiki": "https://monstersandmemories.wiki/npcs/zahkir-dunewake",
-  "wikiId": "npc-zahkir-dunewake"
+  "wikiId": "npc-zahkir-dunewake",
+  "levels": [
+   7,
+   7
+  ]
  },
  {
   "id": "community-319",
@@ -1124,9 +1128,9 @@
   "id": "community-1438",
   "community": true,
   "name": "Palm Spiders",
-  "note": "Weavers can root, Creepers are in stealth.",
-  "x": 2596,
-  "y": 2857,
+  "note": "Weavers can root, Creepers are in stealth. They patrol throughout these woods.",
+  "x": 2777,
+  "y": 3153,
   "category": "Mob camp",
   "levels": [
    21,
@@ -1148,7 +1152,113 @@
     "wiki": "https://monstersandmemories.wiki/npcs/a-palm-creeper",
     "wikiId": "npc-a-palm-creeper"
    }
-  ]
+  ],
+  "shape": {
+   "form": "outline",
+   "kind": "area",
+   "points": [
+    [
+     2741,
+     2895
+    ],
+    [
+     2819,
+     2904
+    ],
+    [
+     2822,
+     2826
+    ],
+    [
+     2912,
+     2904
+    ],
+    [
+     2998,
+     2973
+    ],
+    [
+     3050,
+     3080
+    ],
+    [
+     3014,
+     3177
+    ],
+    [
+     2989,
+     3249
+    ],
+    [
+     2967,
+     3335
+    ],
+    [
+     2954,
+     3372
+    ],
+    [
+     2874,
+     3417
+    ],
+    [
+     2796,
+     3444
+    ],
+    [
+     2742,
+     3480
+    ],
+    [
+     2666,
+     3456
+    ],
+    [
+     2567,
+     3354
+    ],
+    [
+     2507,
+     3263
+    ],
+    [
+     2623,
+     3224
+    ],
+    [
+     2620,
+     3163
+    ],
+    [
+     2651,
+     3100
+    ],
+    [
+     2590,
+     3092
+    ],
+    [
+     2518,
+     3092
+    ],
+    [
+     2488,
+     3042
+    ],
+    [
+     2562,
+     2965
+    ],
+    [
+     2587,
+     2890
+    ],
+    [
+     2648,
+     2866
+    ]
+   ]
+  }
  },
  {
   "id": "community-1540",
@@ -1491,5 +1601,40 @@
    15,
    18
   ]
+ },
+ {
+  "id": "community-2077",
+  "community": true,
+  "name": "Fisher Mardan",
+  "note": "",
+  "x": 4832,
+  "y": 5862,
+  "category": "Vendor",
+  "wiki": "https://monstersandmemories.wiki/npcs/fisher-mardan",
+  "wikiId": "npc-fisher-mardan"
+ },
+ {
+  "id": "community-2093",
+  "community": true,
+  "name": "Nizar al-Harith",
+  "note": "Spawned at night in this location in place of \"a ghost\".  Between the 2 broken walls.",
+  "x": 3833,
+  "y": 6364,
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/nizar-al-harith",
+  "wikiId": "npc-nizar-al-harith",
+  "levels": [
+   15,
+   15
+  ]
+ },
+ {
+  "id": "community-2123",
+  "community": true,
+  "name": "Obelisk: Rite of Fortitude",
+  "note": "The Rites of the Wyrmsbane: Aspirant's Pilgrimage, location 1. Cloth Wyrmsbane armor quest.",
+  "x": 1724,
+  "y": 4405,
+  "category": "Quest"
  }
 ]

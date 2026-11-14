@@ -11,6 +11,10 @@
     {
       "name": null,
       "what": "edited"
+    },
+    {
+      "name": "moff_lamp",
+      "what": "edited"
     }
   ],
   "marker:toilmistress-rallvessa": [
@@ -1221,6 +1225,10 @@
     {
       "name": "msisepleld",
       "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
     }
   ],
   "marker:community-1680": [
@@ -1292,6 +1300,12 @@
   "marker:community-1837": [
     {
       "name": "weagleone",
+      "what": "added"
+    }
+  ],
+  "marker:community-2060": [
+    {
+      "name": null,
       "what": "added"
     }
   ]

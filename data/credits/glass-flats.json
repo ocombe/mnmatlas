@@ -159,6 +159,10 @@
     {
       "name": "lmaoboat",
       "what": "added"
+    },
+    {
+      "name": "niceassbroham",
+      "what": "moved"
     }
   ],
   "marker:community-1740": [
@@ -201,6 +205,22 @@
     {
       "name": "xatmakin",
       "what": "added"
+    }
+  ],
+  "marker:community-2091": [
+    {
+      "name": "summer2327",
+      "what": "added"
+    }
+  ],
+  "marker:tarakhan": [
+    {
+      "name": "darkhayn",
+      "what": "moved"
+    },
+    {
+      "name": null,
+      "what": "moved"
     }
   ]
 }

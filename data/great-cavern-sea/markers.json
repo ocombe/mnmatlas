@@ -621,8 +621,8 @@
   "community": true,
   "name": "Elder Cavrisse",
   "note": "Spawns on the top corner PH is the middle mob",
-  "x": 5136,
-  "y": 8115,
+  "x": 5107,
+  "y": 8058,
   "category": "Named mob",
   "wiki": "https://monstersandmemories.wiki/npcs/elder-cavrisse",
   "wikiId": "npc-elder-cavrisse",
@@ -843,5 +843,16 @@
     ]
    ]
   }
+ },
+ {
+  "id": "community-2048",
+  "community": true,
+  "name": "Sereth Vael'xirith",
+  "note": "",
+  "x": 5197,
+  "y": 4467,
+  "category": "Quest NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/sereth-vaelxirith",
+  "wikiId": "npc-sereth-vael-xirith"
  }
 ]

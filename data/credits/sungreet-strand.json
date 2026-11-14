@@ -123,6 +123,10 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:undead-11-15-1": [
@@ -309,6 +313,10 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": ".anduri",
+      "what": "reshaped"
     }
   ],
   "marker:community-1540": [
@@ -374,6 +382,30 @@
   "marker:community-2020": [
     {
       "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2077": [
+    {
+      "name": "soygen",
+      "what": "added"
+    }
+  ],
+  "marker:community-2093": [
+    {
+      "name": "griffimus",
+      "what": "added"
+    }
+  ],
+  "label:druids": [
+    {
+      "name": ".anduri",
+      "what": "moved"
+    }
+  ],
+  "marker:community-2123": [
+    {
+      "name": "toastsniffer187",
       "what": "added"
     }
   ]

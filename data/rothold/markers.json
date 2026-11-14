@@ -208,5 +208,94 @@
     "travel": "Stairs",
     "toLevel": "level-3",
     "direction": "down"
+  },
+  {
+    "id": "community-2045",
+    "community": true,
+    "name": "Skeletons",
+    "note": "Sets of two-pull skeletons along this section.",
+    "x": 4835,
+    "y": 1586,
+    "level": "level-1",
+    "category": "Mob camp",
+    "levels": [
+      36,
+      38
+    ]
+  },
+  {
+    "id": "community-2051",
+    "community": true,
+    "name": "Prince Ademaar Reims",
+    "note": "multiple spawn points in and around crypt, phs include a Favored Aspirant in the large central room, rake in the statue room.",
+    "x": 4152,
+    "y": 1348,
+    "level": "level-4",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/prince-ademaar-reims",
+    "wikiId": "npc-prince-ademaar-reims"
+  },
+  {
+    "id": "community-2055",
+    "community": true,
+    "name": "Watcher Terial",
+    "note": "",
+    "x": 4866,
+    "y": 1011,
+    "level": "level-1",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/watcher-terial",
+    "wikiId": "npc-watcher-terial"
+  },
+  {
+    "id": "community-2062",
+    "community": true,
+    "name": "Lady Isolde",
+    "note": "",
+    "x": 4464,
+    "y": 1147,
+    "level": "level-4",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/lady-isolde",
+    "wikiId": "npc-lady-isolde"
+  },
+  {
+    "id": "community-2098",
+    "community": true,
+    "name": "Thalric Torxid",
+    "note": "dark elf amongst the Ail'trist conspirators.  Spawns next to a tent and the table that gives a MUD message when /look is used.",
+    "x": 4374,
+    "y": 1571,
+    "level": "level-1",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/thalric-torxid",
+    "wikiId": "npc-thalric-torxid"
+  },
+  {
+    "id": "community-2115",
+    "community": true,
+    "name": "Barkmother Aelindra",
+    "note": "Common: Sleek Mail Leggings\nAC 30 STR 5 HP 25\nBRD, CLR FTR INQ PAL RNG ROG SHD SHM",
+    "x": 1132,
+    "y": 4011,
+    "level": "level-1",
+    "category": "Named mob",
+    "levels": [
+      41,
+      41
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2135",
+    "community": true,
+    "name": "A destitute chaplain",
+    "note": "named that drops loot",
+    "x": 4349,
+    "y": 1704,
+    "level": "level-2",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-destitute-chaplain",
+    "wikiId": "npc-a-destitute-chaplain"
   }
 ]

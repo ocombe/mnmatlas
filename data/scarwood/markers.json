@@ -230,8 +230,8 @@
   "y": 4577,
   "category": "Mob camp",
   "levels": [
-   32,
-   34
+   29,
+   31
   ],
   "mobs": [
    {
@@ -269,8 +269,8 @@
   "community": true,
   "name": "Ail'trist Cavern Sentries",
   "note": "Ail'trist sentries, clerics etc... If you are a deep elf with high enough reputation they are not KoS, to most others they will be KoS. You lose all Ail'Vorith factions if you kill them.",
-  "x": 9509,
-  "y": 3079,
+  "x": 8571,
+  "y": 5881,
   "category": "Mob camp",
   "levels": [
    38,
@@ -282,8 +282,8 @@
    "kind": "area",
    "points": [
     [
-     9509,
-     3079
+     8571,
+     5881
     ]
    ]
   }
@@ -293,8 +293,8 @@
   "community": true,
   "name": "Vaslir Kareth",
   "note": "Has 2 cave entries. Sits in the deepest room of the right one.",
-  "x": 9590,
-  "y": 3146,
+  "x": 8516,
+  "y": 5974,
   "category": "Named mob",
   "levels": [
    45,
@@ -387,6 +387,27 @@
     "name": "a black drake",
     "wiki": "https://monstersandmemories.wiki/npcs/a-black-drake",
     "wikiId": "npc-a-black-drake"
+   }
+  ]
+ },
+ {
+  "id": "community-2106",
+  "community": true,
+  "name": "Ruins fishing spot",
+  "note": "",
+  "x": 3403,
+  "y": 5358,
+  "category": "Fishing spot",
+  "fish": [
+   {
+    "name": "Jumping Damselfish",
+    "wiki": "https://monstersandmemories.wiki/items/jumping-damselfish",
+    "wikiId": "item-jumping-damselfish"
+   },
+   {
+    "name": "Mossveil Catfish",
+    "wiki": "https://monstersandmemories.wiki/items/mossveil-catfish",
+    "wikiId": "item-mossveil-catfish"
    }
   ]
  }

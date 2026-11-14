@@ -919,5 +919,44 @@
   "category": "Notable NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/gravetooth",
   "wikiId": "npc-gravetooth"
+ },
+ {
+  "id": "community-2139",
+  "community": true,
+  "name": "Timberwolf exchange",
+  "note": "Bank",
+  "x": 2949,
+  "y": 2931,
+  "category": "Bank"
+ },
+ {
+  "id": "community-2140",
+  "community": true,
+  "name": "Sigil and Spark",
+  "note": "",
+  "x": 3037,
+  "y": 2880,
+  "category": "Tradeskill",
+  "trade": "(Dis)Enchanting"
+ },
+ {
+  "id": "community-2141",
+  "community": true,
+  "name": "The Polished Pebble",
+  "note": "",
+  "x": 3053,
+  "y": 2801,
+  "category": "Tradeskill",
+  "trade": "Jewelcrafting"
+ },
+ {
+  "id": "community-2142",
+  "community": true,
+  "name": "Penshaw Infirmary",
+  "note": "Survivalist and Bind wound merchants",
+  "x": 3059,
+  "y": 2648,
+  "category": "Tradeskill",
+  "trade": "Survival"
  }
 ]

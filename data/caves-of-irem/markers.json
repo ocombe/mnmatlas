@@ -411,8 +411,8 @@
     "name": "Baron Xio",
     "category": "Named mob",
     "note": "Cave of 1000 Eyes, on one of the three square-framed platforms.",
-    "x": 6098,
-    "y": 3317,
+    "x": 5015,
+    "y": 3268,
     "approximate": false,
     "wiki": "https://monstersandmemories.wiki/npcs/baron-xio",
     "wikiId": "npc-baron-xio",
@@ -423,8 +423,8 @@
     "name": "Baroness Qi",
     "category": "Named mob",
     "note": "Cave of 1000 Eyes, on one of the three square-framed platforms.",
-    "x": 5017,
-    "y": 3259,
+    "x": 6102,
+    "y": 3335,
     "approximate": false,
     "wiki": "https://monstersandmemories.wiki/npcs/baroness-qi",
     "wikiId": "npc-baroness-qi",
@@ -442,7 +442,9 @@
       23,
       23
     ],
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/grukk-tal-the-ravener",
+    "wikiId": "npc-grukk-tal-the-ravener"
   },
   {
     "id": "community-1422",
@@ -1214,7 +1216,7 @@
     "id": "community-1952",
     "community": true,
     "name": "Ashlight",
-    "note": "roamer?",
+    "note": "Placeholder appears to be the Ghouls/Ratkin on the first Pyramid/Ziggaraut up the ramp from the lower area.",
     "x": 1509,
     "y": 1422,
     "category": "Named mob",
@@ -1284,5 +1286,105 @@
     "wiki": "https://monstersandmemories.wiki/npcs/hullbreaker-gort",
     "wikiId": "npc-hullbreaker-gort",
     "ambush": false
+  },
+  {
+    "id": "community-2040",
+    "community": true,
+    "name": "Riftjaw Dess",
+    "note": "invis roamer",
+    "x": 3547,
+    "y": 6404,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/riftjaw-dess",
+    "wikiId": "npc-riftjaw-dess",
+    "ambush": false
+  },
+  {
+    "id": "community-2050",
+    "community": true,
+    "name": "Freshet Keeper",
+    "note": "",
+    "x": 3035,
+    "y": 3597,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/freshet-keeper",
+    "wikiId": "npc-freshet-keeper"
+  },
+  {
+    "id": "community-2097",
+    "community": true,
+    "name": "Swarmcaller Skarr'Vokk",
+    "note": "Second spawn spot.",
+    "x": 3557,
+    "y": 2362,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/swarmcaller-skarrvokk",
+    "wikiId": "npc-swarmcaller-skarrvokk",
+    "ambush": false
+  },
+  {
+    "id": "community-2132",
+    "community": true,
+    "name": "Old Gholruun",
+    "note": "Giant alligator NPC, likely added with the 11/12/2026 patch.  Dropped fontpearl which can be turned in to Warden Neh'ma for the grate key to the locked grate in Shaded Dunes, and Half Cloak of Gholruun. ac6 str3 sta4  Sv Cold +2 all/all back slot.\n\nUnsure yet if other alligators are PH or it's a long spawn.",
+    "x": 5295,
+    "y": 4960,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.miraheze.org/wiki/Old_Gholruun",
+    "levels": [
+      25,
+      25
+    ],
+    "ambush": false,
+    "shape": {
+      "kind": "path",
+      "loop": true,
+      "points": [
+        [
+          5295,
+          4960
+        ],
+        [
+          5052,
+          4993
+        ],
+        [
+          5072,
+          5374
+        ],
+        [
+          5319,
+          5225
+        ]
+      ]
+    }
+  },
+  {
+    "id": "community-2173",
+    "community": true,
+    "name": "Fishing pond near beetles",
+    "note": "Able to fish here with current skill at 161.",
+    "x": 2805,
+    "y": 4498,
+    "category": "Fishing spot"
+  },
+  {
+    "id": "community-2174",
+    "community": true,
+    "name": "Waterseeder Ohmvuun",
+    "note": "When hailed in common: \"Not Sorted yet, that one.\"",
+    "x": 1351,
+    "y": 5301,
+    "category": "Notable NPC",
+    "color": "#b5861f"
+  },
+  {
+    "id": "community-2175",
+    "community": true,
+    "name": "Culler of Sporelings",
+    "note": "When hailed in common: : \"New on the ground. Gills, in the rows.:\"",
+    "x": 1364,
+    "y": 5347,
+    "category": "Notable NPC"
   }
 ]

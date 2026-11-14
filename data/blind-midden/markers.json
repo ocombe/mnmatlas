@@ -712,8 +712,8 @@
   {
     "id": "community-1292",
     "community": true,
-    "name": "Turglek the Traveller",
-    "note": "Not sure about the correct naming.",
+    "name": "Travel Guide Turglek",
+    "note": "",
     "x": 2174,
     "y": 1592,
     "level": "basement",
@@ -722,7 +722,9 @@
       15,
       15
     ],
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/travel-guide-turglek",
+    "wikiId": "npc-travel-guide-turglek"
   },
   {
     "id": "community-1293",

@@ -304,5 +304,39 @@
       "name": null,
       "what": "moved"
     }
+  ],
+  "marker:community-2054": [
+    {
+      "name": "niceassbroham",
+      "what": "added"
+    }
+  ],
+  "marker:community-2070": [
+    {
+      "name": "darkhayn",
+      "what": "added"
+    }
+  ],
+  "marker:barkeep-glior": [
+    {
+      "name": null,
+      "what": "moved"
+    },
+    {
+      "name": null,
+      "what": "edited"
+    }
+  ],
+  "marker:community-2119": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:wanted-sharkie": [
+    {
+      "name": null,
+      "what": "moved"
+    }
   ]
 }

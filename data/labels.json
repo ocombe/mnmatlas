@@ -447,6 +447,17 @@
       "kind": "building",
       "priority": 50,
       "minZoom": 0
+    },
+    {
+      "id": "community-2167",
+      "community": true,
+      "name": "Claw Compound",
+      "note": "",
+      "x": 1235,
+      "y": 1588,
+      "kind": "building",
+      "priority": 50,
+      "minZoom": 0
     }
   ],
   "trainers": [

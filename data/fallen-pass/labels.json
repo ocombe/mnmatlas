@@ -83,8 +83,8 @@
   {
    "id": "to-vale-of-zintar",
    "name": "to Vale of Zintar",
-   "x": 2084,
-   "y": 370,
+   "x": 2169,
+   "y": 473,
    "kind": "exit",
    "priority": 95,
    "minZoom": 1,

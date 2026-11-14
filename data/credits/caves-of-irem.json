@@ -133,6 +133,10 @@
     {
       "name": "grizzly4902",
       "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
     }
   ],
   "marker:community-1422": [
@@ -311,6 +315,10 @@
     {
       "name": null,
       "what": "moved"
+    },
+    {
+      "name": "zarzak",
+      "what": "moved"
     }
   ],
   "marker:wanted-baron-xio": [
@@ -320,6 +328,10 @@
     },
     {
       "name": null,
+      "what": "moved"
+    },
+    {
+      "name": "zarzak",
       "what": "moved"
     }
   ],
@@ -351,6 +363,10 @@
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1974": [
@@ -380,6 +396,52 @@
   "marker:community-1980": [
     {
       "name": "niceassbroham",
+      "what": "added"
+    }
+  ],
+  "marker:community-2040": [
+    {
+      "name": "darkhayn",
+      "what": "added"
+    }
+  ],
+  "marker:community-2050": [
+    {
+      "name": "darkhayn",
+      "what": "added"
+    }
+  ],
+  "marker:community-2097": [
+    {
+      "name": "darkhayn",
+      "what": "added"
+    }
+  ],
+  "marker:community-2132": [
+    {
+      "name": "sekai777",
+      "what": "added"
+    },
+    {
+      "name": "wraithjt",
+      "what": "reshaped"
+    }
+  ],
+  "marker:community-2173": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2174": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2175": [
+    {
+      "name": null,
       "what": "added"
     }
   ]

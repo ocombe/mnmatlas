@@ -1,1099 +1,5 @@
 [
   {
-    "at": "2026-10-27T05:04:33.364Z",
-    "rows": [
-      {
-        "id": 1331,
-        "payloadHash": "154f95260929060c04ff8c64c24ade255fa170760c91b83518d5695b8b484a7f",
-        "updatedAt": "2026-10-27T00:12:28.190009+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 2473,
-            "y": 2100,
-            "name": "Chieftain Raka'Matar",
-            "note": "Has a PH rat named Tok'Nor",
-            "wiki": "https://monstersandmemories.wiki/npcs/chieftain-rakamatar",
-            "ambush": false,
-            "bounty": "npc-chieftain-rakamatar",
-            "wikiId": "npc-chieftain-rakamatar",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1332,
-        "payloadHash": "cceb7fdaba82f7562e59e7ae5f6d07db980663c5861fcc1fd40a63310b1e3e7a",
-        "updatedAt": "2026-10-27T00:12:41.928749+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 2478,
-            "y": 2098,
-            "name": "Tok'Nor",
-            "note": "Chieftain shares spawn",
-            "wiki": "https://monstersandmemories.wiki/npcs/toknor",
-            "bounty": "npc-toknor",
-            "levels": [
-              38,
-              38
-            ],
-            "wikiId": "npc-toknor",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1333,
-        "payloadHash": "cca3b30fe7b646bf77ad94172fd4e9c6da1eb519afeb8afc2d85cfe25f8345fe",
-        "updatedAt": "2026-10-27T00:12:54.640702+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1970,
-            "y": 1591,
-            "name": "Thuraya Aislingar",
-            "note": "Spawns inside this building, some have said in it's courtyard but not confirmed",
-            "wiki": "https://monstersandmemories.wiki/npcs/thuraya-aislingar",
-            "shape": {
-              "form": "outline",
-              "kind": "area",
-              "points": [
-                [
-                  1950,
-                  1558
-                ],
-                [
-                  1946,
-                  1613
-                ],
-                [
-                  1978,
-                  1627
-                ],
-                [
-                  2024,
-                  1646
-                ],
-                [
-                  2027,
-                  1647
-                ],
-                [
-                  2028,
-                  1638
-                ],
-                [
-                  1984,
-                  1625
-                ],
-                [
-                  1977,
-                  1618
-                ],
-                [
-                  1983,
-                  1561
-                ],
-                [
-                  1966,
-                  1541
-                ]
-              ]
-            },
-            "ambush": false,
-            "bounty": "npc-thuraya-aislingar",
-            "wikiId": "npc-thuraya-aislingar",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1334,
-        "payloadHash": "3672042ded12480d132fb9068caef60190c0909ea8c79305528817fe97b5400b",
-        "updatedAt": "2026-10-27T00:20:11.86214+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1345,
-            "y": 1975,
-            "name": "Taskmaster Fek'Ney",
-            "note": "This is the entrance to a cave where Fek'Ney is, it's next to the waterfall on the ground level.",
-            "wiki": "https://monstersandmemories.wiki/npcs/taskmaster-fekney",
-            "bounty": "npc-taskmaster-fekney",
-            "levels": [
-              40,
-              40
-            ],
-            "wikiId": "npc-taskmaster-fekney",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1382,
-        "payloadHash": "79443551b11661ec6fefe73a292a1af828e0a5d48163d3fbb924270bbc6f363e",
-        "updatedAt": "2026-10-27T00:14:09.336809+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "community-1274",
-          "payload": {
-            "from": {
-              "name": "Overseer Jaru'Kan",
-              "sells": null,
-              "trade": null,
-              "ambush": null,
-              "levels": null,
-              "vendor": null,
-              "classes": null,
-              "category": "Named mob"
-            },
-            "name": "Overseer Jaru'Kan",
-            "ambush": false,
-            "levels": [
-              39,
-              39
-            ],
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1383,
-        "payloadHash": "aa0df0e70047675e44b5d402e359d33e3cb4b7c8df46b252e2df6746be4870a3",
-        "updatedAt": "2026-10-27T00:14:29.334777+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1439,
-            "y": 2374,
-            "name": "Mar'Tem",
-            "note": "",
-            "wiki": "https://monstersandmemories.wiki/npcs/martem",
-            "bounty": "npc-martem",
-            "levels": [
-              38,
-              38
-            ],
-            "quests": true,
-            "wikiId": "npc-martem",
-            "category": "Named mob"
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1411,
-        "payloadHash": "b3f0f89e09310e2d895b325f1a4709684a482f311afb2fe33887bcc969f6d251",
-        "updatedAt": "2026-10-27T00:14:55.563292+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3349,
-            "y": 2838,
-            "mobs": [
-              {
-                "name": "A Plagueborn drake",
-                "wiki": "https://monstersandmemories.wiki/npcs/a-plagueborn-drake",
-                "wikiId": "npc-a-plagueborn-drake"
-              }
-            ],
-            "name": "A Plagueborn drake",
-            "note": "",
-            "wiki": "https://monstersandmemories.wiki/npcs/a-plagueborn-drake",
-            "wikiId": "npc-a-plagueborn-drake",
-            "category": "Mob camp"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1413,
-        "payloadHash": "63a7a1a0b991540beb68605140eadce3f153a36386b4d6701c35571a83d976a1",
-        "updatedAt": "2026-10-27T00:15:04.363286+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3379,
-            "y": 2739,
-            "name": "Morthkara the Blight",
-            "note": "Peak of cliffs up the ramp from poison lake, placeholder is static drake at the egg.",
-            "wiki": "https://monstersandmemories.wiki/npcs/morthkara-the-blight",
-            "ambush": false,
-            "levels": [
-              42,
-              42
-            ],
-            "wikiId": "npc-morthkara-the-blight",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1450,
-        "payloadHash": "0aba33de4561ddd251d099022111d55de7c68a58a7a362575a43e5458d1821fc",
-        "updatedAt": "2026-10-27T00:15:39.90046+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 2402,
-            "y": 1921,
-            "name": "Seamas Growt",
-            "note": "popped up walking on bridge",
-            "wiki": "https://monstersandmemories.wiki/npcs/seamas-growt",
-            "bounty": "npc-seamas-growt",
-            "levels": [
-              39,
-              39
-            ],
-            "wikiId": "npc-seamas-growt",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1456,
-        "payloadHash": "759bd5c54b4c27d79fa2bf6922e4512bfd244b5d97bd8dac6a0be87989e88d51",
-        "updatedAt": "2026-10-27T00:15:50.010074+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 2375,
-            "y": 2332,
-            "name": "Allistaire the Black",
-            "note": "",
-            "wiki": "https://monstersandmemories.wiki/npcs/allistaire-the-black",
-            "bounty": "npc-allistaire-the-black",
-            "levels": [
-              45,
-              45
-            ],
-            "wikiId": "npc-allistaire-the-black",
-            "category": "Named mob"
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1457,
-        "payloadHash": "fd6d15586099d2fedc1744fbc593a3b6f5dcfb1738659132c832e29b06365f84",
-        "updatedAt": "2026-10-27T00:15:57.598771+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3202,
-            "y": 2153,
-            "name": "Alaric Bromm",
-            "note": "",
-            "wiki": "https://monstersandmemories.wiki/npcs/alaric-bromm",
-            "bounty": "npc-alaric-bromm",
-            "levels": [
-              55,
-              55
-            ],
-            "wikiId": "npc-alaric-bromm",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1458,
-        "payloadHash": "f4169570de2ba6047de11a909abf29d4e6414b521f9499c8e7ded12339b9bc02",
-        "updatedAt": "2026-10-27T00:16:06.358752+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3155,
-            "y": 2028,
-            "name": "Dougal Bromm",
-            "note": "",
-            "wiki": "https://monstersandmemories.wiki/npcs/dougal-bromm",
-            "bounty": "npc-dougal-bromm",
-            "levels": [
-              54,
-              54
-            ],
-            "wikiId": "npc-dougal-bromm",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1459,
-        "payloadHash": "bcd2c401b131c5efff5853a525a60e0280274c3016176ad59281019015104308",
-        "updatedAt": "2026-10-27T00:16:16.764007+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1900,
-            "y": 2581,
-            "name": "Felix Rathmere",
-            "note": "Roams alot",
-            "wiki": "https://monstersandmemories.wiki/npcs/felix-rathmere",
-            "bounty": "npc-felix-rathmere",
-            "levels": [
-              45,
-              45
-            ],
-            "wikiId": "npc-felix-rathmere",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1460,
-        "payloadHash": "1a4018ce131dd5c4d599d8998f2b10548e738f4e1178bc42de2bcdc5be7ef2f8",
-        "updatedAt": "2026-10-27T00:20:41.875295+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 828,
-            "y": 1927,
-            "name": "High Master Farwyn Nyxx",
-            "note": "Raid boss",
-            "wiki": "https://monstersandmemories.wiki/npcs/high-master-farwyn-nyxx",
-            "bounty": "npc-high-master-farwyn-nyxx",
-            "wikiId": "npc-high-master-farwyn-nyxx",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1461,
-        "payloadHash": "18348089a428f4ee14c88975c6d9f190269ba816a26182d95ceef3f22e8b4855",
-        "updatedAt": "2026-10-27T00:20:49.295086+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1200,
-            "y": 1891,
-            "name": "Jailer Kur'Mak",
-            "note": "Near the cells",
-            "wiki": "https://monstersandmemories.wiki/npcs/jailer-kurmak",
-            "bounty": "npc-jailer-kurmak",
-            "levels": [
-              41,
-              41
-            ],
-            "wikiId": "npc-jailer-kurmak",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1462,
-        "payloadHash": "f4dc3e5f5412239ca6984777006db924b1b5eb04388f9e6d8c31040018a4c5d3",
-        "updatedAt": "2026-10-27T00:21:13.727149+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3180,
-            "y": 1875,
-            "name": "Pustulax the Avatar of Plagues",
-            "note": "Requires the four scepters that named spawn with sometimes at noon",
-            "wiki": "https://monstersandmemories.wiki/npcs/pustulax-the-avatar-of-plagues",
-            "bounty": "npc-1790076531813-svdwm",
-            "wikiId": "npc-1790076531813-svdwm",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1463,
-        "payloadHash": "8a0da8ec5d3c607c6a6ee3f4d02ba478485dc536a731c5c7d5be6340549d087c",
-        "updatedAt": "2026-10-27T00:22:44.719158+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 2688,
-            "y": 1240,
-            "name": "Rotfang",
-            "note": "Named rat that can spawn off most of the rats within the rat caves",
-            "wiki": "https://monstersandmemories.wiki/npcs/rotfang",
-            "bounty": "npc-rotfang",
-            "levels": [
-              25,
-              25
-            ],
-            "wikiId": "npc-rotfang",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1464,
-        "payloadHash": "0077a9886d36f4ef35acab166a45d261766a1a63059281458a389448c56eb8a5",
-        "updatedAt": "2026-10-27T00:22:53.708361+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3081,
-            "y": 2122,
-            "name": "Stablemaster Tomaz",
-            "note": "",
-            "wiki": "https://monstersandmemories.wiki/npcs/stablemaster-tomaz",
-            "bounty": "npc-stablemaster-tomaz",
-            "wikiId": "npc-stablemaster-tomaz",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1465,
-        "payloadHash": "49a93cc9ac5416f853d7ba00ec94917ad126ea01dee0a4d4c854041ae75702f2",
-        "updatedAt": "2026-10-27T00:23:08.526671+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3338,
-            "y": 1535,
-            "name": "Asthijvala",
-            "note": "Summoned bone drake using 6 burned scripts",
-            "wiki": "https://monstersandmemories.wiki/npcs/asthijvala",
-            "bounty": "npc-asthijvala",
-            "wikiId": "npc-asthijvala",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1466,
-        "payloadHash": "2454378e9e525d2fb64ba0e2aad4603bd85d510cfadaf16c69082ba952c31206",
-        "updatedAt": "2026-10-27T00:23:49.177415+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3511,
-            "y": 1121,
-            "name": "Merrisam Copperhelm",
-            "note": "Small halfling skeleton that can spawn during the \"undead parade\"",
-            "wiki": "https://monstersandmemories.wiki/npcs/merrisam-copperhelm",
-            "bounty": "npc-merrisam-copperhelm",
-            "levels": [
-              24,
-              24
-            ],
-            "wikiId": "npc-merrisam-copperhelm",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1471,
-        "payloadHash": "906a86110a83054926e090a2dc8e2cc9611b5aed5c7a43db82268c95cb40b424",
-        "updatedAt": "2026-10-27T00:07:57.456784+00:00",
-        "version": {
-          "map": "blacktide-bay",
-          "level": "floor-1",
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 2011,
-            "y": 2697,
-            "name": "Ramp down to admiral",
-            "note": "Ramp down to Admiral Blacktide",
-            "level": "floor-1",
-            "travel": "Stairs",
-            "toLevel": "floor-2",
-            "category": "Stairs",
-            "direction": "down"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1472,
-        "payloadHash": "81cf8e624e0b1c12ee7cf8fb697e4e904a3819ea5dd93372c01aa1f56e398e02",
-        "updatedAt": "2026-10-27T00:08:10.700129+00:00",
-        "version": {
-          "map": "blacktide-bay",
-          "level": "floor-2",
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1943,
-            "y": 2864,
-            "name": "Ramp up from admiral",
-            "note": "",
-            "level": "floor-2",
-            "travel": "Stairs",
-            "toLevel": "floor-1",
-            "category": "Stairs",
-            "direction": "up"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1473,
-        "payloadHash": "666f4df642e11f0ba478702d964eb60747ab54e339545fe338ad7990d2b6fc38",
-        "updatedAt": "2026-10-27T00:08:52.91848+00:00",
-        "version": {
-          "map": "blacktide-bay",
-          "level": "floor-2",
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1810,
-            "y": 2560,
-            "name": "A fungal disperser",
-            "note": "Spawns in two alcoves on first myconid level. Placeholders are a fungal elder.",
-            "wiki": "https://monstersandmemories.wiki/npcs/a-fungal-disperser",
-            "level": "floor-2",
-            "levels": [
-              14,
-              14
-            ],
-            "wikiId": "npc-a-fungal-disperser",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1474,
-        "payloadHash": "d6ebab07b8bb01b12c1c260901f79c4be9f814be734ece61081b3f4ea4a86ad4",
-        "updatedAt": "2026-10-27T00:09:17.615826+00:00",
-        "version": {
-          "map": "blacktide-bay",
-          "level": "floor-2",
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1259,
-            "y": 2768,
-            "name": "A fungal disperser",
-            "note": "Spawns in two alcoves on first myconid level. Placeholders are a fungal elder.",
-            "wiki": "https://monstersandmemories.wiki/npcs/a-fungal-disperser",
-            "level": "floor-2",
-            "levels": [
-              14,
-              14
-            ],
-            "wikiId": "npc-a-fungal-disperser",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1475,
-        "payloadHash": "10683b0768d72aa90c706d3b27e990569fdbb86320e7708e35780121d9f06862",
-        "updatedAt": "2026-10-27T00:09:33.98313+00:00",
-        "version": {
-          "map": "blacktide-bay",
-          "level": "floor-2",
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1689,
-            "y": 1964,
-            "name": "A net weaver (level 12)",
-            "note": "In the spider and bat caves. Placeholder is a stream fisher that paths clockwise, just outside of the gnome skeleton alcove.",
-            "wiki": "https://monstersandmemories.wiki/npcs/a-net-weaver",
-            "level": "floor-2",
-            "levels": [
-              12,
-              12
-            ],
-            "wikiId": "npc-a-net-weaver",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1476,
-        "payloadHash": "f177b2560e4af6f78aa57ec59770b5c73fb3e7affa13c0bf6d4bf36f45a68294",
-        "updatedAt": "2026-10-27T00:09:53.548138+00:00",
-        "version": {
-          "map": "blacktide-bay",
-          "level": "floor-2",
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1602,
-            "y": 1429,
-            "name": "A gloom widow matron",
-            "note": "In the spider and bat caves surrounded by stealthed spiders",
-            "wiki": "https://monstersandmemories.wiki/npcs/a-gloom-widow-matron",
-            "level": "floor-2",
-            "levels": [
-              11,
-              11
-            ],
-            "wikiId": "npc-a-gloom-widow-matron",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1477,
-        "payloadHash": "8a291e7afed1b7c44c60df5d5904f19bf58e4bcbe097d7fdd0e7951b48c5fa5a",
-        "updatedAt": "2026-10-27T00:11:52.776299+00:00",
-        "version": {
-          "map": "caves-of-irem",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "community-1004",
-          "payload": {
-            "from": {
-              "x": 3611,
-              "y": 6567,
-              "mobs": [
-                {
-                  "name": "Riverking Magnar",
-                  "wiki": "https://monstersandmemories.wiki/npcs/riverking-magnar",
-                  "wikiId": "npc-riverking-magnar"
-                },
-                {
-                  "name": "Riftjaw Dess",
-                  "wiki": "https://monstersandmemories.wiki/npcs/riftjaw-dess",
-                  "wikiId": "npc-riftjaw-dess"
-                }
-              ],
-              "name": "River Bandit Camp",
-              "note": "A river bandit in the camp is Riverking Magnar's stationary placeholder.",
-              "wiki": "https://monstersandmemories.wiki/npcs/riverking-magnar",
-              "wikiId": "npc-riverking-magnar",
-              "category": "Mob camp"
-            },
-            "name": "River Bandit Camp",
-            "levels": [
-              12,
-              15
-            ]
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1478,
-        "payloadHash": "d635888f6fb5ce141ab679755276f53d0c60cc816fc449c38439d1ac7d15d875",
-        "updatedAt": "2026-10-27T00:12:03.093799+00:00",
-        "version": {
-          "map": "caves-of-irem",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3794,
-            "y": 6264,
-            "mobs": [
-              {
-                "name": "A cutthroat",
-                "wiki": "https://monstersandmemories.wiki/npcs/a-cutthroat",
-                "wikiId": "npc-a-cutthroat"
-              },
-              {
-                "name": "An exiled noble",
-                "wiki": "https://monstersandmemories.wiki/npcs/an-exiled-noble",
-                "wikiId": "npc-an-exiled-noble"
-              }
-            ],
-            "name": "A cutthroat",
-            "note": "Hanging around  just outside the pirate camp",
-            "wiki": "https://monstersandmemories.wiki/npcs/a-cutthroat",
-            "levels": [
-              10,
-              13
-            ],
-            "wikiId": "npc-a-cutthroat",
-            "category": "Mob camp"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1489,
-        "payloadHash": "4b801df324822222610a92002c38ccda404f43e6bb6f6fdedc323a3aadf5777f",
-        "updatedAt": "2026-10-27T00:24:05.315184+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "giant-31-40-1",
-          "payload": {
-            "from": {
-              "x": 1282,
-              "y": 632,
-              "name": "Giant",
-              "note": "",
-              "levels": [
-                31,
-                40
-              ],
-              "minZoom": 2,
-              "category": "Mob camp",
-              "approximate": true
-            },
-            "name": "Maleq",
-            "wiki": "https://monstersandmemories.miraheze.org/wiki/Maleq",
-            "ambush": false,
-            "levels": [
-              41,
-              41
-            ],
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1494,
-        "payloadHash": "8f21fee6bb222d52c2e46f4785052442559e4bfd3c31bcc36b0cae72c1131b35",
-        "updatedAt": "2026-10-27T00:10:48.839963+00:00",
-        "version": {
-          "map": "blind-midden",
-          "level": "basement",
-          "kind": "edit-marker",
-          "target_id": "community-1296",
-          "payload": {
-            "from": {
-              "x": 2198,
-              "y": 2729,
-              "name": "Knuttoc Grobbins",
-              "note": "",
-              "wiki": "https://monstersandmemories.wiki/npcs/knuttoc-grobbins",
-              "level": "basement",
-              "wikiId": "npc-knuttoc-grobbins",
-              "category": "Notable NPC"
-            },
-            "name": "Knuttoc Grobbins",
-            "ambush": false,
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1496,
-        "payloadHash": "1e9d6b2baa53255b38c9fa9573e2dec863c412873dee12b08a6ffd410811aeb8",
-        "updatedAt": "2026-10-27T00:12:12.822805+00:00",
-        "version": {
-          "map": "caves-of-irem",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "community-1449",
-          "payload": {
-            "from": {
-              "x": 5586,
-              "y": 3985,
-              "mobs": [
-                {
-                  "name": "A Bloated sand Tick"
-                },
-                {
-                  "name": "a deepcrawler Brooding"
-                },
-                {
-                  "name": "a sand tick"
-                },
-                {
-                  "name": "a deepcrawler Broodmother"
-                }
-              ],
-              "name": "Broodmother",
-              "note": "A large selection of Spiders. The Deepcrawler Broodmother also glows with a light shine in the dark, like a Torch, allowing for sight where ever it goes.",
-              "wiki": "https://monstersandmemories.miraheze.org/wiki/A_deepcrawler_broodmother",
-              "shape": {
-                "form": "outline",
-                "kind": "area",
-                "points": [
-                  [
-                    5569,
-                    3769
-                  ],
-                  [
-                    5464,
-                    3767
-                  ],
-                  [
-                    5362,
-                    3853
-                  ],
-                  [
-                    5359,
-                    3982
-                  ],
-                  [
-                    5391,
-                    4138
-                  ],
-                  [
-                    5592,
-                    4189
-                  ],
-                  [
-                    5819,
-                    4111
-                  ],
-                  [
-                    5883,
-                    3973
-                  ]
-                ]
-              },
-              "levels": [
-                15,
-                18
-              ],
-              "category": "Mob camp"
-            },
-            "name": "Broodmother",
-            "levels": [
-              11,
-              15
-            ]
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1506,
-        "payloadHash": "5f8c5da0d6a61aab758cd36606f44990e72048e7be5d72099061950744cf0b2a",
-        "updatedAt": "2026-10-27T00:11:06.494239+00:00",
-        "version": {
-          "map": "blind-midden",
-          "level": "basement",
-          "kind": "edit-marker",
-          "target_id": "ramp-1-basement",
-          "payload": {
-            "from": {
-              "x": 2359,
-              "y": 1999,
-              "name": "Ramp - down to the canyon and caves",
-              "note": "",
-              "level": "basement",
-              "travel": "Stairs",
-              "toLevel": "canyon",
-              "category": "Stairs",
-              "toMarker": "ramp-1-canyon",
-              "direction": "down",
-              "approximate": true,
-              "switchOnClick": true
-            },
-            "name": "Ramp - down to the canyon and caves",
-            "reason": "missing",
-            "remove": true
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1507,
-        "payloadHash": "117d994c9d9aeb4e5fb915850e1cffac17a3bb55988302bd5424570b6820983a",
-        "updatedAt": "2026-10-27T00:11:16.253339+00:00",
-        "version": {
-          "map": "blind-midden",
-          "level": "basement",
-          "kind": "edit-marker",
-          "target_id": "ladder-1-basement",
-          "payload": {
-            "from": {
-              "x": 2304,
-              "y": 1935,
-              "name": "Ladder - up to the Ground floor",
-              "note": "",
-              "level": "basement",
-              "travel": "Ladder",
-              "toLevel": "ground",
-              "category": "Ladder",
-              "toMarker": "ladder-1-ground",
-              "direction": "up",
-              "approximate": true,
-              "switchOnClick": true
-            },
-            "name": "Ladder - up to the Ground floor",
-            "reason": "missing",
-            "remove": true
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1515,
-        "payloadHash": "32b66cef0366ebad59b441b988b113c55b459d05b057fdb481d2466412d38d2d",
-        "updatedAt": "2026-10-27T00:07:29.62149+00:00",
-        "version": {
-          "map": "ail-vorith",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "community-713",
-          "payload": {
-            "to": [
-              712,
-              2342
-            ],
-            "from": [
-              1818,
-              1736
-            ],
-            "name": "Cook Deepbite (levels ~13–14)"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1516,
-        "payloadHash": "83cec8a2f0523a4a330b48a770cf2521835990c2dc815646b24bdf4c36b9ebaa",
-        "updatedAt": "2026-10-27T00:07:35.75234+00:00",
-        "version": {
-          "map": "ail-vorith",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "community-593",
-          "payload": {
-            "to": [
-              1719,
-              1811
-            ],
-            "from": [
-              1867,
-              1771
-            ],
-            "name": "Chief Glowgut"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1522,
-        "payloadHash": "ce2b5bb0f758f305b3c7159151a8ac4434e0931efb5c5b4bdccb73e7b2c0470e",
-        "updatedAt": "2026-10-27T00:05:25.770856+00:00",
-        "version": {
-          "map": "ail-vorith",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "community-1398",
-          "payload": {
-            "from": {
-              "x": 4592,
-              "y": 4354,
-              "name": "Zaarinth",
-              "note": "",
-              "sells": null,
-              "vendor": "Herbalism vendor",
-              "category": "Vendor"
-            },
-            "name": "Zaarinth",
-            "note": "Sells herbalism pouch and sickle",
-            "sells": [
-              "Bags",
-              "Weapons"
-            ]
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1523,
-        "payloadHash": "18ec4d4cc5ff7be725fd8689786257214f7718a8f5bbd118e552781b468e1ab1",
-        "updatedAt": "2026-10-27T00:07:30.011874+00:00",
-        "version": {
-          "map": "ail-vorith",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "community-713",
-          "payload": {
-            "from": {
-              "x": 712,
-              "y": 2342,
-              "name": "Cook Deepbite (levels ~13–14)",
-              "note": "Beyond the hidden wall, in the goblin caves",
-              "wiki": "https://monstersandmemories.wiki/npcs/cook-deepbite",
-              "wikiId": "npc-cook-deepbite",
-              "category": "Named mob"
-            },
-            "name": "Cook Deepbite",
-            "levels": [
-              13,
-              13
-            ]
-          },
-          "credit": false
-        }
-      }
-    ]
-  },
-  {
     "at": "2026-10-27T08:15:16.692Z",
     "rows": [
       {
@@ -16087,6 +14993,2487 @@
             },
             "name": "Foreman Vikkit",
             "approximate": true
+          },
+          "credit": false
+        }
+      }
+    ]
+  },
+  {
+    "at": "2026-11-14T10:28:51.115Z",
+    "rows": [
+      {
+        "id": 2034,
+        "payloadHash": "12678fc7008eaecde7a1fc74c790d264bc833796d7f3058239a3b14a36b8ad60",
+        "updatedAt": "2026-11-14T09:27:05.052615+00:00",
+        "version": {
+          "map": "glass-flats",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "community-1739",
+          "payload": {
+            "to": [
+              8689,
+              5624
+            ],
+            "from": [
+              8699,
+              5601
+            ],
+            "name": "Joining the Red Mantles - Red Flag"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2036,
+        "payloadHash": "33285d7bca3fceb7400cb9facfaa449474f22ec6686c1cfa040392f444eead28",
+        "updatedAt": "2026-11-14T09:27:05.060797+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "edit-marker",
+          "target_id": "community-1292",
+          "payload": {
+            "from": {
+              "x": 2174,
+              "y": 1592,
+              "name": "Turglek the Traveller",
+              "note": "Not sure about the correct naming.",
+              "level": "basement",
+              "ambush": false,
+              "levels": [
+                15,
+                15
+              ],
+              "category": "Named mob"
+            },
+            "name": "Travel Guide Turglek",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/travel-guide-turglek",
+            "wikiId": "npc-travel-guide-turglek"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2038,
+        "payloadHash": "c25f9e2c013d851bfca53c682c230ec9b5521450e7067201837bb05ec4960807",
+        "updatedAt": "2026-11-14T09:27:05.054688+00:00",
+        "version": {
+          "map": "tel-ekir",
+          "level": "floor-3",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2184,
+            "y": 2389,
+            "name": "Roa the Huntress",
+            "note": "ph an ashira spearthrower",
+            "wiki": "https://monstersandmemories.wiki/npcs/roa-the-huntress",
+            "level": "floor-3",
+            "bounty": "npc-roa-the-huntress",
+            "wikiId": "npc-roa-the-huntress",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2039,
+        "payloadHash": "5d53db8234a01ef07575f2f15f303da545112f8bfe77ac235d0056fa16d7904d",
+        "updatedAt": "2026-11-14T09:27:05.060858+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1323",
+          "payload": {
+            "from": {
+              "x": 3533,
+              "y": 3304,
+              "name": "Grukk'Tal the Ravener",
+              "note": "23+ appears that any of the rats can be the PH",
+              "ambush": false,
+              "levels": [
+                23,
+                23
+              ],
+              "category": "Named mob"
+            },
+            "name": "Grukk'Tal the Ravener",
+            "wiki": "https://monstersandmemories.wiki/npcs/grukk-tal-the-ravener",
+            "wikiId": "npc-grukk-tal-the-ravener"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2040,
+        "payloadHash": "e90cc47d808bb708b06ff799503872b945b92b96c1f4d858109e5e9c51739e4a",
+        "updatedAt": "2026-11-14T09:27:05.055668+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3547,
+            "y": 6404,
+            "name": "Riftjaw Dess",
+            "note": "invis roamer",
+            "wiki": "https://monstersandmemories.wiki/npcs/riftjaw-dess",
+            "ambush": false,
+            "bounty": "npc-riftjaw-dess",
+            "wikiId": "npc-riftjaw-dess",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2041,
+        "payloadHash": "161831190a0ebf567694f0378de73cc2bb6a7937d559b250ac90350bff85a1e4",
+        "updatedAt": "2026-11-14T09:27:05.056743+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "move-marker",
+          "target_id": "community-1412",
+          "payload": {
+            "to": [
+              1933,
+              3086
+            ],
+            "from": [
+              1894,
+              3344
+            ],
+            "name": "Grifty"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2042,
+        "payloadHash": "70899fbc1b69367941e0587cc7a1fefec99ff94af64becc927c0e01ce6615a0a",
+        "updatedAt": "2026-11-14T09:27:05.05692+00:00",
+        "version": {
+          "map": "scarwood",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "community-1742",
+          "payload": {
+            "to": [
+              8571,
+              5881
+            ],
+            "from": [
+              9509,
+              3079
+            ],
+            "name": "Ail'trist Cavern Sentries",
+            "shape": {
+              "r": 199,
+              "form": "circle",
+              "kind": "area",
+              "points": [
+                [
+                  8571,
+                  5881
+                ]
+              ]
+            },
+            "fromShape": {
+              "r": 199,
+              "form": "circle",
+              "kind": "area",
+              "points": [
+                [
+                  9509,
+                  3079
+                ]
+              ]
+            }
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2043,
+        "payloadHash": "c6ff9be60212023ba73fea356458328bc8b555efb806dbd40c080e6b06c6be93",
+        "updatedAt": "2026-11-14T09:27:05.057088+00:00",
+        "version": {
+          "map": "scarwood",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "community-1903",
+          "payload": {
+            "to": [
+              8516,
+              5974
+            ],
+            "from": [
+              9590,
+              3146
+            ],
+            "name": "Vaslir Kareth"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2044,
+        "payloadHash": "0d440202da1f393cb7a561042824606c72df2b3530bdda2ab7e9b879b713feef",
+        "updatedAt": "2026-11-14T09:27:05.049728+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2659,
+            "y": 4816,
+            "name": "Veldara Stillflask",
+            "note": "Bottom floor of building under Alchemist Maverak",
+            "wiki": "https://monstersandmemories.wiki/npcs/veldara-stillflask",
+            "level": "lower",
+            "bounty": "npc-veldara-stillflask",
+            "wikiId": "npc-veldara-stillflask",
+            "category": "Vendor",
+            "priority": true
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2045,
+        "payloadHash": "3c2590d6dc07a2e9450c1a4fdf384067cd01b50b87119977383ee040f97228f9",
+        "updatedAt": "2026-11-14T09:27:05.060921+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4835,
+            "y": 1586,
+            "name": "Skeletons",
+            "note": "Sets of two-pull skeletons along this section.",
+            "level": "level-1",
+            "levels": [
+              36,
+              38
+            ],
+            "category": "Mob camp"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2046,
+        "payloadHash": "fcb0ea704ba1fb94b2f014d618a22388b6eada1e229bd40f50b06452f9af5b3f",
+        "updatedAt": "2026-11-14T09:27:05.061052+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-1667",
+          "payload": {
+            "from": {
+              "x": 4667,
+              "y": 906,
+              "name": "Soulstitch",
+              "note": "Soulstitch is a named spider of Shorog.",
+              "level": "city",
+              "ambush": false,
+              "levels": [
+                31,
+                31
+              ],
+              "category": "Named mob"
+            },
+            "name": "Soulstitch",
+            "wiki": "https://monstersandmemories.wiki/npcs/soulstitch",
+            "wikiId": "npc-soulstitch"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2047,
+        "payloadHash": "55324e33aeb3471b3d3f996d8ba8108d44fca6e9e5e3dbb66543ddf8696e1f1d",
+        "updatedAt": "2026-11-14T09:27:05.052058+00:00",
+        "version": {
+          "map": "fallen-pass",
+          "level": "ground",
+          "kind": "move-label",
+          "target_id": "to-vale-of-zintar",
+          "payload": {
+            "to": [
+              2169,
+              473
+            ],
+            "from": [
+              2084,
+              370
+            ],
+            "name": "to Vale of Zintar"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2048,
+        "payloadHash": "bb6d3bb77e697eba2c012db30e1339923c538baab480cdc5e8d53d3276bc0625",
+        "updatedAt": "2026-11-14T09:27:05.052404+00:00",
+        "version": {
+          "map": "great-cavern-sea",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 5197,
+            "y": 4467,
+            "name": "Sereth Vael'xirith",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/sereth-vaelxirith",
+            "wikiId": "npc-sereth-vael-xirith",
+            "category": "Quest NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2049,
+        "payloadHash": "2230eb04f268d9c9aadbe4e73ed4b22cb8e47d00ff1b1c291a7f33a74cbdcb4c",
+        "updatedAt": "2026-11-14T09:27:05.052546+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-287",
+          "payload": {
+            "from": {
+              "x": 4490,
+              "y": 7881,
+              "name": "Zahkir Dunewake",
+              "note": "",
+              "wiki": "https://monstersandmemories.wiki/npcs/zahkir-dunewake",
+              "wikiId": "npc-zahkir-dunewake",
+              "category": "Named mob"
+            },
+            "name": "Zahkir Dunewake",
+            "levels": [
+              7,
+              7
+            ]
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2050,
+        "payloadHash": "e37f6cf9cbd5b7e66520daf46fe2de28c59aa7be8f0ab8fc3fbb2833cbe2a33b",
+        "updatedAt": "2026-11-14T09:27:05.054042+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3035,
+            "y": 3597,
+            "name": "Freshet Keeper",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/freshet-keeper",
+            "wikiId": "npc-freshet-keeper",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2051,
+        "payloadHash": "6a3dc74eca3667e45dab2d436987d343e1e5bd564f5544d42b60ff45aeae502f",
+        "updatedAt": "2026-11-14T09:27:05.0548+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4152,
+            "y": 1348,
+            "name": "Prince Ademaar Reims",
+            "note": "multiple spawn points in and around crypt, phs include a Favored Aspirant in the large central room, rake in the statue room.",
+            "wiki": "https://monstersandmemories.wiki/npcs/prince-ademaar-reims",
+            "level": "level-4",
+            "bounty": "npc-prince-ademaar-reims",
+            "wikiId": "npc-prince-ademaar-reims",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2052,
+        "payloadHash": "c2daa906ed2815cc2e7f4541b5cb54f952e6516c7a0f04524488f55e0d958b11",
+        "updatedAt": "2026-11-14T09:27:05.055547+00:00",
+        "version": {
+          "map": "fallen-pass",
+          "level": "ground",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2856,
+            "y": 1985,
+            "name": "Mirrielle Brom",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/mirrielle-brom",
+            "level": "ground",
+            "bounty": "npc-mirrielle-brom",
+            "wikiId": "npc-mirrielle-brom",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2054,
+        "payloadHash": "df934b7c0717fb89fc492dc63fa4062a572dcab2699f560444e5676ab9d64d6e",
+        "updatedAt": "2026-11-14T09:27:05.054177+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2717,
+            "y": 2614,
+            "mobs": [
+              {
+                "name": "A salt elemental",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-salt-elemental",
+                "wikiId": "npc-a-salt-elemental"
+              }
+            ],
+            "name": "Salt Elementals",
+            "note": "",
+            "shape": {
+              "form": "rect",
+              "kind": "area",
+              "points": [
+                [
+                  2556,
+                  2497
+                ],
+                [
+                  2878,
+                  2497
+                ],
+                [
+                  2878,
+                  2730
+                ],
+                [
+                  2556,
+                  2730
+                ]
+              ]
+            },
+            "category": "Mob camp"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2055,
+        "payloadHash": "f76a7a8b08f6a3bc3185eb3675e5484b24d0ae88c81e6e7fff1fbe336a2c3f78",
+        "updatedAt": "2026-11-14T09:27:05.054906+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4866,
+            "y": 1011,
+            "name": "Watcher Terial",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/watcher-terial",
+            "level": "level-1",
+            "bounty": "npc-watcher-terial",
+            "wikiId": "npc-watcher-terial",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2056,
+        "payloadHash": "23a42f7cc16fdabf7450189fb0bf6efcef8b49d217dccba58bc9aa14c7bd1055",
+        "updatedAt": "2026-11-14T09:27:05.055766+00:00",
+        "version": {
+          "map": "tel-ekir",
+          "level": "floor-2",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2224,
+            "y": 1370,
+            "name": "Thirsty Sharab",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/thirsty-sharab",
+            "level": "floor-2",
+            "bounty": "npc-thirsty-sharab",
+            "wikiId": "npc-thirsty-sharab",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2057,
+        "payloadHash": "85aef84f3cdf3ef4dea85591788e5b282c20ba70fedad94d7b1ce9050bd86dd8",
+        "updatedAt": "2026-11-14T09:27:05.056805+00:00",
+        "version": {
+          "map": "tel-ekir",
+          "level": "floor-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1791,
+            "y": 1149,
+            "name": "Font Seeress Jumana",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/font-seeress-jumana",
+            "level": "floor-1",
+            "bounty": "npc-font-seeress-jumana",
+            "levels": [
+              32,
+              32
+            ],
+            "wikiId": "npc-font-seeress-jumana",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2059,
+        "payloadHash": "abe8b44686a059c7c370aff6c092a193f7aa690a88453b5f2a3dfa2b694d8c16",
+        "updatedAt": "2026-11-14T09:27:05.051922+00:00",
+        "version": {
+          "map": "vale-of-zintar",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "beach-hunters",
+          "payload": {
+            "to": [
+              1608,
+              4684
+            ],
+            "from": [
+              1608,
+              4684
+            ],
+            "name": "Hemalmula the Hunter",
+            "approximate": false
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2060,
+        "payloadHash": "e321b58e68781e437ca82efcad64b8ef513c564cf808ff59c2b3deea7562f94d",
+        "updatedAt": "2026-11-14T09:27:05.052113+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2188,
+            "y": 2626,
+            "name": "Bubbles",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/bubbles",
+            "level": "city",
+            "bounty": "npc-bubbles",
+            "wikiId": "npc-bubbles",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2062,
+        "payloadHash": "468b6b190dd002034835862d3747e32392e366414d94f5e87583ba77518fdfd9",
+        "updatedAt": "2026-11-14T09:27:05.054282+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4464,
+            "y": 1147,
+            "name": "Lady Isolde",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/lady-isolde",
+            "level": "level-4",
+            "bounty": "npc-lady-isolde",
+            "wikiId": "npc-lady-isolde",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2064,
+        "payloadHash": "7a675f93d838a0bad459346dc10d099d85819e61a05975ca3d12f6f1d4fd7b1c",
+        "updatedAt": "2026-11-14T09:27:05.055873+00:00",
+        "version": {
+          "map": "tel-ekir",
+          "level": "floor-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2286,
+            "y": 1176,
+            "name": "Tanner Daba",
+            "note": "Take second level bridge going downward and then head inside to the right",
+            "wiki": "https://monstersandmemories.wiki/npcs/tanner-daba",
+            "level": "floor-1",
+            "bounty": "npc-tanner-daba",
+            "wikiId": "npc-tanner-daba",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2066,
+        "payloadHash": "62835d9f63c96ac4a39fa7ec7a2d830585890d6721bf6dcf16a436cbd4bcac32",
+        "updatedAt": "2026-11-14T09:27:05.057148+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4583,
+            "y": 5750,
+            "name": "Sawmill",
+            "note": "Sawmill for making boards out of raw wood.",
+            "level": "lower",
+            "trade": "Carpentry / Woodworking",
+            "category": "Tradeskill"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2067,
+        "payloadHash": "248db586e0c6200e8bab9ae93a8e4b69d2a37c48ae40917110a5cbbed29c8d13",
+        "updatedAt": "2026-11-14T09:27:05.050117+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4542,
+            "y": 5826,
+            "name": "Carpentry Bench",
+            "note": "Carpentry Bench for making Wood Frames, Panels, Bank Crates and other wooden goods.",
+            "level": "lower",
+            "trade": "Carpentry / Woodworking",
+            "category": "Tradeskill"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2068,
+        "payloadHash": "9f81fe65cc66c6316586b8eb52a55e2efe02b0a3ab7e1637e0356a78093bc0fa",
+        "updatedAt": "2026-11-14T09:27:05.061141+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1443,
+            "y": 1188,
+            "mobs": [
+              {
+                "name": "A diseased rat",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-diseased-rat",
+                "wikiId": "npc-a-diseased-rat"
+              },
+              {
+                "name": "A desert bat",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-desert-bat",
+                "wikiId": "npc-a-desert-bat"
+              }
+            ],
+            "name": "Diseased rats and desert bats",
+            "note": "For the catacomb quest.",
+            "levels": [
+              1,
+              1
+            ],
+            "category": "Mob camp"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2070,
+        "payloadHash": "2a0fe5a18b1e37bb2e28bf8a779da7a17ee2793fad0726d20600b7bc75cac302",
+        "updatedAt": "2026-11-14T09:27:05.061238+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 6346,
+            "y": 8617,
+            "mobs": [
+              {
+                "name": "a sand giant suncaller"
+              },
+              {
+                "name": "a sand giant raider",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-sand-giant-raider",
+                "wikiId": "npc-a-sand-giant-raider"
+              },
+              {
+                "name": "a sand giant geomancer"
+              },
+              {
+                "name": "a sand giant fakir"
+              }
+            ],
+            "name": "Sand Giants",
+            "note": "",
+            "shape": {
+              "form": "rect",
+              "kind": "area",
+              "points": [
+                [
+                  5883,
+                  7411
+                ],
+                [
+                  6808,
+                  7411
+                ],
+                [
+                  6808,
+                  9823
+                ],
+                [
+                  5883,
+                  9823
+                ]
+              ]
+            },
+            "levels": [
+              44,
+              46
+            ],
+            "category": "Mob camp"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2071,
+        "payloadHash": "ccee1cf3902b3434ba75eb471ec141d89367351e7f0d6f8a3cfbdb1cb2236fa5",
+        "updatedAt": "2026-11-14T09:27:05.055007+00:00",
+        "version": {
+          "map": "scarwood",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1678",
+          "payload": {
+            "from": {
+              "x": 6769,
+              "y": 4577,
+              "mobs": [
+                {
+                  "name": "A green drake",
+                  "wiki": "https://monstersandmemories.wiki/npcs/a-green-drake",
+                  "wikiId": "npc-a-green-drake"
+                }
+              ],
+              "name": "A Green Drake",
+              "note": "",
+              "levels": [
+                32,
+                34
+              ],
+              "category": "Mob camp"
+            },
+            "name": "A Green Drake",
+            "levels": [
+              29,
+              31
+            ]
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2073,
+        "payloadHash": "ded5199f771512ec18bc6c2224b165809bc05dc0192f8eb37cfd51467c240194",
+        "updatedAt": "2026-11-14T09:27:05.054495+00:00",
+        "version": {
+          "map": "sunken-resort",
+          "level": "floor-2",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1151,
+            "y": 682,
+            "name": "Lady Seraphine Moonweave",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/lady-seraphine-moonweave",
+            "level": "floor-2",
+            "bounty": "npc-lady-seraphina-moonweave",
+            "levels": [
+              34,
+              34
+            ],
+            "wikiId": "npc-lady-seraphina-moonweave",
+            "category": "Named mob"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2074,
+        "payloadHash": "c861f96b61be4729819752875e0c3f8c17d9c0dad58b94c539dff8ae10d5d41a",
+        "updatedAt": "2026-11-14T09:27:05.061355+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1488,
+            "y": 1608,
+            "fish": [
+              {
+                "name": "Grouper",
+                "wiki": "https://monstersandmemories.wiki/items/grouper",
+                "wikiId": "item-grouper"
+              },
+              {
+                "name": "Tattered Cloth Boots",
+                "wiki": "https://monstersandmemories.wiki/items/tattered-cloth-boots",
+                "wikiId": "item-tattered-cloth-boots"
+              },
+              {
+                "name": "Whitefish",
+                "wiki": "https://monstersandmemories.wiki/items/whitefish",
+                "wikiId": "item-whitefish"
+              },
+              {
+                "name": "Raw Bay Crab",
+                "wiki": "https://monstersandmemories.wiki/items/raw-bay-crab",
+                "wikiId": "item-raw-bay-crab"
+              },
+              {
+                "name": "Basa",
+                "wiki": "https://monstersandmemories.wiki/items/basa",
+                "wikiId": "item-basa"
+              }
+            ],
+            "name": "Fishing pond",
+            "note": "",
+            "category": "Fishing spot"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2077,
+        "payloadHash": "c3bd688dc661b7b1ec7c8382a5bac5e6842436321ef194ff44654f4592eb247e",
+        "updatedAt": "2026-11-14T09:27:05.050237+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4832,
+            "y": 5862,
+            "name": "Fisher Mardan",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/fisher-mardan",
+            "bounty": "npc-fisher-mardan",
+            "wikiId": "npc-fisher-mardan",
+            "category": "Vendor",
+            "priority": true
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2082,
+        "payloadHash": "9a8413a5cec246c2afd634f5ea072c64b541062692a89f2a62dfaa108c7ce4db",
+        "updatedAt": "2026-11-14T09:27:05.054612+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1952",
+          "payload": {
+            "from": {
+              "x": 1509,
+              "y": 1422,
+              "name": "Ashlight",
+              "note": "roamer?",
+              "wiki": "https://monstersandmemories.wiki/npcs/ashlight",
+              "ambush": false,
+              "levels": [
+                30,
+                30
+              ],
+              "wikiId": "npc-ashlight",
+              "category": "Named mob"
+            },
+            "name": "Ashlight",
+            "note": "Placeholder appears to be the Ghouls/Ratkin on the first Pyramid/Ziggaraut up the ramp from the lower area."
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2091,
+        "payloadHash": "c35713a0c62d14e787e84873ad838574e55ef1127a0cbef69e5936eaa700ad56",
+        "updatedAt": "2026-11-14T09:27:05.061479+00:00",
+        "version": {
+          "map": "glass-flats",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 6973,
+            "y": 6136,
+            "name": "Basilisks",
+            "note": "",
+            "levels": [
+              30,
+              30
+            ],
+            "category": "Mob camp"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2092,
+        "payloadHash": "81c18060e590a0f153cd2a849b1f4283dbd3398daa1917bf9b7814fb025e768c",
+        "updatedAt": "2026-11-14T09:27:05.050349+00:00",
+        "version": {
+          "map": "tel-ekir",
+          "level": "floor-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2204,
+            "y": 1460,
+            "name": "Duneseer Hadi",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/duneseer-hadi",
+            "level": "floor-1",
+            "bounty": "npc-duneseer-hadi",
+            "levels": [
+              22,
+              22
+            ],
+            "wikiId": "npc-duneseer-hadi",
+            "category": "Named mob"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2093,
+        "payloadHash": "9869100a588d1ac27ded3a0f1fbd189752d3950846974bf394602c83ae02425a",
+        "updatedAt": "2026-11-14T09:27:05.055065+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3833,
+            "y": 6364,
+            "name": "Nizar al-Harith",
+            "note": "Spawned at night in this location in place of \"a ghost\".  Between the 2 broken walls.",
+            "wiki": "https://monstersandmemories.wiki/npcs/nizar-al-harith",
+            "bounty": "npc-nizar-al-harith",
+            "levels": [
+              15,
+              15
+            ],
+            "wikiId": "npc-nizar-al-harith",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2094,
+        "payloadHash": "ed6c80df383f7bfec49568608347df4c003d08a33c64b358c3a74c9e98c0972c",
+        "updatedAt": "2026-11-14T09:27:05.06159+00:00",
+        "version": {
+          "map": "fallen-pass",
+          "level": "ground",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1054,
+            "y": 2409,
+            "name": "Taskmaster Nor'Tap",
+            "note": "Spawns from any of the taskmasters at the rat camps.",
+            "wiki": "https://monstersandmemories.wiki/npcs/taskmaster-nortap",
+            "level": "ground",
+            "ambush": false,
+            "levels": [
+              41,
+              41
+            ],
+            "wikiId": "npc-taskmaster-nortap",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2097,
+        "payloadHash": "89478c4e6147c94d0f01ffcf15fa74fad3a6b0b8b90fe0e18b63a4ffcf4f5320",
+        "updatedAt": "2026-11-14T09:27:05.061704+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3557,
+            "y": 2362,
+            "name": "Swarmcaller Skarr'Vokk",
+            "note": "Second spawn spot.",
+            "wiki": "https://monstersandmemories.wiki/npcs/swarmcaller-skarrvokk",
+            "ambush": false,
+            "wikiId": "npc-swarmcaller-skarrvokk",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2098,
+        "payloadHash": "fcccfcfb6899e051b3f31c706ccc572936ca71fc1f6a6a16dc2c5a59ac50dea3",
+        "updatedAt": "2026-11-14T09:27:05.055166+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4374,
+            "y": 1571,
+            "name": "Thalric Torxid",
+            "note": "dark elf amongst the Ail'trist conspirators.  Spawns next to a tent and the table that gives a MUD message when /look is used.",
+            "wiki": "https://monstersandmemories.wiki/npcs/thalric-torxid",
+            "level": "level-1",
+            "bounty": "npc-thalric-torxid",
+            "wikiId": "npc-thalric-torxid",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2099,
+        "payloadHash": "a2fb13b68d452ec4d64fe78d753201003432799aa4a50cbd6330ed7e316e41a6",
+        "updatedAt": "2026-11-14T09:27:05.056666+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "barkeep-glior",
+          "payload": {
+            "to": [
+              3634,
+              13230
+            ],
+            "from": [
+              3500,
+              12800
+            ],
+            "name": "Barkeep Glior",
+            "approximate": false
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2100,
+        "payloadHash": "669b554f190ac4863f6d8fb1ac23cd9dde96dd58324010ff54fc4ca5dacb7ddd",
+        "updatedAt": "2026-11-14T09:27:05.055264+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "barkeep-glior",
+          "payload": {
+            "from": {
+              "x": 3500,
+              "y": 12800,
+              "name": "Barkeep Glior",
+              "note": "Pirate Island: merchant and quest giver (“Ghost Haul”, “Crates for Zahara”).",
+              "minZoom": 3,
+              "category": "Quest NPC",
+              "approximate": true
+            },
+            "name": "Barkeep Glior",
+            "note": "Pirate Island: merchant and quest giver (“Ghost Haul”, “Crates for Zahara”).\nReturning the \"Coded Note\" provides 1silver, and Cossa's Crew and Cossa Pirates faction."
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2106,
+        "payloadHash": "c9dfee4445f12f3b6e5cf09a5c8b3dbc087c308e7c030a71b0ddf59d8b6a88de",
+        "updatedAt": "2026-11-14T09:27:05.055318+00:00",
+        "version": {
+          "map": "scarwood",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3403,
+            "y": 5358,
+            "fish": [
+              {
+                "name": "Jumping Damselfish",
+                "wiki": "https://monstersandmemories.wiki/items/jumping-damselfish",
+                "wikiId": "item-jumping-damselfish"
+              },
+              {
+                "name": "Mossveil Catfish",
+                "wiki": "https://monstersandmemories.wiki/items/mossveil-catfish",
+                "wikiId": "item-mossveil-catfish"
+              }
+            ],
+            "name": "Ruins fishing spot",
+            "note": "",
+            "category": "Fishing spot"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2109,
+        "payloadHash": "f2e0a17eeed18748737bdc92ac4f069df6530ddb7c44ed3c54574b4498369ce6",
+        "updatedAt": "2026-11-14T09:27:05.050488+00:00",
+        "version": {
+          "map": "great-cavern-sea",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "community-1468",
+          "payload": {
+            "to": [
+              5107,
+              8058
+            ],
+            "from": [
+              5136,
+              8115
+            ],
+            "name": "Elder Cavrisse"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2110,
+        "payloadHash": "208439d221396711389764f843decf63f2dad47f741ba8d7488d9f01f2d0910c",
+        "updatedAt": "2026-11-14T09:27:05.052003+00:00",
+        "version": {
+          "map": "glass-flats",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "tarakhan",
+          "payload": {
+            "to": [
+              3591,
+              6045
+            ],
+            "from": [
+              3140,
+              6343
+            ],
+            "name": "Tarakhan the Boulder",
+            "approximate": false
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2115,
+        "payloadHash": "f6b38d848b00aff9befdd38eb67086ad525afbebc53da8dece8fdcbb53129969",
+        "updatedAt": "2026-11-14T09:27:05.055443+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1132,
+            "y": 4011,
+            "name": "Barkmother Aelindra",
+            "note": "Common: Sleek Mail Leggings\nAC 30 STR 5 HP 25\nBRD, CLR FTR INQ PAL RNG ROG SHD SHM",
+            "level": "level-1",
+            "ambush": false,
+            "levels": [
+              41,
+              41
+            ],
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2116,
+        "payloadHash": "aa7df8af43ca2fbc8d75a8d8754e12b4f98763d2c48aaad0cab234a12ff4d134",
+        "updatedAt": "2026-11-14T09:27:05.0491+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "move-label",
+          "target_id": "druids",
+          "payload": {
+            "to": [
+              3863,
+              3075
+            ],
+            "from": [
+              3487,
+              3069
+            ],
+            "name": "Druids"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2117,
+        "payloadHash": "0de74946ccc5475a68fe44e5425cabfb0e9c4edcdc01f9ab428c67094be4aa09",
+        "updatedAt": "2026-11-14T09:27:05.05727+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1438",
+          "payload": {
+            "from": {
+              "x": 2596,
+              "y": 2857,
+              "mobs": [
+                {
+                  "name": "A palm weaver",
+                  "wiki": "https://monstersandmemories.wiki/npcs/a-palm-weaver",
+                  "wikiId": "npc-a-palm-weaver"
+                },
+                {
+                  "name": "A palm hunter",
+                  "wiki": "https://monstersandmemories.wiki/npcs/a-palm-hunter",
+                  "wikiId": "npc-a-palm-hunter"
+                },
+                {
+                  "name": "A palm creeper",
+                  "wiki": "https://monstersandmemories.wiki/npcs/a-palm-creeper",
+                  "wikiId": "npc-a-palm-creeper"
+                }
+              ],
+              "name": "Palm Spiders",
+              "note": "Weavers can root, Creepers are in stealth.",
+              "levels": [
+                21,
+                23
+              ],
+              "category": "Mob camp"
+            },
+            "name": "Palm Spiders",
+            "note": "Weavers can root, Creepers are in stealth. They patrol throughout these woods.",
+            "shape": {
+              "form": "outline",
+              "kind": "area",
+              "points": [
+                [
+                  2741,
+                  2895
+                ],
+                [
+                  2819,
+                  2904
+                ],
+                [
+                  2822,
+                  2826
+                ],
+                [
+                  2912,
+                  2904
+                ],
+                [
+                  2998,
+                  2973
+                ],
+                [
+                  3050,
+                  3080
+                ],
+                [
+                  3014,
+                  3177
+                ],
+                [
+                  2989,
+                  3249
+                ],
+                [
+                  2967,
+                  3335
+                ],
+                [
+                  2954,
+                  3372
+                ],
+                [
+                  2874,
+                  3417
+                ],
+                [
+                  2796,
+                  3444
+                ],
+                [
+                  2742,
+                  3480
+                ],
+                [
+                  2666,
+                  3456
+                ],
+                [
+                  2567,
+                  3354
+                ],
+                [
+                  2507,
+                  3263
+                ],
+                [
+                  2623,
+                  3224
+                ],
+                [
+                  2620,
+                  3163
+                ],
+                [
+                  2651,
+                  3100
+                ],
+                [
+                  2590,
+                  3092
+                ],
+                [
+                  2518,
+                  3092
+                ],
+                [
+                  2488,
+                  3042
+                ],
+                [
+                  2562,
+                  2965
+                ],
+                [
+                  2587,
+                  2890
+                ],
+                [
+                  2648,
+                  2866
+                ]
+              ]
+            }
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2119,
+        "payloadHash": "f458e95995c4d445783139fb418695a7c6f815e1961c6a37a20eae01d341138c",
+        "updatedAt": "2026-11-14T09:27:05.057437+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2541,
+            "y": 10108,
+            "mobs": [
+              {
+                "name": "A spectre",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-spectre",
+                "wikiId": "npc-a-spectre"
+              }
+            ],
+            "name": "Spectres",
+            "note": "",
+            "levels": [
+              29,
+              29
+            ],
+            "category": "Mob camp"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2120,
+        "payloadHash": "3ee18eff51b04d6dafc4850a2753d9c5888c6a9cd13cc12977edeaa58d3ab1aa",
+        "updatedAt": "2026-11-14T09:27:05.057549+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "wanted-sharkie",
+          "payload": {
+            "to": [
+              3097,
+              12720
+            ],
+            "from": [
+              3587,
+              13115
+            ],
+            "name": "Sharkie",
+            "approximate": false
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2122,
+        "payloadHash": "82eba0f17ac6b8237e1c42475ff391931b4fc02fe51d6e5c89ae7b601c71cebe",
+        "updatedAt": "2026-11-14T09:27:05.061813+00:00",
+        "version": {
+          "map": "glinting-hollow",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 745,
+            "y": 2053,
+            "name": "Hrask",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/hrask",
+            "bounty": "npc-hrask",
+            "levels": [
+              45,
+              45
+            ],
+            "wikiId": "npc-hrask",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2123,
+        "payloadHash": "1ad2685e36a0e8040b2871333ef8f10831b1e7ba54554cbdcbdc58cebcfdb017",
+        "updatedAt": "2026-11-14T09:27:05.061917+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1724,
+            "y": 4405,
+            "name": "Obelisk: Rite of Fortitude",
+            "note": "The Rites of the Wyrmsbane: Aspirant's Pilgrimage, location 1. Cloth Wyrmsbane armor quest.",
+            "category": "Quest"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2124,
+        "payloadHash": "e94653c40306cc17a14451f5b1abbf292d6b1403d1b7db9b7e9d88b0b29e9ef8",
+        "updatedAt": "2026-11-14T09:27:05.057617+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "wanted-baroness-qi",
+          "payload": {
+            "to": [
+              6102,
+              3335
+            ],
+            "from": [
+              5017,
+              3259
+            ],
+            "name": "Baroness Qi"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2125,
+        "payloadHash": "22f1134e400e7d30b8bb3a778ba41a733ce3a136d563565b6f5a88b4c18270f8",
+        "updatedAt": "2026-11-14T09:27:05.052227+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "wanted-baron-xio",
+          "payload": {
+            "to": [
+              5015,
+              3268
+            ],
+            "from": [
+              6098,
+              3317
+            ],
+            "name": "Baron Xio"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2127,
+        "payloadHash": "07773bdfbe0b5cdf5ad001f75bec69fdd35416a02a8c046b806e7fe7b89109ce",
+        "updatedAt": "2026-11-14T09:27:05.062019+00:00",
+        "version": {
+          "map": "glass-flats",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "tarakhan",
+          "payload": {
+            "to": [
+              3595,
+              6030
+            ],
+            "from": [
+              3591,
+              6045
+            ],
+            "name": "Tarakhan the Boulder",
+            "approximate": false
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2130,
+        "payloadHash": "c9a272d5e511e13aed33abbee5c8f70ca4621b505a44ef24993a4e61ba78b538",
+        "updatedAt": "2026-11-14T09:27:05.057683+00:00",
+        "version": {
+          "map": "vale-of-zintar",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4479,
+            "y": 1856,
+            "fish": [
+              {
+                "name": "Jumping Damselfish",
+                "wiki": "https://monstersandmemories.wiki/items/jumping-damselfish",
+                "wikiId": "item-jumping-damselfish"
+              },
+              {
+                "name": "Crimsonscale Carp",
+                "wiki": "https://monstersandmemories.wiki/items/crimsonscale-carp",
+                "wikiId": "item-crimsonscale-carp"
+              },
+              {
+                "name": "Leytouched Mackerel",
+                "wiki": "https://monstersandmemories.wiki/items/leytouched-mackerel",
+                "wikiId": "item-leytouched-mackerel"
+              }
+            ],
+            "name": "Giant's Pond",
+            "note": "Fishing ~215+",
+            "category": "Fishing spot"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2132,
+        "payloadHash": "1d0ddb8146a30cf8998e161d5821eeb88577e0e70c591a3f92fdc8e17ee7ac58",
+        "updatedAt": "2026-11-14T09:27:05.057788+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4897,
+            "y": 5253,
+            "name": "Old Gholruun",
+            "note": "Giant alligator NPC, likely added with the 11/12/2026 patch.  Dropped fontpearl which can be turned in to Warden Neh'ma for the grate key to the locked grate in Shaded Dunes, and Half Cloak of Gholruun. ac6 str3 sta4  Sv Cold +2 all/all back slot.\n\nUnsure yet if other alligators are PH or it's a long spawn.",
+            "wiki": "https://monstersandmemories.miraheze.org/wiki/Old_Gholruun",
+            "ambush": false,
+            "levels": [
+              32,
+              32
+            ],
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2133,
+        "payloadHash": "1f076ac4dae4cff6002e11702c4a426ed79c72086423db0b456730eedcfca957",
+        "updatedAt": "2026-11-14T09:27:05.062071+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2132",
+          "payload": {
+            "from": {
+              "x": 4897,
+              "y": 5253,
+              "name": "Old Gholruun",
+              "note": "Giant alligator NPC, likely added with the 11/12/2026 patch.  Dropped fontpearl which can be turned in to Warden Neh'ma for the grate key to the locked grate in Shaded Dunes, and Half Cloak of Gholruun. ac6 str3 sta4  Sv Cold +2 all/all back slot.\n\nUnsure yet if other alligators are PH or it's a long spawn.",
+              "ambush": false,
+              "levels": [
+                32,
+                32
+              ],
+              "category": "Named mob"
+            },
+            "name": "Old Gholruun",
+            "shape": {
+              "kind": "path",
+              "loop": true,
+              "points": [
+                [
+                  5295,
+                  4960
+                ],
+                [
+                  5052,
+                  4993
+                ],
+                [
+                  5072,
+                  5374
+                ],
+                [
+                  5319,
+                  5225
+                ]
+              ]
+            },
+            "levels": [
+              25,
+              25
+            ]
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2134,
+        "payloadHash": "d9945e3656359ed3be65ed9c244e22cf7f887a2e0982f616dfcfe6cb065e2fcc",
+        "updatedAt": "2026-11-14T09:27:05.062238+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "toilmaster-vorith",
+          "payload": {
+            "from": {
+              "x": 5096,
+              "y": 3911,
+              "name": "Toilmaster Verith",
+              "note": "At the bridge. Starter quest.",
+              "category": "Quest NPC"
+            },
+            "name": "Toilmaster Verith",
+            "wiki": "https://monstersandmemories.wiki/npcs/toilmaster-verith",
+            "wikiId": "npc-toilmaster-verith"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2135,
+        "payloadHash": "f50b15f6e375db170a8fc985ee72254c291d67a30dd49cbd046ead22a6ad3966",
+        "updatedAt": "2026-11-14T09:27:05.057892+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-2",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4349,
+            "y": 1704,
+            "name": "A destitute chaplain",
+            "note": "named that drops loot",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-destitute-chaplain",
+            "level": "level-2",
+            "wikiId": "npc-a-destitute-chaplain",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2136,
+        "payloadHash": "a08f49fa1f973213e433e4893c855adb641151d689a7966db37c8888ed80fa57",
+        "updatedAt": "2026-11-14T09:27:05.057987+00:00",
+        "version": {
+          "map": "ancient-crypt",
+          "level": "floor-1",
+          "kind": "move-marker",
+          "target_id": "brahson-the-butcher",
+          "payload": {
+            "to": [
+              2091.85,
+              3062.95
+            ],
+            "from": [
+              2091.85,
+              3062.95
+            ],
+            "name": "Brahson the Butcher",
+            "approximate": false
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2138,
+        "payloadHash": "2ab44394295d540fdf0cf7d0ee2a64f3672ca9dbddf0b1d387f01de16185760c",
+        "updatedAt": "2026-11-14T09:27:05.065631+00:00",
+        "version": {
+          "map": "sunken-resort",
+          "level": "floor-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 721,
+            "y": 2499,
+            "name": "an ethereal corpse",
+            "note": "Sunken Resort - Wisp Air Pocket - PH is a flickering echo.",
+            "wiki": "https://monstersandmemories.wiki/npcs/an-ethereal-corpse",
+            "level": "floor-4",
+            "ambush": false,
+            "levels": [
+              33,
+              33
+            ],
+            "quests": false,
+            "wikiId": "npc-an-ethereal-corpse",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2139,
+        "payloadHash": "ca51a833afcada9243ed091930e0b56129cd4a9306463dd26ed138ac56bbe988",
+        "updatedAt": "2026-11-14T09:27:05.049996+00:00",
+        "version": {
+          "map": "keepers-bight",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2949,
+            "y": 2931,
+            "name": "Timberwolf exchange",
+            "note": "Bank",
+            "category": "Bank"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2140,
+        "payloadHash": "5bba97baa20897c76a5a0b1ebc5d019b5880dd17e264ab96dba17c604f0b316f",
+        "updatedAt": "2026-11-14T09:27:05.058056+00:00",
+        "version": {
+          "map": "keepers-bight",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3037,
+            "y": 2880,
+            "name": "Sigil and Spark",
+            "note": "",
+            "trade": "(Dis)Enchanting",
+            "category": "Tradeskill"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2141,
+        "payloadHash": "6527bfe530cc932c712d149e00603956b2dc657fbb1d44dbb601c1abb84f1c83",
+        "updatedAt": "2026-11-14T09:27:05.058156+00:00",
+        "version": {
+          "map": "keepers-bight",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3053,
+            "y": 2801,
+            "name": "The Polished Pebble",
+            "note": "",
+            "trade": "Jewelcrafting",
+            "category": "Tradeskill"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2142,
+        "payloadHash": "1d1d5ce530386e94bf87197800d632566e51a9aaecb32bb53020891fe37e39f7",
+        "updatedAt": "2026-11-14T09:27:05.058249+00:00",
+        "version": {
+          "map": "keepers-bight",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3059,
+            "y": 2648,
+            "name": "Penshaw Infirmary",
+            "note": "Survivalist and Bind wound merchants",
+            "trade": "Survival",
+            "category": "Tradeskill"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2143,
+        "payloadHash": "d770fbb9fd801d0a7eb3b62f2481e76830a75ae5362c06577a6b780374b75a46",
+        "updatedAt": "2026-11-14T09:27:05.065786+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "wiki-5",
+          "payload": {
+            "from": {
+              "x": 897,
+              "y": 1213,
+              "name": "Stable — Wayfarer’s Hospice",
+              "note": "",
+              "category": "Stable"
+            },
+            "name": "Stable — Wayfarer’s Hospice",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-stablemaster",
+            "wikiId": "npc-a-stablemaster"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2144,
+        "payloadHash": "da6215a4b7d1125b2f0ec6dd16e78237f24b2e09a52c7aa1b54881d21aad11a1",
+        "updatedAt": "2026-11-14T09:27:05.059169+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2138,
+            "y": 1097,
+            "name": "A wizard scribe",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-wizard-scribe",
+            "bounty": "npc-a-wizard-scribe",
+            "vendor": "Spell scribe",
+            "wikiId": "npc-a-wizard-scribe",
+            "category": "Vendor",
+            "priority": true
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2145,
+        "payloadHash": "1a3b860c946bfde4445bf25000cf76179f116fba3b5cb1a63cd61a18416e4ba9",
+        "updatedAt": "2026-11-14T09:27:05.05834+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1522,
+            "y": 1702,
+            "name": "Reza Ilfara",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/reza-ilfara",
+            "bounty": "npc-reza-ilfara",
+            "wikiId": "npc-reza-ilfara",
+            "category": "Vendor",
+            "priority": true
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2146,
+        "payloadHash": "1275cbd20479fcc0c9fecb04fa745d545831cc57fc66cecb69bfcab73050db87",
+        "updatedAt": "2026-11-14T09:27:05.058467+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2255,
+            "y": 1026,
+            "name": "Petra Gyle",
+            "note": "on top of the wall",
+            "wiki": "https://monstersandmemories.wiki/npcs/petra-gyle",
+            "bounty": "npc-petra-gyle",
+            "wikiId": "npc-petra-gyle",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2148,
+        "payloadHash": "adb678c5dccf26187de971201d98a174b75c08f7feed3533b8741c0ea168e19e",
+        "updatedAt": "2026-11-14T09:27:05.058585+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2263,
+            "y": 1018,
+            "name": "Instructor Afzal",
+            "note": "inside the building",
+            "wiki": "https://monstersandmemories.wiki/npcs/instructor-afzal",
+            "bounty": "npc-instructor-afzal",
+            "wikiId": "npc-instructor-afzal",
+            "classes": [
+              "Enchanter"
+            ],
+            "category": "Class trainer",
+            "priority": true
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2149,
+        "payloadHash": "904b811eafc9bf6239363abe176cd51c0a490cc388527f443049a7ef5f3a6d55",
+        "updatedAt": "2026-11-14T09:27:05.058746+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2231,
+            "y": 980,
+            "name": "Enchanter Haffiz",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/enchanter-haffiz",
+            "trade": "(Dis)Enchanting",
+            "bounty": "npc-enchanter-haffiz",
+            "wikiId": "npc-enchanter-haffiz",
+            "category": "Tradeskill",
+            "priority": true
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2154,
+        "payloadHash": "13df1f407411fb4f91ced390c6d4dbe9ecffa9f6e8b954b8de5927c9a6f5f56a",
+        "updatedAt": "2026-11-14T09:27:05.058864+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 899,
+            "y": 1291,
+            "name": "Guard Andreas",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/guard-andreas",
+            "bounty": "npc-guard-andreas",
+            "wikiId": "npc-guard-andreas",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2155,
+        "payloadHash": "4985087f7d5a07b2ea838440bd5c58b4db6dad436f081a0ad18fd213cfbf9e33",
+        "updatedAt": "2026-11-14T09:27:05.05897+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 901,
+            "y": 1313,
+            "name": "Guard Xavier",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/guard-xavier",
+            "bounty": "npc-guard-xavier",
+            "wikiId": "npc-guard-xavier",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2156,
+        "payloadHash": "0454ea226736f9f512de4e131f532e454e99b380ae615670518b192afb6b55b2",
+        "updatedAt": "2026-11-14T09:27:05.059363+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2195,
+            "y": 1032,
+            "name": "Inquisitor Selpha",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/inquisitor-selpha",
+            "bounty": "npc-inquisitor-selpha",
+            "wikiId": "npc-inquisitor-selpha",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2157,
+        "payloadHash": "943513ab354af9bcafeabf46e70f61d97bbb958cfa7616ccb0d1b381d6768c25",
+        "updatedAt": "2026-11-14T09:27:05.059073+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2244,
+            "y": 1021,
+            "name": "Registrar Vauquelin",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/registrar-vauquelin",
+            "bounty": "npc-registrar-vauquelin",
+            "wikiId": "npc-registrar-vauquelin",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2158,
+        "payloadHash": "0bae376b7c21865db0c093ec1a84abde43fc443c14c58869ea60473086a7d6ea",
+        "updatedAt": "2026-11-14T09:27:05.059269+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2264,
+            "y": 967,
+            "name": "Spellbinder Kharash",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/spellbinder-kharash",
+            "bounty": "npc-spellbinder-kharash",
+            "wikiId": "npc-spellbinder-kharash",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2159,
+        "payloadHash": "b214bcc6ad794d29f076bb0924da2e50d6eb5fd6746cc2493af34cf51d0cf288",
+        "updatedAt": "2026-11-14T09:27:05.059488+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2139,
+            "y": 1089,
+            "name": "Rallin Wizzentrop",
+            "note": "further up the tower, in a \"between\" floor",
+            "wiki": "https://monstersandmemories.wiki/npcs/rallin-wizzentrop",
+            "bounty": "npc-rallin-wizzentrop",
+            "wikiId": "npc-rallin-wizzentrop",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2160,
+        "payloadHash": "14da69d8acef6d7dd31c5954fd2ad9073010ccfc35055f4a2b78c83607cd46de",
+        "updatedAt": "2026-11-14T09:27:05.059594+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2134,
+            "y": 1086,
+            "name": "Domas Starseeker",
+            "note": "at the teleport location when moving up the tower",
+            "wiki": "https://monstersandmemories.wiki/npcs/domas-starseeker",
+            "bounty": "npc-domas-starseeker",
+            "wikiId": "npc-domas-starseeker",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2161,
+        "payloadHash": "653758fe53d7b9e50e395f623cde4762f0bd0957fecca3fab793e3d5e1d82ee5",
+        "updatedAt": "2026-11-14T09:27:05.059697+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2130,
+            "y": 1091,
+            "name": "Jabir Il-hamar",
+            "note": "on the balcony next to the teleporter, almost at the top of the tower",
+            "wiki": "https://monstersandmemories.wiki/npcs/jabir-il-hamar",
+            "bounty": "npc-jabir-il-hamar",
+            "wikiId": "npc-jabir-il-hamar",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2162,
+        "payloadHash": "473042dbb25b2328b71685c5f72d5ce56e36b407e9c57abb0c4c45b97b5e7eb9",
+        "updatedAt": "2026-11-14T09:27:05.059806+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2136,
+            "y": 1096,
+            "name": "Olvin Viscus",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/olvin-viscus",
+            "bounty": "npc-olvin-viscus",
+            "wikiId": "npc-olvin-viscus",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2163,
+        "payloadHash": "38ebc012c669bebcee98f696d5836e3c13f774bbe6f90945ac230a89dcdf45f1",
+        "updatedAt": "2026-11-14T09:27:05.059906+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2143,
+            "y": 1093,
+            "name": "Veygan Antorious",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/veygan-antorious",
+            "bounty": "npc-veygan-antorious",
+            "wikiId": "npc-veygan-antorious",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2164,
+        "payloadHash": "40eec5212a437a59484c3516d962b5325f8e42023c7d79d2a6ce7f2a96fa7dcc",
+        "updatedAt": "2026-11-14T09:27:05.060011+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1560,
+            "y": 1551,
+            "name": "Tralin",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/tralin",
+            "bounty": "npc-tralin",
+            "wikiId": "npc-tralin",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2166,
+        "payloadHash": "9bc5cbc52d7727d6070e4728cd857b6e8c52f7a31e2aa16332d6772216935746",
+        "updatedAt": "2026-11-14T09:27:05.060112+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1191,
+            "y": 1591,
+            "name": "Ringmaster Vorn",
+            "note": "Access to the underground through the Claw Compound (building with the yellow banners and Claw Enforcers).\nTo gain access, one needs to loot a \"Gilded Claw Compound Key\"\n\nhttps://monstersandmemories.wiki/items/gilded-claw-compound-key",
+            "wiki": "https://monstersandmemories.wiki/npcs/ringmaster-vorn",
+            "bounty": "npc-ringmaster-vorn",
+            "wikiId": "npc-ringmaster-vorn",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2167,
+        "payloadHash": "63f6017eff10f4e4257789327bd1e56972cb6ba389cdf04cebadcd4f5207c21b",
+        "updatedAt": "2026-11-14T09:27:05.06589+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1235,
+            "y": 1588,
+            "name": "Claw Compound",
+            "note": "",
+            "category": "Personal",
+            "noteType": "label"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2168,
+        "payloadHash": "c2addd663e888806eb4a46a6325dbadeb3094d09a3949e2c0c7b470d191b482d",
+        "updatedAt": "2026-11-14T09:27:05.060211+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 781,
+            "y": 1949,
+            "name": "Ripper",
+            "note": "sitting in the water, having a bath",
+            "wiki": "https://monstersandmemories.wiki/npcs/ripper",
+            "bounty": "npc-ripper",
+            "wikiId": "npc-ripper",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2169,
+        "payloadHash": "68c9fa32835588981701f8887b92a0c8b5634cd10cf44071fb46eaa821c80872",
+        "updatedAt": "2026-11-14T09:27:05.065989+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 592,
+            "y": 1126,
+            "name": "Assistant Researcher Nimvari",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/assistant-researcher-nimvari",
+            "wikiId": "npc-assistant-researcher-nimvari",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2170,
+        "payloadHash": "f038f2b0a6b26e4394eb654fff05185fefbd0afbbf0ee044f539fd0bf37d4ad3",
+        "updatedAt": "2026-11-14T09:27:05.060309+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1261,
+            "y": 900,
+            "name": "A priest of The Matswar",
+            "note": "Hall of Hallowed Bones, in the Necropolis",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-priest-of-the-matswar",
+            "wikiId": "npc-a-priest-of-the-matswar",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2171,
+        "payloadHash": "eb020d7102c797ae4f0233f3ce4a7928c356bbf4abeac58170be04bf686896fd",
+        "updatedAt": "2026-11-14T09:27:05.066104+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 902,
+            "y": 1470,
+            "name": "Guard Adnan",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/guard-adnan",
+            "wikiId": "npc-guard-adnan",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2172,
+        "payloadHash": "c218bb878f052e64018e8e7135d7d6feb9efff8514552c0a39ea8e2ef712b4ae",
+        "updatedAt": "2026-11-14T09:27:05.066206+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 901,
+            "y": 1445,
+            "name": "Guard Amir",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/guard-amir",
+            "wikiId": "npc-guard-amir",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2173,
+        "payloadHash": "e4b81ccfe498d96fc26d528b8112e5834c2e4d5b050ce39418b09e0afe9c8fc0",
+        "updatedAt": "2026-11-14T09:27:05.060423+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2805,
+            "y": 4498,
+            "name": "Fishing pond near beetles",
+            "note": "Able to fish here with current skill at 161.",
+            "category": "Fishing spot"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2174,
+        "payloadHash": "b762c46a251a19633aa00493390022bf70d851b12125849f0185309c40c9a364",
+        "updatedAt": "2026-11-14T09:27:05.060696+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1351,
+            "y": 5301,
+            "name": "Waterseeder Ohmvuun",
+            "note": "When hailed in common: \"Not Sorted yet, that one.\"",
+            "color": "#b5861f",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2175,
+        "payloadHash": "c3a5b69ee6e9c9b87a0bf2dd1980a31eae9bc002bb1d705826cafb382fdfebad",
+        "updatedAt": "2026-11-14T09:27:05.060587+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1364,
+            "y": 5347,
+            "name": "Culler of Sporelings",
+            "note": "When hailed in common: : \"New on the ground. Gills, in the rows.:\"",
+            "category": "Notable NPC"
           },
           "credit": false
         }

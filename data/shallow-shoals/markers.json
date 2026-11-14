@@ -54,11 +54,12 @@
   "id": "barkeep-glior",
   "name": "Barkeep Glior",
   "category": "Quest NPC",
-  "x": 3500,
-  "y": 12800,
+  "x": 3634,
+  "y": 13230,
   "minZoom": 3,
-  "approximate": true,
-  "note": "Pirate Island: merchant and quest giver (“Ghost Haul”, “Crates for Zahara”)."
+  "approximate": false,
+  "note": "Pirate Island: merchant and quest giver (“Ghost Haul”, “Crates for Zahara”).\nReturning the \"Coded Note\" provides 1silver, and Cossa's Crew and Cossa Pirates faction.",
+  "community": true
  },
  {
   "id": "werejackal-named",
@@ -361,16 +362,17 @@
   "name": "Sharkie",
   "category": "Named mob",
   "note": "Pirate Island.",
-  "x": 3587,
-  "y": 13115,
-  "approximate": true,
+  "x": 3097,
+  "y": 12720,
+  "approximate": false,
   "minZoom": 3,
   "levels": [
    35,
    35
   ],
   "wiki": "https://monstersandmemories.wiki/npcs/sharkie",
-  "wikiId": "npc-sharkie"
+  "wikiId": "npc-sharkie",
+  "community": true
  },
  {
   "id": "wanted-captain-zaedin-rahal",
@@ -614,5 +616,114 @@
    45
   ],
   "ambush": false
+ },
+ {
+  "id": "community-2054",
+  "community": true,
+  "name": "Salt Elementals",
+  "note": "",
+  "x": 2717,
+  "y": 2614,
+  "category": "Mob camp",
+  "mobs": [
+   {
+    "name": "A salt elemental",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-salt-elemental",
+    "wikiId": "npc-a-salt-elemental"
+   }
+  ],
+  "shape": {
+   "form": "rect",
+   "kind": "area",
+   "points": [
+    [
+     2556,
+     2497
+    ],
+    [
+     2878,
+     2497
+    ],
+    [
+     2878,
+     2730
+    ],
+    [
+     2556,
+     2730
+    ]
+   ]
+  }
+ },
+ {
+  "id": "community-2070",
+  "community": true,
+  "name": "Sand Giants",
+  "note": "",
+  "x": 6346,
+  "y": 8617,
+  "category": "Mob camp",
+  "levels": [
+   44,
+   46
+  ],
+  "mobs": [
+   {
+    "name": "a sand giant suncaller"
+   },
+   {
+    "name": "a sand giant raider",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-sand-giant-raider",
+    "wikiId": "npc-a-sand-giant-raider"
+   },
+   {
+    "name": "a sand giant geomancer"
+   },
+   {
+    "name": "a sand giant fakir"
+   }
+  ],
+  "shape": {
+   "form": "rect",
+   "kind": "area",
+   "points": [
+    [
+     5883,
+     7411
+    ],
+    [
+     6808,
+     7411
+    ],
+    [
+     6808,
+     9823
+    ],
+    [
+     5883,
+     9823
+    ]
+   ]
+  }
+ },
+ {
+  "id": "community-2119",
+  "community": true,
+  "name": "Spectres",
+  "note": "",
+  "x": 2541,
+  "y": 10108,
+  "category": "Mob camp",
+  "levels": [
+   29,
+   29
+  ],
+  "mobs": [
+   {
+    "name": "A spectre",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-spectre",
+    "wikiId": "npc-a-spectre"
+   }
+  ]
  }
 ]

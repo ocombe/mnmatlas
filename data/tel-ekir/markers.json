@@ -1249,5 +1249,73 @@
   "category": "Vendor",
   "wiki": "https://monstersandmemories.wiki/npcs/an-ashira-supplier",
   "wikiId": "npc-an-ashira-supplier"
+ },
+ {
+  "id": "community-2038",
+  "community": true,
+  "name": "Roa the Huntress",
+  "note": "ph an ashira spearthrower",
+  "x": 2184,
+  "y": 2389,
+  "level": "floor-3",
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/roa-the-huntress",
+  "wikiId": "npc-roa-the-huntress"
+ },
+ {
+  "id": "community-2056",
+  "community": true,
+  "name": "Thirsty Sharab",
+  "note": "",
+  "x": 2224,
+  "y": 1370,
+  "level": "floor-2",
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/thirsty-sharab",
+  "wikiId": "npc-thirsty-sharab"
+ },
+ {
+  "id": "community-2057",
+  "community": true,
+  "name": "Font Seeress Jumana",
+  "note": "",
+  "x": 1791,
+  "y": 1149,
+  "level": "floor-1",
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/font-seeress-jumana",
+  "wikiId": "npc-font-seeress-jumana",
+  "levels": [
+   32,
+   32
+  ]
+ },
+ {
+  "id": "community-2064",
+  "community": true,
+  "name": "Tanner Daba",
+  "note": "Take second level bridge going downward and then head inside to the right",
+  "x": 2286,
+  "y": 1176,
+  "level": "floor-1",
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/tanner-daba",
+  "wikiId": "npc-tanner-daba"
+ },
+ {
+  "id": "community-2092",
+  "community": true,
+  "name": "Duneseer Hadi",
+  "note": "",
+  "x": 2204,
+  "y": 1460,
+  "level": "floor-1",
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/duneseer-hadi",
+  "wikiId": "npc-duneseer-hadi",
+  "levels": [
+   22,
+   22
+  ]
  }
 ]

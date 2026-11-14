@@ -155,7 +155,7 @@
   ],
   "x": 1608,
   "y": 4684,
-  "approximate": true,
+  "approximate": false,
   "note": "Wanders the beach between the beach giants and the Fallen Pass zone line.",
   "minZoom": 3,
   "wiki": "https://monstersandmemories.wiki/npcs/hemalmula-the-hunter",
@@ -478,6 +478,32 @@
     "name": "Raw Bay Crab",
     "wiki": "https://monstersandmemories.wiki/items/raw-bay-crab",
     "wikiId": "item-raw-bay-crab"
+   }
+  ]
+ },
+ {
+  "id": "community-2130",
+  "community": true,
+  "name": "Giant's Pond",
+  "note": "Fishing ~215+",
+  "x": 4479,
+  "y": 1856,
+  "category": "Fishing spot",
+  "fish": [
+   {
+    "name": "Jumping Damselfish",
+    "wiki": "https://monstersandmemories.wiki/items/jumping-damselfish",
+    "wikiId": "item-jumping-damselfish"
+   },
+   {
+    "name": "Crimsonscale Carp",
+    "wiki": "https://monstersandmemories.wiki/items/crimsonscale-carp",
+    "wikiId": "item-crimsonscale-carp"
+   },
+   {
+    "name": "Leytouched Mackerel",
+    "wiki": "https://monstersandmemories.wiki/items/leytouched-mackerel",
+    "wikiId": "item-leytouched-mackerel"
    }
   ]
  }

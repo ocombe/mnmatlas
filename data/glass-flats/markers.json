@@ -192,13 +192,14 @@
    40,
    40
   ],
-  "x": 3140,
-  "y": 6343,
-  "approximate": true,
+  "x": 3595,
+  "y": 6030,
+  "approximate": false,
   "note": "Up on a ledge of the highwaymen camp.",
   "minZoom": 3,
   "wiki": "https://monstersandmemories.wiki/npcs/tarakhan-the-boulder",
-  "wikiId": "npc-tarakhan-the-boulder"
+  "wikiId": "npc-tarakhan-the-boulder",
+  "community": true
  },
  {
   "id": "soraya",
@@ -579,8 +580,8 @@
   "community": true,
   "name": "Joining the Red Mantles - Red Flag",
   "note": "",
-  "x": 8699,
-  "y": 5601,
+  "x": 8689,
+  "y": 5624,
   "category": "Quest"
  },
  {
@@ -675,5 +676,18 @@
    56
   ],
   "ambush": false
+ },
+ {
+  "id": "community-2091",
+  "community": true,
+  "name": "Basilisks",
+  "note": "",
+  "x": 6973,
+  "y": 6136,
+  "category": "Mob camp",
+  "levels": [
+   30,
+   30
+  ]
  }
 ]

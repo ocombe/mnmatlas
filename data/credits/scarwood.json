@@ -39,6 +39,10 @@
     {
       "name": "erncollects",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1679": [
@@ -61,12 +65,20 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": "purebeard",
+      "what": "moved"
     }
   ],
   "marker:community-1903": [
     {
       "name": "engy8920",
       "what": "added"
+    },
+    {
+      "name": "purebeard",
+      "what": "moved"
     }
   ],
   "marker:community-1972": [
@@ -90,6 +102,12 @@
   "marker:community-2024": [
     {
       "name": "ozna77",
+      "what": "added"
+    }
+  ],
+  "marker:community-2106": [
+    {
+      "name": "raenardo",
       "what": "added"
     }
   ]

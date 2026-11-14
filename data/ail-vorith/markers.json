@@ -395,7 +395,9 @@
     "y": 3911,
     "note": "At the bridge. Starter quest.",
     "community": true,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/toilmaster-verith",
+    "wikiId": "npc-toilmaster-verith"
   },
   {
     "id": "toilmistress-rallvessa",
@@ -3162,7 +3164,9 @@
       31,
       31
     ],
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/soulstitch",
+    "wikiId": "npc-soulstitch"
   },
   {
     "id": "community-1680",
@@ -3351,5 +3355,17 @@
     "level": "city",
     "category": "Vendor",
     "vendor": "Reagent vendor"
+  },
+  {
+    "id": "community-2060",
+    "community": true,
+    "name": "Bubbles",
+    "note": "",
+    "x": 2188,
+    "y": 2626,
+    "level": "city",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/bubbles",
+    "wikiId": "npc-bubbles"
   }
 ]

@@ -1606,8 +1606,8 @@
     "community": true,
     "name": "Grifty",
     "note": "Outside the Western District gate, Underdocks",
-    "x": 1894,
-    "y": 3344,
+    "x": 1933,
+    "y": 3086,
     "level": "lower",
     "category": "Vendor",
     "wiki": "https://monstersandmemories.wiki/npcs/grifty",
@@ -1989,5 +1989,39 @@
         ]
       ]
     }
+  },
+  {
+    "id": "community-2044",
+    "community": true,
+    "name": "Veldara Stillflask",
+    "note": "Bottom floor of building under Alchemist Maverak",
+    "x": 2659,
+    "y": 4816,
+    "level": "lower",
+    "category": "Vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/veldara-stillflask",
+    "wikiId": "npc-veldara-stillflask"
+  },
+  {
+    "id": "community-2066",
+    "community": true,
+    "name": "Sawmill",
+    "note": "Sawmill for making boards out of raw wood.",
+    "x": 4583,
+    "y": 5750,
+    "level": "lower",
+    "category": "Tradeskill",
+    "trade": "Carpentry / Woodworking"
+  },
+  {
+    "id": "community-2067",
+    "community": true,
+    "name": "Carpentry Bench",
+    "note": "Carpentry Bench for making Wood Frames, Panels, Bank Crates and other wooden goods.",
+    "x": 4542,
+    "y": 5826,
+    "level": "lower",
+    "category": "Tradeskill",
+    "trade": "Carpentry / Woodworking"
   }
 ]

@@ -193,5 +193,39 @@
       35
     ],
     "ambush": false
+  },
+  {
+    "id": "community-2073",
+    "community": true,
+    "name": "Lady Seraphine Moonweave",
+    "note": "",
+    "x": 1151,
+    "y": 682,
+    "level": "floor-2",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/lady-seraphine-moonweave",
+    "wikiId": "npc-lady-seraphina-moonweave",
+    "levels": [
+      34,
+      34
+    ]
+  },
+  {
+    "id": "community-2138",
+    "community": true,
+    "name": "an ethereal corpse",
+    "note": "Sunken Resort - Wisp Air Pocket - PH is a flickering echo.",
+    "x": 721,
+    "y": 2499,
+    "level": "floor-4",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-ethereal-corpse",
+    "wikiId": "npc-an-ethereal-corpse",
+    "levels": [
+      33,
+      33
+    ],
+    "ambush": false,
+    "quests": false
   }
 ]

@@ -795,6 +795,10 @@
     {
       "name": "argus_q",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "moved"
     }
   ],
   "marker:community-1416": [
@@ -920,6 +924,24 @@
   "marker:community-1963": [
     {
       "name": ".relyc",
+      "what": "added"
+    }
+  ],
+  "marker:community-2044": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2066": [
+    {
+      "name": "raianatari",
+      "what": "added"
+    }
+  ],
+  "marker:community-2067": [
+    {
+      "name": "raianatari",
       "what": "added"
     }
   ]
