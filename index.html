@@ -7,12 +7,12 @@
  <meta property="og:image" content="https://www.mnmatlas.com/assets/og-card.jpg?v=5"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="MnM Atlas, illustrated maps of Monsters & Memories, beside a watercolour chart of a harbour city.">
  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MnM Atlas"><meta name="twitter:description" content="An illustrated community atlas of Monsters & Memories."><meta name="twitter:image" content="https://www.mnmatlas.com/assets/og-card.jpg?v=5">
  <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="assets/icons/icon-32.png" type="image/png" sizes="32x32"><link rel="icon" href="assets/icons/icon-16.png" type="image/png" sizes="16x16"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><title>MnM Atlas</title>
- <link rel="stylesheet" href="assets/vendor/leaflet.css"><link rel="stylesheet" href="style.css?v=atlas-194"><link rel="stylesheet" href="relief-view.css?v=atlas-2">
+ <link rel="stylesheet" href="assets/vendor/leaflet.css"><link rel="stylesheet" href="style.css?v=atlas-195"><link rel="stylesheet" href="relief-view.css?v=atlas-2">
  <script defer src="assets/vendor/leaflet.js"></script><script defer src="icons.js?v=atlas-161"></script><script defer src="hidden-areas.js?v=atlas-11"></script><script defer src="place-labels.js?v=atlas-160"></script><script defer src="world-zones.js?v=atlas-8"></script><script defer src="sheet-edge.js?v=atlas-5"></script><script defer src="config.js"></script><script defer src="marker-schema.js?v=atlas-162"></script><script defer src="wiki-links.js?v=atlas-163"></script><script defer src="find.js?v=atlas-152"></script><script defer src="searchable-select.js?v=atlas-1"></script><script defer src="changes.js?v=atlas-162"></script><script defer src="shapes.js?v=atlas-2"></script><script defer src="marker-fields.js?v=atlas-190"></script><script defer src="marker-groups.js?v=atlas-194"></script>
 <script defer src="look-for.js?v=atlas-5"></script>
 <template id="lazy-code"><script src="assets/vendor/supabase.js"></script><script src="route-rules.js?v=route-1"></script><script src="itinerary.js?v=route-57"></script><script src="review-desk.js?v=atlas-193"></script></template>
 <script defer src="lazy-code.js?v=atlas-1"></script>
-<script defer src="app.js?v=atlas-194"></script><script defer src="floor-stack.js?v=relief-5"></script><script defer src="review-model.js?v=atlas-188"></script><script defer src="messages.js?v=atlas-188"></script><script defer src="notices.js?v=atlas-189"></script><script defer src="community.js?v=atlas-194"></script><script defer src="shared-packs.js?v=atlas-194"></script>
+<script defer src="app.js?v=atlas-194"></script><script defer src="floor-stack.js?v=relief-5"></script><script defer src="review-model.js?v=atlas-188"></script><script defer src="messages.js?v=atlas-188"></script><script defer src="notices.js?v=atlas-189"></script><script defer src="shared-packs.js?v=atlas-194"></script><script defer src="community.js?v=atlas-194"></script>
 </head>
 <body>
  <header class="masthead">
@@ -38,8 +38,8 @@
     <div id="legacy-notes" hidden><p>Your previous-map notes are kept as a backup.</p><button id="legacy-export">Export previous notes</button></div>
     <div id="alignment-tools" hidden><strong>Edit</strong><p>Drag markers, your notes and place names to where they belong. Click one to change its name or description: your notes change at once, published ones go for review. A moved marker or name can be reset. Done saves in this browser; Cancel puts everything back. Zoom in for more names, or show them all.</p><label class="alignment-label-toggle"><input type="checkbox" id="alignment-all-labels"> Show all labels</label><p id="alignment-count">0 moved</p><button id="alignment-export">Export moved positions</button></div>
     <div class="notes-group"><div class="notes-meta"><p>Your notes stay in this browser.</p><div class="backup"><button id="export">Export</button><span>·</span><button id="import">Import</button><input hidden id="import-file" type="file" accept="application/json,.json"></div></div></div>
+    <footer><div id="map-attribution"></div><button id="about" type="button">About this atlas</button></footer>
    </div>
-   <footer><div id="map-attribution"></div><button id="about" type="button">About this atlas</button></footer>
   </aside>
   <section id="map-frame" class="map-frame" aria-label="Illustrated map">
    <div id="map" tabindex="0" aria-label="Map. Drag to pan, scroll to zoom. Arrow keys to pan, plus and minus to zoom."></div>
