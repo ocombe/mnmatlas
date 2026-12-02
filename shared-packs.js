@@ -8,7 +8,7 @@
 'use strict';
 window.atlasPacks=(()=>{
  const ROW='#shared-packs',MAX=30,uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/,pendingKey='mnmaps-pending-pack',localKey='mnmaps-shared-packs';
- let account=null,adapter=null,ready=false,subs=null,subsReadable=true,loaded={scope:'',at:0,key:'',packs:new Map()},busy=null,linkShown=false;
+ let account=null,adapter=null,ready=false,subs=null,subsReadable=true,loaded={scope:'',at:0,key:'',packs:new Map()},busy=null,linkShown=false,packFilter='';
  const scopeOf=c=>c.id+'-'+c.tileRevision,here=()=>config&&!config.zonesFile?scopeOf(config):'';
  const noteMaps=()=>(registry?.maps||[]).filter(c=>!c.zonesFile&&c.tileRevision),mapTitle=id=>(registry?.maps||[]).find(c=>c.id===id)?.title||id;
  const validSub=s=>s&&typeof s==='object'&&!Array.isArray(s)&&typeof s.id==='string'&&uuid.test(s.id)&&typeof s.on==='boolean'&&typeof s.name==='string'&&s.name.length<=60
@@ -70,13 +70,15 @@ window.atlasPacks=(()=>{
   let box=$('shared-packs');
   if(!box){const after=$('vendor-filter')||$('categories');if(!after)return;box=text('section','','shared-packs');box.id='shared-packs';box.setAttribute('aria-label','Shared with me');after.after(box);}
   const list=subs&&!config?.zonesFile?subs:[];box.hidden=!list.length&&subsReadable;box.replaceChildren();if(box.hidden)return;
-  {const h=text('div','','filter-heading shared-heading');h.append(text('span','Shared with me'));box.append(h);}
+  {const h=text('div','','filter-heading shared-heading');h.append(text('span','Shared with me'+(list.length>3?' ('+list.length+')':'')));box.append(h);}
+  const rows=text('div','','shared-pack-list');box.append(rows);
+  if(list.length>6){const find=document.createElement('input');find.type='search';find.placeholder='Find a shared pack';find.className='shared-find';find.value=packFilter;find.oninput=()=>{packFilter=find.value;for(const r of rows.children)r.hidden=!!packFilter&&!r.dataset.words.includes(packFilter.toLocaleLowerCase().trim());};box.insertBefore(find,rows);}
   if(!subsReadable)box.append(text('p','Your shared markers could not be read here. Nothing was changed.','form-hint'));
   for(const s of list){
    const row=text('div','','shared-pack'+(s.on?'':' off')),lab=text('label',''),check=document.createElement('input'),p=loaded.scope===here()?loaded.packs.get(s.id):null,n=p?p.notes.filter(m=>atLevel(m)||!config.levels).length:0;
    check.type='checkbox';check.checked=s.on;check.onchange=()=>toggle(s,check.checked);
    const words=text('span','','shared-pack-text');words.append(text('strong',label(s)),text('small',[s.owner?'by '+s.owner:'',s.gone?'No longer shared':s.zone&&s.zone!==config.id?'Only on '+mapTitle(s.zone):s.on&&p?n+' here':''].filter(Boolean).join(' · ')));
-   lab.append(check,words);const x=button('×',()=>remove(s),'shared-remove');x.title='Remove';x.setAttribute('aria-label','Remove '+label(s));row.append(lab,x);box.append(row);
+   lab.append(check,words);const x=button('×',()=>remove(s),'shared-remove');x.title='Remove';x.setAttribute('aria-label','Remove '+label(s));row.append(lab,x);row.dataset.words=(label(s)+' '+(s.owner||'')).toLocaleLowerCase();row.hidden=!!packFilter&&!row.dataset.words.includes(packFilter.toLocaleLowerCase().trim());rows.append(row);
   }
  }
  // A pack link: ?pack=<id> on any map. It waits through a sign-in in this tab.
@@ -114,11 +116,11 @@ window.atlasPacks=(()=>{
   catch{d.replaceChildren(text('h2','Share your markers'));d.append(text('p','Your markers could not be loaded. Please try again.'));const a=text('div','','dialog-actions');a.append(button('Close',()=>d.close()));d.append(a);return;}
   const scopes=new Map(noteMaps().map(c=>[scopeOf(c),c]));
   d.replaceChildren(text('h2','Share your markers'));d.querySelector('h2').id='community-title';
-  d.append(text('p','Make a link for your guild or friends. Anyone signed in who adds it sees your markers of the types you pick, read-only, including ones you add later. Your other notes stay private.'));
+  d.append(text('p','Make a link for your guild or friends. Anyone who adds it sees your markers of the types you pick, read-only, including ones you add later. Your other notes stay private.'));
   if(mine.length&&!edit){
-   const list=text('div','','shared-owned');list.append(text('h3','Your links'));
+   const list=text('div','','shared-owned'),rows=text('div','','shared-owned-list');list.append(text('h3','Your links ('+mine.length+' of 20)'),rows);
    for(const p of mine){const row=text('div','','shared-owned-row'),words=text('span','');words.append(text('strong',p.name),text('small',p.categories.join(', ')+' · '+(p.zone?mapTitle(p.zone):'All zones')));
-    row.append(words,button('Copy link',()=>copyPack(p),'','copy'),button('Change',()=>shareDialog(p),'','edit'),button('Stop sharing',()=>stopDialog(p),'popup-delete','delete'));list.append(row);}
+    row.append(words,button('Copy link',()=>copyPack(p),'','copy'),button('Change',()=>shareDialog(p),'','edit'),button('Stop sharing',()=>stopDialog(p),'popup-delete','delete'));rows.append(row);}
    d.append(list);
   }
   d.append(text('h3',edit?'Change “'+edit.name+'”':'New link'));
@@ -138,7 +140,10 @@ window.atlasPacks=(()=>{
   d.append(text('p','Shares the notes saved to your account. Ore, herb, wood and camping spots stay out of the public map either way.','form-hint'));
   const actions=text('div','','dialog-actions'),save=button(edit?'Save':'Create link',async()=>{
    const chosen=[...picked].filter(k=>Object.hasOwn(categories,k));if(!name.value.trim()){status('Give the link a name.');name.focus();return;}if(!chosen.length){status('Choose at least one type.');return;}
-   save.disabled=true;const row={name:name.value.trim().slice(0,60),categories:chosen,zone:zone.value||null};
+   const row={name:name.value.trim().slice(0,60),categories:chosen,zone:zone.value||null},same=k=>[...k].sort().join('\n');
+   // The same types on the same zone already have a link: that one is handed out again, not a second copy.
+   const twin=!edit&&mine.find(p=>(p.zone||null)===row.zone&&same(p.categories)===same(chosen));if(twin){linkDialog(twin,'You already share these types '+(twin.zone?'on '+mapTitle(twin.zone):'on all zones')+' with this link.');return;}
+   save.disabled=true;
    try{const q=edit?adapter.client.from('shared_packs').update(row).eq('id',edit.id).select('id,name,categories,zone'):adapter.client.from('shared_packs').insert(row).select('id,name,categories,zone');const {data,error}=await q;if(error)throw error;if(!data?.length)throw Error();
     const p=data[0];if(edit){status('Saved. People who added it see the change on their next map load.');shareDialog();return;}linkDialog(p);}
    catch(e){save.disabled=false;status(/20 packs/.test(e?.message||'')?'You can share up to 20 links. Stop sharing one first.':/cannot share/.test(e?.message||'')?'This account cannot share markers.':'The link could not be saved. Please try again.');}
@@ -148,9 +153,9 @@ window.atlasPacks=(()=>{
  // A link opens the map where the pack has its zone, or the atlas at large.
  const packUrl=p=>{const url=p.zone&&registry?.maps.some(c=>c.id===p.zone)?mapAddress(p.zone):new URL(siteRoot.href);url.search='';url.hash='';url.searchParams.set('pack',p.id);return url.href;};
  async function copyPack(p){try{await navigator.clipboard.writeText(packUrl(p));status('Link copied. Paste it in your guild\'s chat.');}catch{linkDialog(p);}}
- function linkDialog(p){
-  const d=adapter.showDialog('Your link is ready'),input=document.createElement('input');input.readOnly=true;input.value=packUrl(p);
-  d.append(text('p','Paste it in your guild\'s chat. Anyone signed in who opens it can add “'+p.name+'” to their map. Stop sharing at any time from Share in the search menu.'));adapter.field(d,'Link','pack-link',input);
+ function linkDialog(p,note=''){
+  const d=adapter.showDialog(note?'You already have this link':'Your link is ready'),input=document.createElement('input');input.readOnly=true;input.value=packUrl(p);if(note)d.append(text('p',note));
+  d.append(text('p','Paste it in your guild\'s chat. Anyone who opens it can add “'+p.name+'” to their map. Stop sharing at any time from Share in the search menu.'));adapter.field(d,'Link','pack-link',input);
   const actions=text('div','','dialog-actions'),copy=button('Copy link',async()=>{try{await navigator.clipboard.writeText(input.value);status('Link copied.');}catch{input.select();}},'primary','copy');
   actions.append(button('Done',()=>d.close()),copy);d.append(actions);input.focus();input.select();
  }
@@ -168,7 +173,8 @@ window.atlasPacks=(()=>{
   adapter=hooks;ready=true;placeButton();const changed=(next?.id||null)!==(account?.id||null);account=next?{id:next.id}:null;
   if(changed){subs=null;subsReadable=true;loaded={scope:'',at:0,key:'',packs:new Map()};redraw();}
   if(!account){loadLocal();refresh();}else if(changed)adoptLocal();
-  const id=takeLink();if(id)openLink(id);
+  // A link waits for the atlas list (it counts the spots per map), so before the first map has loaded it opens on atlas:loaded.
+  const id=takeLink();if(id&&registry?.maps?.length&&map&&!loading)openLink(id);
  }
  // Packs added before signing in move to the account (kept in the browser until that has worked).
  async function adoptLocal(){

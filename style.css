@@ -781,7 +781,7 @@ dialog.moved::backdrop{background:#0000001f}
 .shared-type .symbol{display:inline-flex;width:20px;height:20px;align-items:center;justify-content:center}
 .shared-owned{margin:6px 0 12px}.shared-owned h3{margin:0 0 6px}
 .shared-owned-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid var(--border)}
-.shared-owned-row>span{display:flex;flex-direction:column;flex:1 1 160px;min-width:0}.shared-owned-row small{font-size:11px;color:var(--muted-foreground)}
+.shared-owned-row>span{display:flex;flex-direction:column;flex:1 1 100%;min-width:0}.shared-owned-row button{min-height:34px;padding:5px 10px}.shared-owned-row small{font-size:11px;color:var(--muted-foreground)}
 #pack-name,#pack-zone,#pack-link{width:100%;box-sizing:border-box}
 /* The notes actions (Export, Import, Share) and the credits stay pinned to the bottom of the search menu: the place
    list scrolls on its own, so a panel that also scrolls used to hide them below the list. Shorter screens keep the
@@ -791,3 +791,7 @@ dialog.moved::backdrop{background:#0000001f}
 @media(max-height:650px){.journal{--journal-pad:14px}}
 .embed .journal{--journal-pad:14px}
 @media(min-height:800px) and (min-width:761px){.journal-bottom{position:sticky;bottom:calc(-1 * var(--journal-pad));z-index:2;margin:0 calc(-1 * var(--journal-pad)) calc(-1 * var(--journal-pad));padding:10px var(--journal-pad) 10px;background:var(--card);border-radius:0 0 var(--radius) var(--radius);box-shadow:0 -10px 12px -10px #000a}}
+/* Many shared packs: each list scrolls in its own box, and the receiver's list can be filtered past six. */
+.shared-owned-list{max-height:min(320px,36dvh);overflow:auto;margin-right:-6px;padding-right:6px}
+.shared-pack-list{max-height:228px;overflow:auto}
+.shared-find{width:100%;box-sizing:border-box;margin:0 0 6px;padding:6px 8px;font-size:12px;background:var(--muted);border:1px solid var(--border);border-radius:var(--radius);color:var(--foreground)}

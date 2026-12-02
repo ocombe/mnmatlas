@@ -116,6 +116,12 @@ await test('signed out, a reload keeps the added packs; unreadable browser stora
  const bad=setup({local:'{not json',packs:{[A]:{name:'A',notes:[]}}});bad.signIn(null);await settle();assert.equal(bad.rpcs().length,0);
  bad.signIn({id:'member'});await settle();assert.equal(bad.writes().length,0);assert.equal(bad.store.get('mnmaps-shared-packs'),'{not json');
 });
+await test('a link opened before the atlas list has loaded waits for it, so its spots are counted',async()=>{
+ const t=setup({href:'https://atlas.example/test-map/?pack='+A,packs:{[A]:{name:'A',notes:[note('o1')]}}});const maps=t.context.registry;t.context.registry=undefined;t.context.map=null;
+ t.signIn(null);await settle();assert.equal(t.rpcs().length,0);
+ t.context.registry=maps;t.context.map={};t.emit('atlas:loaded');await settle();
+ assert.equal(t.rpcs()[0].rpc,'shared_pack');assert.deepEqual(plain(t.rpcs()[0].args.p_maps),['test-map-v1','map-b-v2']);assert.match(JSON.stringify(t.dialogs.at(-1),(k,v)=>k==='parentElement'?undefined:v),/2 spots on Test map/);
+});
 await test('a zone link added elsewhere opens its map',async()=>{
  const t=setup({href:'https://atlas.example/?pack='+A,packs:{[A]:{name:'B ores',zone:'map-b',notes:[note('o1')]}}});
  t.context.config={id:'world',tileRevision:'v6',zonesFile:'z.json'};t.signIn();await settle();await press(t.dialogs.at(-1),'Add to my map');await settle();
