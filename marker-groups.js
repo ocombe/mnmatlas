@@ -16,7 +16,7 @@
  let layer=null,signature='',grouped=new Set(),hooked=null,far=false;
  function eligible(pin,zoom){
   const m=pin.atlasMarker;
-  if(!m||!groupable.includes(m.category)||m.id.startsWith('personal-')||m.toLevel||m.toMap||m.shape)return false;
+  if(!m||!groupable.includes(m.category)||/^(personal|shared)-/.test(m.id)||m.toLevel||m.toMap||m.shape)return false;
   if(Number.isFinite(pin.atlasMinZoom)&&zoom<pin.atlasMinZoom)return false;
   // A pin whose card is open, or that has a change waiting for review, keeps its own place.
   if(pin.isPopupOpen?.()||window.atlasCommunity?.hoverState?.(m)?.rows?.length)return false;
@@ -88,7 +88,7 @@
   const off=looking||closest||mode==='off'||mode==='dots'||!showPins||alignmentMode||window.atlasCommunity?.reviewOpen?.();
   // Dots: common types shrink to small dots below 60% zoom; banks, inns, stables and travel keep their pins.
   el.classList.toggle('pins-far',(mode==='dots'||mode==='mix')&&far);
-  if(mode==='dots'||mode==='mix')for(const pin of pins.values()){const m=pin.atlasMarker;if(!m||!minor.includes(m.category)||m.id.startsWith('personal-')||pin.atlasDotHook)continue;pin.atlasDotHook=true;const mark=()=>pin.getElement()?.classList.add('minor-pin');pin.on('add',mark);mark();}
+  if(mode==='dots'||mode==='mix')for(const pin of pins.values()){const m=pin.atlasMarker;if(!m||!minor.includes(m.category)||/^(personal|shared)-/.test(m.id)||pin.atlasDotHook)continue;pin.atlasDotHook=true;const mark=()=>pin.getElement()?.classList.add('minor-pin');pin.on('add',mark);mark();}
   const groups=off?[]:clusters([...pins.values()].filter(pin=>eligible(pin,zoom)),zoom);
   const next=mode+(far?'far':'')+(looking?'look':'')+'|'+groups.map(g=>g.members.map(b=>b.m.id).sort().join(',')).sort().join('|');
   if(next===signature&&(layer||!groups.length))return;

@@ -762,3 +762,24 @@ dialog.moved::backdrop{background:#0000001f}
 .messages-thread{display:flex;flex-direction:column;gap:8px;min-width:0}.messages-thread-head h4{margin:0 0 2px;font:19px var(--heading)}.messages-thread-head small{color:var(--muted-foreground);font-size:11px}.messages-thread-head .notice-links{margin-top:4px}.messages-back{display:none}.messages-empty{margin:auto;text-align:center}.messages-decisions{margin-top:2px}
 @media(max-width:760px){.messages-panel{position:fixed;top:58px;right:8px;left:8px;width:auto;max-height:calc(100dvh - 76px)}.messages-body{grid-template-columns:1fr}.messages-panel.reading .messages-list,.messages-panel:not(.reading) .messages-thread{display:none}.messages-back{display:inline;align-self:start;padding:0;margin-bottom:4px;background:transparent;border:0;color:var(--primary);font-size:12px}.messages-list{max-height:none}.conversation-list{max-height:calc(100dvh - 380px)}}
 .wiki-name-row{display:flex;gap:4px;align-items:stretch;margin-top:3px}.shared-field .wiki-name-row input:not([type=checkbox]){flex:1;min-width:0;margin-top:0}.wiki-refresh{flex:none;display:grid;place-items:center;width:32px;padding:0;border-radius:var(--radius);color:var(--primary)}.wiki-refresh[hidden]{display:none}
+/* Markers shared with you (shared-packs.js): a gold ring on the pin, a "Shared with me" list under the filters, and
+   the share window's type list. */
+.shared-pin>span,.shared-pin .trainer-badge{box-shadow:0 0 0 2px #241825,0 0 0 4px #e2b553,0 2px 6px #000a}
+.shared-packs{flex-shrink:0;margin-bottom:6px}.shared-packs[hidden]{display:none}
+.shared-pack{display:flex;align-items:center;gap:6px;padding:4px 6px;border:1px solid var(--border);border-radius:var(--radius);background:#392b1c;margin-bottom:4px}
+.shared-pack.off{background:var(--muted);opacity:.75}
+.shared-pack label{display:flex;align-items:center;gap:8px;flex:1;min-width:0;cursor:pointer;min-height:32px}
+.shared-pack input{accent-color:#e2b553;flex-shrink:0}
+.shared-pack-text{display:flex;flex-direction:column;min-width:0}.shared-pack-text strong{font-size:12px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shared-pack-text small{font-size:10px;color:var(--muted-foreground)}
+.shared-remove{border:0;background:none;color:var(--muted-foreground);font-size:16px;line-height:1;padding:4px 6px;min-height:0}
+.shared-remove:hover{color:var(--foreground)}
+.shared-card{border:1px solid #e2b553;border-radius:var(--radius);padding:10px 12px;margin:4px 0 10px;background:#2a1f15}.shared-card h3{margin:0 0 2px}.shared-card p{margin:2px 0}
+.shared-types{border:1px solid var(--border);border-radius:var(--radius);padding:6px 10px;margin:10px 0;max-height:34dvh;overflow:auto}
+.shared-types legend{font-size:12px;color:var(--muted-foreground);padding:0 4px}
+.shared-types .shared-type{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:8px;min-height:34px;margin:0;text-align:left}.shared-types .shared-type input{width:auto;min-width:0;flex:0 0 auto;margin:0}.shared-types .shared-type>span:nth-child(3){flex:1;min-width:0}.shared-types .shared-type small{margin-left:auto;color:var(--muted-foreground);font-size:11px}
+.shared-type .symbol{display:inline-flex;width:20px;height:20px;align-items:center;justify-content:center}
+.shared-owned{margin:6px 0 12px}.shared-owned h3{margin:0 0 6px}
+.shared-owned-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid var(--border)}
+.shared-owned-row>span{display:flex;flex-direction:column;flex:1 1 160px;min-width:0}.shared-owned-row small{font-size:11px;color:var(--muted-foreground)}
+#pack-name,#pack-zone,#pack-link{width:100%;box-sizing:border-box}

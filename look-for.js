@@ -27,7 +27,7 @@
  }
  const az=list=>[...new Set(list)].filter(Boolean).sort((a,b)=>a.localeCompare(b));
  function options(){
-  const here=allMarkers().filter(m=>atLevel(m)&&!m.id.startsWith('personal-')),items=[['Everything','']];
+  const here=allMarkers().filter(m=>atLevel(m)&&!/^(personal|shared)-/.test(m.id)),items=[['Everything','']];
   if(here.some(m=>travel.includes(m.category)||m.toLevel||m.toMap||mobs.includes(m.category)))items.push(['Getting around: exits, travel and mobs','travel']);
   if(here.some(m=>services.includes(m.category)))items.push(['Bank, inn and stable','services']);
   if(here.some(questGiver))items.push(['Quest givers','quests']);

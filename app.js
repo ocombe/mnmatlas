@@ -136,7 +136,7 @@ function publishedCopy(m){
  return originals.some(o=>(m.wikiId&&o.wikiId?o.wikiId===m.wikiId:slug(o.name)===name)&&(o.level||'')===(m.level||'')&&!m.shape&&!o.shape
   &&Math.hypot(o.x-m.x,o.y-m.y)<=near&&(!own||own===String(o.note||'').trim()));
 }
-function allMarkers(){return [...originals,...(labelData.trainers||[]).filter(t=>!originals.some(m=>m.id===t.id)).map(t=>({...t,name:t.name||t.building||'Class trainers',note:t.note||'',category:'Class trainer'})),...personal.filter(m=>!publishedCopy(m))];}
+function allMarkers(){return [...originals,...(labelData.trainers||[]).filter(t=>!originals.some(m=>m.id===t.id)).map(t=>({...t,name:t.name||t.building||'Class trainers',note:t.note||'',category:'Class trainer'})),...personal.filter(m=>!publishedCopy(m)),...(window.atlasPacks?.pins()||[])];}
 // A class trainer reads as its class first ("Enchanter trainer"), so the pin says what it is; the trainer's own name,
 // when it names someone, sits underneath. Names that already spell out the classes ("Cleric / Paladin — Hospice") stay.
 const classesOf=m=>m.category==='Class trainer'&&Array.isArray(m.classes)?m.classes.filter(c=>typeof c==='string'&&c.trim()):[];
@@ -174,7 +174,7 @@ let markerPopupOpen=false;
 function markerSells(m){return m.category!=='Vendor'?'':m.vendor==='Shady merchant'?'Buys anything; sells what players have sold to it.':Array.isArray(m.sells)&&m.sells.length?'Sells: '+sellTypes.filter(t=>m.sells.includes(t)).join(' · '):'';}
 function markerHoverCard(m,state){
  const n=text('div','','marker-hover'),who=markerSubtitle(m),detail=m.category==='Tradeskill'?m.trade:m.category==='Class trainer'?classesOf(m).join(' / '):markerSells(m);
- n.append(text('div',noteKind(m)+(m.id.startsWith('personal-')?' · Your note':''),'tag'),text('h3',markerTitle(m)));if(who)n.append(text('div',who,'marker-who'));if(detail)n.append(text('div',detail,'hover-detail'));
+ n.append(text('div',noteKind(m)+(m.id.startsWith('personal-')?' · Your note':m.shared?' · '+m.shared.name:''),'tag'),text('h3',markerTitle(m)));if(who)n.append(text('div',who,'marker-who'));if(detail)n.append(text('div',detail,'hover-detail'));
  if(globalThis.atlasMarkerSchema.givesQuests(m))n.append(text('div','Gives quests','hover-detail'));
  if(campTypes.includes(m.category)||m.category==='Fishing spot')n.append(...campHover(m));else if(namedLevelText(m))n.append(text('p',namedLevelText(m),'hover-detail'));
  const first=String(m.note||'').split(/\r?\n/,1)[0].trim();if(first)n.append(text('p',first.length>120?first.slice(0,119).trimEnd()+'…':first,'hover-note'));
@@ -304,12 +304,12 @@ function campCard(m){
  const loot=m.category==='Fishing spot'?[]:campLoot(m,npcCards.map===config?.id?npcCards.cards:null);if(loot.length){const section=text('section','','npc-section npc-loot'),list=document.createElement('ul');section.append(text('h4','Loot','npc-heading'));for(const i of loot.slice(0,5)){const li=document.createElement('li'),item=text('span','','camp-drop');item.append(externalLink(i.name,i.url));li.append(item);if(i.dropRate!==null)li.append(text('span',i.dropRate+'%','npc-rate'));list.append(li);}section.append(list);if(loot.length>5)section.append(text('small','+'+(loot.length-5)+' more','npc-more'));box.append(section);credited=true;}
  if(credited)box.append(externalLink('Data from the Monsters and Memories Wiki','https://monstersandmemories.wiki/','npc-credit'));return box;
 }
-function popup(m){const n=text('div',''),card=npcCardFor(m),title=text('h3',card?'':markerTitle(m));if(card)title.append(externalLink(titleLevel(markerTitle(m)).name,card.url,'npc-name'));n.append(text('div',noteKind(m)+(m.id.startsWith('personal-')?' · Your note':''),'tag'),title);{const who=markerSubtitle(m);if(who)n.append(text('p',who,'marker-who'));}
+function popup(m){const n=text('div',''),card=npcCardFor(m),title=text('h3',card?'':markerTitle(m));if(card)title.append(externalLink(titleLevel(markerTitle(m)).name,card.url,'npc-name'));n.append(text('div',noteKind(m)+(m.id.startsWith('personal-')?' · Your note':m.shared?' · '+m.shared.name:''),'tag'),title);{const who=markerSubtitle(m);if(who)n.append(text('p',who,'marker-who'));}
  if(globalThis.atlasMarkerSchema.givesQuests(m))n.append(text('p','Gives quests','marker-quests'));
  // A shady merchant buys anything and sells back whatever players sold it, so its stock has no fixed types.
  {const sells=markerSells(m);if(sells)n.append(text('p',sells,'marker-sells'));}
  // With a wiki card the wiki comes first; the atlas's own note and actions follow.
- if(campTypes.includes(m.category)||m.category==='Fishing spot')n.append(campCard(m));else if(card)n.append(npcCard(card,m));else if(namedLevelText(m))n.append(text('p',namedLevelText(m),'npc-tags'));if(m.note){if(card){const ours=text('section','','npc-section npc-ours');ours.append(text('h4','Atlas note','npc-heading'),text('p',m.note));n.append(ours);}else n.append(text('p',m.note));}const wiki=!card&&wikiButton(m);if(wiki)n.append(wiki);n.append(copyButton(m));if(m.toLevel){const floor=config.levels?.find(l=>l.id===m.toLevel);n.append(button((m.direction==='up'?'Go up to ':'Go down to ')+(floor?.title||floor?.name||m.toLevel),()=>switchAt(m),'level-link'));}
+ if(campTypes.includes(m.category)||m.category==='Fishing spot')n.append(campCard(m));else if(card)n.append(npcCard(card,m));else if(namedLevelText(m))n.append(text('p',namedLevelText(m),'npc-tags'));if(m.note){if(card){const ours=text('section','','npc-section npc-ours');ours.append(text('h4','Atlas note','npc-heading'),text('p',m.note));n.append(ours);}else n.append(text('p',m.note));}const wiki=!card&&wikiButton(m);if(wiki)n.append(wiki);if(m.shared){if(m.shared.owner)n.append(text('p','Shared by '+m.shared.owner,'community-note'));for(const extra of window.atlasPopupActions||[])if(extra.shown(m))n.append(button(extra.label,()=>extra.run(m),'',extra.icon));return tidyActions(n);}n.append(copyButton(m));if(m.toLevel){const floor=config.levels?.find(l=>l.id===m.toLevel);n.append(button((m.direction==='up'?'Go up to ':'Go down to ')+(floor?.title||floor?.name||m.toLevel),()=>switchAt(m),'level-link'));}
  // A lift to a linked map (Evershade Weald and Faelindral) goes to the matching lift there.
  {const to=!m.noteType&&m.toPlace&&registry.maps.find(c=>c.id===m.toMap);if(to)n.append(button((m.direction==='up'?'Go up to ':m.direction==='down'?'Go down to ':'Go to ')+to.title,()=>{const url=mapLink(to.id);url.searchParams.set('place',m.toPlace);goToMap(to.id,url,{quiet:true});},'level-link'));}
 const leads=m.noteType==='exit'&&!alignmentMode&&registry.maps.find(c=>c.id===m.toMap);if(leads)n.append(button('Go to '+leads.title,()=>openMap(leads.id),'level-link'));
@@ -352,7 +352,7 @@ function openPlace(p,zoom=config.defaultView.placeZoom){
 }
 function pinIcon(m){
  function questMark(){const mark=text('i','!','quest-mark');mark.setAttribute('aria-label','Gives quests');return mark;}
- const own=m.id?.startsWith('personal-')?' personal-pin':'';
+ const own=m.id?.startsWith('personal-')?' personal-pin':m.shared?' shared-pin':'';
  // Personal area labels and zone exits are lettering, drawn like the map's own names.
  if(m.noteType){
   // Personal zone exits are the same signboard as the map's own exits.
@@ -387,7 +387,7 @@ function drawMarkers(){
  for(const pin of pins.values())pin.remove();pins.clear();const list=$('results');list.replaceChildren();
  const matches=visibleMarkers();drawMarkerShapes(matches);$('count').textContent=matches.length+' places';
  for(const m of matches){
-  const own=m.id.startsWith('personal-');
+  const own=m.id.startsWith('personal-')||!!m.shared;
   const pin=L.marker(locationOf(m),{icon:pinIcon(m),alt:[markerTitle(m),markerSubtitle(m)].filter(Boolean).join(', '),keyboard:true,riseOnHover:true,draggable:alignmentMode}).bindPopup(()=>popup(m),{autoPan:false});
   pin.atlasMinZoom=m.minZoom;pin.atlasMarker=m;
   // An aria-label keeps the pin accessible without a second browser tooltip.
@@ -405,7 +405,7 @@ function drawMarkers(){
   pin.on('click',()=>window.atlasCommunity?.reviewOpen?.()?choose(m):opens?openMap(opens.id):crosses?cross():travelsOnClick(m)&&!alignmentMode?switchAt(m):alignmentMode&&!own?window.atlasCommunity?.change?.(m,'edit-marker')||choose(m):choose(m));pin.on('contextmenu',()=>choose(m));
   if(alignmentMode){pin.on('dragstart',()=>{map.closePopup();if(!own)selectAlignment(m,'marker');});pin.on('dragend',()=>(own?movePersonal:moveAlignedMarker)(m.id,pin.getLatLng()));}
   bindMarkerTooltip(pin,m);if(showPins)pin.addTo(map);pins.set(m.id,pin);
-  list.append(resultRow(markerTitle(m),markerDetail(m,own?'Personal note':''),()=>choose(m),m));
+  list.append(resultRow(markerTitle(m),markerDetail(m,m.shared?'From '+m.shared.name:own?'Personal note':''),()=>choose(m),m));
  }
  // Crowded pins merge into groups (marker-groups.js) before the first paint.
  window.atlasMarkerGroups?.update(true);
@@ -433,7 +433,7 @@ function drawMarkers(){
 }
 // A floor link travels when clicked unless it is a trap or "Go there when tapped" was turned off. Without an arrival
 // marker it lands on the same spot of the other floor. Personal notes keep their card (Edit note) unless ticked.
-function travelsOnClick(m){return !!m.toLevel&&(m.switchOnClick??(m.category!=='Trap'&&!String(m.id).startsWith('personal-')));}
+function travelsOnClick(m){return !!m.toLevel&&(m.switchOnClick??(m.category!=='Trap'&&!/^(personal|shared)-/.test(String(m.id))));}
 function keepPopupInside(pop){
  const el=pop.getElement?.(),frame=$('map')?.getBoundingClientRect();if(!el||!frame)return;
  const tip=el.querySelector('.leaflet-popup-tip-container'),base=pop._fitBase||(pop._fitBase=L.point(pop.options.offset||[0,7]));
@@ -604,7 +604,7 @@ function viewUrl(place=activePlace){
  const url=mapAddress(config.id),c=map.project(map.getCenter(),config.coordinateZoom);url.search=location.search;url.searchParams.delete('map');url.searchParams.delete('align');
  if(config.levels)url.searchParams.set('level',config.levelId);else url.searchParams.delete('level');
  url.searchParams.set('x',String(Math.round(Math.max(0,Math.min(config.width,c.x))*100)/100));url.searchParams.set('y',String(Math.round(Math.max(0,Math.min(config.height,c.y))*100)/100));url.searchParams.set('z',String(Math.round(map.getZoom()*100)/100));
- if(place&&!place.id.startsWith('personal-'))url.searchParams.set('place',place.id);else url.searchParams.delete('place');
+ if(place&&!/^(personal|shared)-/.test(place.id))url.searchParams.set('place',place.id);else url.searchParams.delete('place');
  return url;
 }
 function syncUrl(){if(!map||loading)return;const url=viewUrl();history.replaceState({map:config.id},'',url);document.querySelector('meta[property="og:url"]').content=url.href;}

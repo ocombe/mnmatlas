@@ -1,6 +1,12 @@
 {
  "entries": [
   {
+   "date": "2026-12-03",
+   "title": "Share your markers with your guild",
+   "text": "Signed-in travellers can now share their own markers with friends or a guild. Choose Share next to Export and Import, pick the types (ore, herbs, your own spots…) and one map or all of them, and paste the link in your guild's chat. Whoever adds it sees those markers on their map with a gold ring, kept apart from their own notes, and new spots of those types appear on their own. Turn a shared set off or remove it under Show on map; stop sharing at any time.",
+   "maps": []
+  },
+  {
    "date": "2026-11-14",
    "title": "Blind Midden: both ways in from Ail’Vorith",
    "text": "The way in from behind the Ail’Vorith waterfall now shows on Blind Midden’s Ground floor: a small cave chamber off the pool room and the winding tunnel that leads to it. The hidden tunnel by Cook Vashuk’s kitchen in the Foreign Quarter leads to the Basement, and both exits now take you to the right place.",

@@ -620,7 +620,7 @@
  }
  function creditWords(rows){const groups=new Map();for(const c of rows){const verb=c.what==='added'?'charted':c.what==='moved'?'moved':c.what==='reshaped'?'reshaped':'improved';if(!groups.has(verb))groups.set(verb,[]);groups.get(verb).push(c.name||null);}return [...groups].map(([verb,names],i)=>{const known=[...new Set(names.filter(Boolean))],unknown=names.filter(n=>!n).length,who=known.length>2?known.slice(0,2).join(', ')+' and '+(known.length===3?'a traveller':(known.length-2)+' travellers'):known.join(' and ');return (i?verb:verb[0].toUpperCase()+verb.slice(1))+' by '+who+(unknown?(who?' and ':'')+(unknown>1?'other travellers':'a traveller'):'');}).join(' · ');}
  window.atlasCommunity={reportSpot,feedback:feedbackDialog,points:myPoints,spotBusy:()=>!!reviewLayer||!!deferredMove||!!desk.selected,filtersChanged:()=>{drawSuggestedShapes();desk.drawShapes();},deleteNotice,userId:()=>user?.id||null,move:moveDialog,offerPositions,hoverState(m){const t=targetState(m,'edit-marker');return t&&{rows:t.rows.filter(r=>['pending','approved'].includes(r.status)&&!approvedLive(r)),proposed:t.proposed};},change(target,kind){if(!user)return false;editDialog(target,kind);return true;},isAdmin:()=>admin,reviewOpen:()=>desk.opened,reviewCurrent:token=>desk.currentPreview(token),reviewLabel:()=>desk.opened&&desk.selected?.kind.endsWith('label')?desk.selected.target_id:null,leaveReview:token=>desk.leaveMap(token)&&allowLeave(),closeReview:()=>desk.opened?desk.close():null,afterPositions:go=>{if(dialog.open)dialog.addEventListener('close',go,{once:true});else go();},report:reportDialog,fields:window.atlasFields,refresh:()=>{invalidateApproved();return loadApproved();},popup(m,n){
-  if(m.atlasLabel){ledger(m,'edit-label',n);return;}if(m.id.startsWith('personal-')){if(alignmentMode)return;const shared=readSet(sharedKey).has(sharedToken(m));if(!config.zonesFile)n.append(shared?text('p','Shared for review','moved-note'):privateOnly(m)?text('p','Resource and camping spots stay in your own notes.','moved-note'):button('Share with everyone',()=>shareNote(m),'','share'));return;}ledger(m,'edit-marker',n);
+  if(m.shared)return;if(m.atlasLabel){ledger(m,'edit-label',n);return;}if(m.id.startsWith('personal-')){if(alignmentMode)return;const shared=readSet(sharedKey).has(sharedToken(m));if(!config.zonesFile)n.append(shared?text('p','Shared for review','moved-note'):privateOnly(m)?text('p','Resource and camping spots stay in your own notes.','moved-note'):button('Share with everyone',()=>shareNote(m),'','share'));return;}ledger(m,'edit-marker',n);
  },placePopup(p,n){if(!['label','exit','building','district'].includes(p.kind))return;const target=labelData.labels.find(l=>l.id===p.id)||changeSet().get('label:'+p.id)?.published||p;ledger(target,'edit-label',n);},chipPopup(p,n){ledger(p,'edit-marker',n);}};
  function movedItems(){
   const sent=readSet(sentKey),rows=[];
@@ -935,10 +935,14 @@
    if(sameNotes(merged,remote)){writeBase(uid,key,merged);syncJobs.delete(identity);}else syncJobs.set(identity,{uid,map:key,notes:merged,storage:storageKey('notes'),config:{...config},base:notesBase(remote),remote:row});await pushJobs();
   }catch{syncing=false;quiet('Notes could not sync. Your local notes are safe.');}
  }
- let lastNotesSync=null,lastMapIdentity='',lastLevelId=null;
+ let lastNotesSync=null,lastMapIdentity='',lastLevelId=null;const packsRow=window.atlasPacks?.ROW||'#shared-packs';
+ // What the shared-markers module needs from the account.
+ const packsHooks=()=>({client,showDialog,field,signIn,name:()=>displayName(user),flush:()=>pushJobs()});
  async function syncMapNotes(serial){
   if(!user||!map||loading||alignmentMode||!takesNotes())return;const uid=user.id,key=scope(),identity=syncIdentity();
-  try{const {data,error}=await client.from('user_notes').select('map,notes,updated_at').eq('user_id',uid).in('map',[key,key+'#private']);if(error)throw error;if(!Array.isArray(data))throw Error();if(serial!==mapSerial||user?.id!==uid||key!==scope())return;
+  try{const {data,error}=await client.from('user_notes').select('map,notes,updated_at').eq('user_id',uid).in('map',[key,key+'#private',packsRow]);if(error)throw error;if(!Array.isArray(data))throw Error();if(serial!==mapSerial||user?.id!==uid||key!==scope())return;
+   // Markers others shared with this account: its '#shared-packs' row comes with the notes read.
+   try{window.atlasPacks?.received(data.find(r=>r.map===packsRow)||null);}catch{}
    await syncPrivateNotes(serial,false,data.find(r=>r.map===key+'#private')||null);if(serial!==mapSerial)return;await syncNotes(serial,data.find(r=>r.map===key)||null);if(serial===mapSerial&&syncReady===identity&&privateSyncReady===identity&&!syncJobs.has(identity)&&!syncJobs.has(uid+':'+key+'#private'))lastNotesSync={identity,at:Date.now()};
   }catch{quiet('Notes could not sync. Your local notes are safe.');}
  }
@@ -1090,7 +1094,7 @@
   return n;}
  async function authChanged(session){
   const next=session?.user||null;if(next?.id===user?.id)return;
-  const serial=++authSerial;user=next;admin=false;clearPoints();ownQueueStamp=null;lastMapIdentity='';lastNotesSync=null;syncReady='';privateSyncReady='';accountUI();for(const f of finders)f.update();desk.close(true);if(!user&&dialog.open)dialog.close();clearPreview();freshPopup();
+  const serial=++authSerial;user=next;admin=false;window.atlasPacks?.setAccount(user,packsHooks());clearPoints();ownQueueStamp=null;lastMapIdentity='';lastNotesSync=null;syncReady='';privateSyncReady='';accountUI();for(const f of finders)f.update();desk.close(true);if(!user&&dialog.open)dialog.close();clearPreview();freshPopup();
   if(user){const uid=user.id;try{const {data,error}=await client.from('admins').select('user_id').eq('user_id',uid).maybeSingle();if(error)throw error;if(serial!==authSerial)return;admin=!!data;accountUI();}catch{status('Account permissions could not load. Please try again.');}}
   // Features in beta for contributors (Directions) check the account again.
   if(user&&desk===deskStandIn)await loadDesk().catch(()=>{});
@@ -1146,7 +1150,7 @@
  desk=window.createReviewDesk?window.createReviewDesk(deskHooks):deskStandIn;
  if(desk===deskStandIn&&signedInHere())loadDesk().catch(()=>{});
  connectNotices();accountUI();client.auth.onAuthStateChange((eventName,session)=>{setTimeout(()=>authChanged(session).catch(()=>status('Account could not refresh. Your local notes are safe.')),0);});
- client.auth.getSession().then(({data,error})=>{if(error)throw error;return authChanged(data.session);}).catch(()=>status('Account could not load. Your local notes are safe.'));
+ client.auth.getSession().then(async({data,error})=>{if(error)throw error;await authChanged(data.session);if(!user)window.atlasPacks?.setAccount(null,packsHooks());}).catch(()=>status('Account could not load. Your local notes are safe.'));
  window.addEventListener('atlas:loaded',e=>{for(const f of finders)f.reset();onMap(e.detail?.reviewToken??null).catch(()=>status('Community data could not load.'));});
  window.addEventListener('atlas:private-notes',schedulePrivateSync);window.addEventListener('atlas:notes',scheduleSync);window.addEventListener('atlas:positions',offerPositions);
  window.addEventListener('atlas:published',()=>{invalidateApproved();creditsCache.clear();floorLabels=null;reviewMaps.clear();currentReviewSet=null;clearPoints();refreshVisitor(true);});

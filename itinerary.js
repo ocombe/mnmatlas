@@ -575,7 +575,7 @@
  // Share links: ?route=<start>~<finish>~<mode>[~<settings>], each end "map:x,y[:floor]" or "map:pin:<id>"; settings
  // "L20.Druid.Wizard.invisible" carry what changes the plan (level, teleports, invisibility) to whoever opens it.
  // A personal pin is not public, so it travels as its spot.
- const endCode=p=>p.map+':'+(p.kind==='spot'||String(p.id).startsWith('personal-')?Math.round(p.x)+','+Math.round(p.y)+(p.level?':'+p.level:''):'pin:'+p.id);
+ const endCode=p=>p.map+':'+(p.kind==='spot'||/^(personal|shared)-/.test(String(p.id))?Math.round(p.x)+','+Math.round(p.y)+(p.level?':'+p.level:''):'pin:'+p.id);
  const settingsCode=()=>[read(LEVEL_KEY)?'L'+read(LEVEL_KEY):'',...casts(),read(INVIS_KEY)==='1'?'invisible':''].filter(Boolean).join('.');
  function applySettings(code){
   if(code===undefined)return;const bits=code.split('.'),lvl=bits.find(b=>/^L[0-9]{1,2}$/.test(b));
