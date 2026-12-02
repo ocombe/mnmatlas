@@ -16,6 +16,11 @@ window.atlasPacks=(()=>{
  const readSubs=notes=>{if(!Array.isArray(notes)||notes.length>MAX||!notes.every(validSub)||new Set(notes.map(s=>s.id)).size!==notes.length)throw Error('Shared markers could not be read.');return notes.map(s=>({id:s.id,on:s.on,name:s.name,zone:s.zone,...(s.owner!==undefined?{owner:s.owner}:{})}));};
  // What a visitor who is not signed in added, kept in this browser. Unreadable storage is never overwritten.
  function readLocal(){const raw=localStorage.getItem(localKey);return raw===null?[]:readSubs(JSON.parse(raw));}
+ // The world map reads no notes, so it lists an account's packs from the copy of its last notes read in this
+ // browser (display only; every change reads the account's own row first).
+ const mirrorKey=()=>'mnmaps-shared-packs-'+account?.id;
+ function mirror(){try{if(account&&subsReadable)localStorage.setItem(mirrorKey(),JSON.stringify(subs||[]));}catch{}}
+ function fromMirror(){if(!account||subs)return;try{const raw=localStorage.getItem(mirrorKey());if(raw!==null)subs=readSubs(JSON.parse(raw));}catch{}}
  function loadLocal(){try{subs=readLocal();subsReadable=true;}catch{subs=[];subsReadable=false;}}
  const covers=s=>s.on&&(s.zone===null||s.zone===config?.id);
  const label=s=>s.name||'Shared markers';
@@ -29,7 +34,7 @@ window.atlasPacks=(()=>{
  // The notes read hands over this account's '#shared-packs' row on each map load (null when there is none).
  async function received(row){
   if(!account)return;
-  try{subs=row?readSubs(row.notes):[];subsReadable=true;}catch{subs=[];subsReadable=false;}
+  try{subs=row?readSubs(row.notes):[];subsReadable=true;mirror();}catch{subs=[];subsReadable=false;}
   await refresh();
  }
  async function refresh(force=false){
@@ -56,7 +61,7 @@ window.atlasPacks=(()=>{
    const row={user_id:uid,map:ROW,notes:next,updated_at:new Date(Math.max(Date.now(),(Date.parse(data?.updated_at)||0)+1)).toISOString()};
    const result=data?await adapter.client.from('user_notes').update(row).eq('user_id',uid).eq('map',ROW).eq('updated_at',data.updated_at).select('updated_at'):await adapter.client.from('user_notes').insert(row).select('updated_at');
    if(result.error){if(!data&&result.error.code==='23505')continue;throw result.error;}if(!result.data?.length)continue;
-   if(account?.id===uid){subs=next;subsReadable=true;}return next;
+   if(account?.id===uid){subs=next;subsReadable=true;mirror();}return next;
   }throw Error('Changed elsewhere. Please try again.');
  }
  async function toggle(s,on){try{await saveSubs(list=>list.map(x=>x.id===s.id?{...x,on}:x));await refresh();}catch(e){status(e.message&&!/^[A-Z_0-9]+$/.test(e.message)?e.message:'Shared markers could not change. Please try again.');renderFilters();}}
@@ -69,7 +74,7 @@ window.atlasPacks=(()=>{
  function renderFilters(){
   let box=$('shared-packs');
   if(!box){const after=$('vendor-filter')||$('categories');if(!after)return;box=text('section','','shared-packs');box.id='shared-packs';box.setAttribute('aria-label','Shared with me');after.after(box);}
-  const list=subs&&!config?.zonesFile?subs:[];box.hidden=!list.length&&subsReadable;box.replaceChildren();if(box.hidden)return;
+  const list=subs||[];box.hidden=!list.length&&subsReadable;box.replaceChildren();if(box.hidden)return;
   {const h=text('div','','filter-heading shared-heading');h.append(text('span','Shared with me'+(list.length>3?' ('+list.length+')':'')));box.append(h);}
   const rows=text('div','','shared-pack-list');box.append(rows);
   if(list.length>6){const find=document.createElement('input');find.type='search';find.placeholder='Find a shared pack';find.className='shared-find';find.value=packFilter;find.oninput=()=>{packFilter=find.value;for(const r of rows.children)r.hidden=!!packFilter&&!r.dataset.words.includes(packFilter.toLocaleLowerCase().trim());};box.insertBefore(find,rows);}
@@ -77,7 +82,7 @@ window.atlasPacks=(()=>{
   for(const s of list){
    const row=text('div','','shared-pack'+(s.on?'':' off')),lab=text('label',''),check=document.createElement('input'),p=loaded.scope===here()?loaded.packs.get(s.id):null,n=p?p.notes.filter(m=>atLevel(m)||!config.levels).length:0;
    check.type='checkbox';check.checked=s.on;check.onchange=()=>toggle(s,check.checked);
-   const words=text('span','','shared-pack-text');words.append(text('strong',label(s)),text('small',[s.owner?'by '+s.owner:'',s.gone?'No longer shared':s.zone&&s.zone!==config.id?'Only on '+mapTitle(s.zone):s.on&&p?n+' here':''].filter(Boolean).join(' · ')));
+   const words=text('span','','shared-pack-text');words.append(text('strong',label(s)),text('small',[s.owner?'by '+s.owner:'',s.gone?'No longer shared':config?.zonesFile?(s.zone?'On '+mapTitle(s.zone):'On the zone maps'):s.zone&&s.zone!==config.id?'Only on '+mapTitle(s.zone):s.on&&p?n+' here':''].filter(Boolean).join(' · ')));
    lab.append(check,words);const x=button('×',()=>remove(s),'shared-remove');x.title='Remove';x.setAttribute('aria-label','Remove '+label(s));row.append(lab,x);row.dataset.words=(label(s)+' '+(s.owner||'')).toLocaleLowerCase();row.hidden=!!packFilter&&!row.dataset.words.includes(packFilter.toLocaleLowerCase().trim());rows.append(row);
   }
  }
@@ -172,7 +177,7 @@ window.atlasPacks=(()=>{
  function setAccount(next,hooks){
   adapter=hooks;ready=true;placeButton();const changed=(next?.id||null)!==(account?.id||null);account=next?{id:next.id}:null;
   if(changed){subs=null;subsReadable=true;loaded={scope:'',at:0,key:'',packs:new Map()};redraw();}
-  if(!account){loadLocal();refresh();}else if(changed)adoptLocal();
+  if(!account){loadLocal();refresh();}else{if(changed)adoptLocal();if(config?.zonesFile){fromMirror();renderFilters();}}
   // A link waits for the atlas list (it counts the spots per map), so before the first map has loaded it opens on atlas:loaded.
   const id=takeLink();if(id&&registry?.maps?.length&&map&&!loading)openLink(id);
  }
@@ -181,6 +186,6 @@ window.atlasPacks=(()=>{
   let local;try{local=readLocal();}catch{return;}if(!local.length)return;
   try{await saveSubs(list=>[...list,...local.filter(l=>!list.some(s=>s.id===l.id))]);localStorage.removeItem(localKey);await refresh();}catch{}
  }
- window.addEventListener('atlas:loaded',()=>{if(ready){if(!account){loadLocal();refresh();}const id=takeLink();if(id)openLink(id);}renderFilters();});
+ window.addEventListener('atlas:loaded',()=>{if(ready){if(!account){loadLocal();refresh();}else if(config?.zonesFile)fromMirror();const id=takeLink();if(id)openLink(id);}renderFilters();});
  return {pins,received,setAccount,renderFilters,refresh,share:shareDialog,ROW};
 })();

@@ -122,6 +122,13 @@ await test('a link opened before the atlas list has loaded waits for it, so its 
  t.context.registry=maps;t.context.map={};t.emit('atlas:loaded');await settle();
  assert.equal(t.rpcs()[0].rpc,'shared_pack');assert.deepEqual(plain(t.rpcs()[0].args.p_maps),['test-map-v1','map-b-v2']);assert.match(JSON.stringify(t.dialogs.at(-1),(k,v)=>k==='parentElement'?undefined:v),/2 spots on Test map/);
 });
+await test('the world map lists added packs: from this browser signed out, from the last notes read signed in',async()=>{
+ const t=setup({local:[sub(A)],packs:{[A]:{name:'A',notes:[note('o1')]}}});t.context.config={id:'world',tileRevision:'v6',zonesFile:'z.json'};t.signIn(null);await settle();
+ let box=t.body.children.find(n=>n.id==='shared-packs');assert.equal(box.hidden,false);assert.match(JSON.stringify(box,(k,v)=>k==='parentElement'?undefined:v),/On the zone maps/);assert.equal(t.rpcs().length,0);
+ const u=setup({row:[sub(B)],packs:{[B]:{name:'B',notes:[note('o1')]}}});u.signIn();await u.packs.received({notes:[sub(B)]});await settle();
+ u.context.config={id:'world',tileRevision:'v6',zonesFile:'z.json'};u.signIn(null);u.signIn({id:'member'});await settle();
+ box=u.body.children.find(n=>n.id==='shared-packs');assert.equal(box.hidden,false);assert.match(JSON.stringify(box,(k,v)=>k==='parentElement'?undefined:v),/Pack b/);assert.equal(u.calls.filter(c=>c.table).length,0);
+});
 await test('a zone link added elsewhere opens its map',async()=>{
  const t=setup({href:'https://atlas.example/?pack='+A,packs:{[A]:{name:'B ores',zone:'map-b',notes:[note('o1')]}}});
  t.context.config={id:'world',tileRevision:'v6',zonesFile:'z.json'};t.signIn();await settle();await press(t.dialogs.at(-1),'Add to my map');await settle();
