@@ -67,7 +67,7 @@ returns jsonb language sql immutable set search_path = '' as $$
 $$;
 revoke all on function public.pack_markers(jsonb,text[]) from public,anon,authenticated;
 
--- Anyone holding a link may read its pack, signed in or not (Olivier, 2026-12-02): visitors who are not signed in
+-- Anyone holding a link may read its pack, signed in or not (2026-12-02): visitors who are not signed in
 -- keep the packs they added in their browser.
 -- What a link shows before it is added: the pack's name, owner, types, zone and how many spots it has on each map.
 -- p_maps lists the current notes rows of the atlas ('<map>-<revision>'), so older editions are not counted.

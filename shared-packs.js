@@ -103,7 +103,7 @@ window.atlasPacks=(()=>{
    text('p',(Array.isArray(info.categories)?info.categories.join(', '):'')+' · '+(info.zone?mapTitle(info.zone):'All zones')),
    text('p',total?total+' spot'+(total===1?'':'s')+' on '+(counts.length===1?counts[0][0].title:counts.length+' maps'):'No spots yet: new ones appear as they are added.','form-hint'));d.append(card);
   const had=(subs||[]).find(s=>s.id===info.id);
-  if(info.mine){d.append(text('p','This is your own link. Paste it in your guild\'s chat to share these markers.'));actions.append(button('Close',()=>d.close()));d.append(actions);return;}
+  if(info.mine){d.append(text('p','This is your own link. Send it to whoever you want to share these markers with.'));actions.append(button('Close',()=>d.close()));d.append(actions);return;}
   if(had&&had.on){d.append(text('p','These markers are already on your map.'));actions.append(button('Close',()=>d.close()));d.append(actions);return;}
   d.append(text('p','They show on your map with a ring, stay apart from your own notes and follow the owner\'s updates. Turn them off or remove them under Show on map.','form-hint'));
   if(!account)d.append(text('p','Without signing in they are kept in this browser. Sign in with Discord to keep them on all your devices.','form-hint'));
@@ -114,14 +114,14 @@ window.atlasPacks=(()=>{
  }
  // The owner's side: pick the types (and a zone), get a link; change or stop sharing it later.
  async function shareDialog(edit=null){
-  if(!account){const d=adapter.showDialog('Share your markers');d.append(text('p','Sign in with Discord to share your markers with your guild or friends.'));const a=text('div','','dialog-actions');a.append(button('Close',()=>d.close()),button('Sign in with Discord',()=>adapter.signIn(),'primary'));d.append(a);return;}
+  if(!account){const d=adapter.showDialog('Share your markers');d.append(text('p','Sign in with Discord to share your markers.'));const a=text('div','','dialog-actions');a.append(button('Close',()=>d.close()),button('Sign in with Discord',()=>adapter.signIn(),'primary'));d.append(a);return;}
   const d=adapter.showDialog('Share your markers');d.append(text('p','Loading…','form-hint'));
   let mine=[],types=[];
   try{await adapter.flush?.();const [a,b]=await Promise.all([adapter.client.rpc('my_shared_packs'),adapter.client.rpc('my_marker_types',{p_maps:noteMaps().map(scopeOf)})]);if(a.error)throw a.error;if(b.error)throw b.error;mine=a.data||[];types=(b.data||[]).filter(r=>typeof r.category==='string'&&Object.hasOwn(categories,r.category));}
   catch{d.replaceChildren(text('h2','Share your markers'));d.append(text('p','Your markers could not be loaded. Please try again.'));const a=text('div','','dialog-actions');a.append(button('Close',()=>d.close()));d.append(a);return;}
   const scopes=new Map(noteMaps().map(c=>[scopeOf(c),c]));
   d.replaceChildren(text('h2','Share your markers'));d.querySelector('h2').id='community-title';
-  d.append(text('p','Make a link for your guild or friends. Anyone who adds it sees your markers of the types you pick, read-only, including ones you add later. Your other notes stay private.'));
+  d.append(text('p','Make a link and send it to whoever you like. Anyone who adds it sees your markers of the types you pick, read-only, including ones you add later. Your other notes stay private.'));
   if(mine.length&&!edit){
    const list=text('div','','shared-owned'),rows=text('div','','shared-owned-list');list.append(text('h3','Your links ('+mine.length+' of 20)'),rows);
    for(const p of mine){const row=text('div','','shared-owned-row'),words=text('span','');const n=Number(p.followers)||0;words.append(text('strong',p.name),text('small',p.categories.join(', ')+' · '+(p.zone?mapTitle(p.zone):'All zones')+' · '+(n?n+(n===1?' account follows it':' accounts follow it'):'No accounts yet')));
@@ -157,10 +157,10 @@ window.atlasPacks=(()=>{
  }
  // A link opens the map where the pack has its zone, or the atlas at large.
  const packUrl=p=>{const url=p.zone&&registry?.maps.some(c=>c.id===p.zone)?mapAddress(p.zone):new URL(siteRoot.href);url.search='';url.hash='';url.searchParams.set('pack',p.id);return url.href;};
- async function copyPack(p){try{await navigator.clipboard.writeText(packUrl(p));status('Link copied. Paste it in your guild\'s chat.');}catch{linkDialog(p);}}
+ async function copyPack(p){try{await navigator.clipboard.writeText(packUrl(p));status('Link copied.');}catch{linkDialog(p);}}
  function linkDialog(p,note=''){
   const d=adapter.showDialog(note?'You already have this link':'Your link is ready'),input=document.createElement('input');input.readOnly=true;input.value=packUrl(p);if(note)d.append(text('p',note));
-  d.append(text('p','Paste it in your guild\'s chat. Anyone who opens it can add “'+p.name+'” to their map. Stop sharing at any time from Share in the search menu.'));adapter.field(d,'Link','pack-link',input);
+  d.append(text('p','Send it to whoever you want. Anyone who opens it can add “'+p.name+'” to their map. Stop sharing at any time from Share in the search menu.'));adapter.field(d,'Link','pack-link',input);
   const actions=text('div','','dialog-actions'),copy=button('Copy link',async()=>{try{await navigator.clipboard.writeText(input.value);status('Link copied.');}catch{input.select();}},'primary','copy');
   actions.append(button('Done',()=>d.close()),copy);d.append(actions);input.focus();input.select();
  }
@@ -172,7 +172,7 @@ window.atlasPacks=(()=>{
  // The Share button sits with Export and Import under the notes.
  function placeButton(){
   const backup=document.querySelector('.journal-bottom .backup');if(!backup||$('share-notes'))return;
-  const b=button('Share',()=>shareDialog());b.id='share-notes';b.title='Share your markers with your guild or friends';backup.append(text('span','·'),b);
+  const b=button('Share',()=>shareDialog());b.id='share-notes';b.title='Share your markers through a link';backup.append(text('span','·'),b);
  }
  function setAccount(next,hooks){
   adapter=hooks;ready=true;placeButton();const changed=(next?.id||null)!==(account?.id||null);account=next?{id:next.id}:null;

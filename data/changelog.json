@@ -2,8 +2,8 @@
  "entries": [
   {
    "date": "2026-12-03",
-   "title": "Share your markers with your guild",
-   "text": "Signed-in travellers can now share their own markers with friends or a guild. Choose Share next to Export and Import, pick the types (ore, herbs, your own spots…) and one map or all of them, and paste the link in your guild's chat. Anyone who opens it can add those markers to their map, no sign-in needed: they show with a gold ring, kept apart from their own notes, and new spots of those types appear on their own. Turn a shared set off or remove it under Show on map; stop sharing at any time.",
+   "title": "Share your markers",
+   "text": "Signed-in travellers can now share their own markers through a link. Choose Share next to Export and Import, pick the types (ore, herbs, your own spots…) and one map or all of them, and send the link to whoever you like. Anyone who opens it can add those markers to their map, no sign-in needed: they show with a gold ring, kept apart from their own notes, and new spots of those types appear on their own. Turn a shared set off or remove it under Show on map; stop sharing at any time.",
    "maps": []
   },
   {
