@@ -2,21 +2,26 @@
    link; people who add the link see them on their map with a ring, read-only, and follow the owner's changes.
    The packs live in the shared_packs table; what a member added is their own notes row '#shared-packs', read with
    their notes (no extra request), so a map load asks for shared markers only when an added pack covers that map.
+   Visitors who are not signed in keep what they added in this browser instead ('mnmaps-shared-packs'); it moves to
+   their account when they sign in.
    Shared markers never join anyone's own notes, never count toward the note limit and cannot be sent for review. */
 'use strict';
 window.atlasPacks=(()=>{
- const ROW='#shared-packs',MAX=30,uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/,pendingKey='mnmaps-pending-pack';
+ const ROW='#shared-packs',MAX=30,uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/,pendingKey='mnmaps-pending-pack',localKey='mnmaps-shared-packs';
  let account=null,adapter=null,ready=false,subs=null,subsReadable=true,loaded={scope:'',at:0,key:'',packs:new Map()},busy=null,linkShown=false;
  const scopeOf=c=>c.id+'-'+c.tileRevision,here=()=>config&&!config.zonesFile?scopeOf(config):'';
  const noteMaps=()=>(registry?.maps||[]).filter(c=>!c.zonesFile&&c.tileRevision),mapTitle=id=>(registry?.maps||[]).find(c=>c.id===id)?.title||id;
  const validSub=s=>s&&typeof s==='object'&&!Array.isArray(s)&&typeof s.id==='string'&&uuid.test(s.id)&&typeof s.on==='boolean'&&typeof s.name==='string'&&s.name.length<=60
   &&(s.zone===null||typeof s.zone==='string'&&/^[a-z0-9-]{1,80}$/.test(s.zone))&&(s.owner===undefined||typeof s.owner==='string'&&s.owner.length<=80);
  const readSubs=notes=>{if(!Array.isArray(notes)||notes.length>MAX||!notes.every(validSub)||new Set(notes.map(s=>s.id)).size!==notes.length)throw Error('Shared markers could not be read.');return notes.map(s=>({id:s.id,on:s.on,name:s.name,zone:s.zone,...(s.owner!==undefined?{owner:s.owner}:{})}));};
+ // What a visitor who is not signed in added, kept in this browser. Unreadable storage is never overwritten.
+ function readLocal(){const raw=localStorage.getItem(localKey);return raw===null?[]:readSubs(JSON.parse(raw));}
+ function loadLocal(){try{subs=readLocal();subsReadable=true;}catch{subs=[];subsReadable=false;}}
  const covers=s=>s.on&&(s.zone===null||s.zone===config?.id);
  const label=s=>s.name||'Shared markers';
  // Pins of the added packs on this map, as markers the map draws: ids of their own, the pack named on each.
  function pins(){
-  if(!account||!subs||alignmentMode||loaded.scope!==here())return [];
+  if(!subs||alignmentMode||loaded.scope!==here())return [];
   const out=[];for(const s of subs){if(!covers(s))continue;const p=loaded.packs.get(s.id);if(!p)continue;for(const m of p.notes)out.push({...m,id:'shared-'+s.id.slice(0,8)+'-'+m.id.slice(9),shared:{id:s.id,name:label(s),owner:p.owner||s.owner||''}});}
   return out;
  }
@@ -29,7 +34,7 @@ window.atlasPacks=(()=>{
  }
  async function refresh(force=false){
   const scope=here(),wanted=(subs||[]).filter(covers).map(s=>s.id).sort(),key=wanted.join(',');
-  if(!account||!scope||!wanted.length){if(loaded.scope!==scope||loaded.packs.size){loaded={scope,at:0,key:'',packs:new Map()};redraw();}else renderFilters();return;}
+  if(!adapter||!scope||!wanted.length){if(loaded.scope!==scope||loaded.packs.size){loaded={scope,at:0,key:'',packs:new Map()};redraw();}else renderFilters();return;}
   if(!force&&loaded.scope===scope&&loaded.key===key&&Date.now()-loaded.at<120000){redraw();return;}
   const ask={scope,key,map:config.id};busy=ask;
   try{
@@ -43,7 +48,8 @@ window.atlasPacks=(()=>{
  }
  // Changes what this account added: always on a fresh read, never over a row this page could not read.
  async function saveSubs(change){
-  const uid=account?.id;if(!uid)throw Error('Sign in first.');
+  const uid=account?.id;
+  if(!uid){const next=change(readLocal().map(s=>({...s})));if(next.length>MAX)throw Error('You can add up to '+MAX+' shared packs.');localStorage.setItem(localKey,JSON.stringify(next));if(!account){subs=next;subsReadable=true;}return next;}
   for(let attempt=0;attempt<4;attempt++){
    const {data,error}=await adapter.client.from('user_notes').select('notes,updated_at').eq('user_id',uid).eq('map',ROW).maybeSingle();if(error)throw error;
    const current=data?readSubs(data.notes):[],next=change(current.map(s=>({...s})));if(next.length>MAX)throw Error('You can add up to '+MAX+' shared packs.');
@@ -63,7 +69,7 @@ window.atlasPacks=(()=>{
  function renderFilters(){
   let box=$('shared-packs');
   if(!box){const after=$('vendor-filter')||$('categories');if(!after)return;box=text('section','','shared-packs');box.id='shared-packs';box.setAttribute('aria-label','Shared with me');after.after(box);}
-  const list=account&&subs&&!config?.zonesFile?subs:[];box.hidden=!list.length&&subsReadable;box.replaceChildren();if(box.hidden)return;
+  const list=subs&&!config?.zonesFile?subs:[];box.hidden=!list.length&&subsReadable;box.replaceChildren();if(box.hidden)return;
   {const h=text('div','','filter-heading shared-heading');h.append(text('span','Shared with me'));box.append(h);}
   if(!subsReadable)box.append(text('p','Your shared markers could not be read here. Nothing was changed.','form-hint'));
   for(const s of list){
@@ -80,8 +86,6 @@ window.atlasPacks=(()=>{
  const dropLink=()=>{try{sessionStorage.removeItem(pendingKey);}catch{}};
  async function openLink(id){
   if(linkShown||!adapter)return;linkShown=true;
-  if(!account){const d=adapter.showDialog('Markers shared with you');d.append(text('p','Someone shared their map markers with you. Sign in with Discord to add them to your map.'),text('p','They stay apart from your own notes, and you can turn them off or remove them at any time.','form-hint'));
-   const actions=text('div','','dialog-actions');actions.append(button('Not now',()=>{dropLink();d.close();}),button('Sign in with Discord',()=>adapter.signIn(),'primary'));d.append(actions);d.onclose=()=>{linkShown=false;};return;}
   let info=null,failed=false;try{const {data,error}=await adapter.client.rpc('shared_pack',{p_id:id,p_maps:noteMaps().map(scopeOf)});if(error)throw error;info=data;}catch{failed=true;}
   const d=adapter.showDialog('Markers shared with you'),actions=text('div','','dialog-actions');d.onclose=()=>{linkShown=false;};
   if(failed){d.append(text('p','This link could not be opened just now. Please try again.'));actions.append(button('Close',()=>d.close()));d.append(actions);return;}
@@ -95,6 +99,7 @@ window.atlasPacks=(()=>{
   if(info.mine){d.append(text('p','This is your own link. Paste it in your guild\'s chat to share these markers.'));actions.append(button('Close',()=>d.close()));d.append(actions);return;}
   if(had&&had.on){d.append(text('p','These markers are already on your map.'));actions.append(button('Close',()=>d.close()));d.append(actions);return;}
   d.append(text('p','They show on your map with a ring, stay apart from your own notes and follow the owner\'s updates. Turn them off or remove them under Show on map.','form-hint'));
+  if(!account)d.append(text('p','Without signing in they are kept in this browser. Sign in with Discord to keep them on all your devices.','form-hint'));
   const add=button(had?'Turn them on':'Add to my map',async()=>{add.disabled=true;try{await saveSubs(list=>{const rest=list.filter(s=>s.id!==info.id);return [...rest,{id:info.id,on:true,name:String(info.name||'').slice(0,60),zone:info.zone||null,owner:String(info.owner_name||'').slice(0,80)}];});d.close();
    const away=info.zone&&info.zone!==config.id&&registry.maps.some(c=>c.id===info.zone);if(away)goToMap(info.zone);else await refresh(true);status(away?'Added. They show on '+mapTitle(info.zone)+'.':config.zonesFile?'Added. They show on the zone maps.':'Added to your map.');}
    catch(e){add.disabled=false;status(e?.message?.startsWith('You can add')?e.message:'These markers could not be added. Please try again.');}},'primary');
@@ -162,8 +167,14 @@ window.atlasPacks=(()=>{
  function setAccount(next,hooks){
   adapter=hooks;ready=true;placeButton();const changed=(next?.id||null)!==(account?.id||null);account=next?{id:next.id}:null;
   if(changed){subs=null;subsReadable=true;loaded={scope:'',at:0,key:'',packs:new Map()};redraw();}
+  if(!account){loadLocal();refresh();}else if(changed)adoptLocal();
   const id=takeLink();if(id)openLink(id);
  }
- window.addEventListener('atlas:loaded',()=>{if(ready){const id=takeLink();if(id)openLink(id);}renderFilters();});
+ // Packs added before signing in move to the account (kept in the browser until that has worked).
+ async function adoptLocal(){
+  let local;try{local=readLocal();}catch{return;}if(!local.length)return;
+  try{await saveSubs(list=>[...list,...local.filter(l=>!list.some(s=>s.id===l.id))]);localStorage.removeItem(localKey);await refresh();}catch{}
+ }
+ window.addEventListener('atlas:loaded',()=>{if(ready){if(!account){loadLocal();refresh();}const id=takeLink();if(id)openLink(id);}renderFilters();});
  return {pins,received,setAccount,renderFilters,refresh,share:shareDialog,ROW};
 })();

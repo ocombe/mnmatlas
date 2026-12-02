@@ -11,10 +11,10 @@ const note=(id,category='Ore',extra={})=>({id:'personal-'+id,name:id,note:'',cat
 let failed=0;const plain=x=>JSON.parse(JSON.stringify(x));
 async function test(name,fn){try{await fn();console.log('PASS '+name);}catch(e){failed++;console.log('FAIL '+name+' — '+(e.stack||e.message));}}
 
-function setup({row,packs={},href='https://atlas.example/test-map/',user={id:'member'}}={}){
+function setup({row,packs={},href='https://atlas.example/test-map/',user={id:'member'},local}={}){
  const calls=[],dialogs=[],statuses=[],body=new Node('body'),backup=new Node('div','','backup'),categoriesBox=new Node('div');categoriesBox.id='categories';
  const bottom=new Node('div','','journal-bottom');bottom.append(backup);body.append(categoriesBox,bottom);
- let stored=row===undefined?null:{notes:structuredClone(row),updated_at:'2026-12-01T00:00:00.000Z'},redraws=0;const session=new Map();
+ let stored=row===undefined?null:{notes:structuredClone(row),updated_at:'2026-12-01T00:00:00.000Z'},redraws=0;const session=new Map(),store=new Map(local===undefined?[]:[['mnmaps-shared-packs',typeof local==='string'?local:JSON.stringify(local)]]);
  const find=(n,id)=>{if(n.id===id)return n;for(const c of n.children||[]){const f=find(c,id);if(f)return f;}return null;};
  const client={
   rpc:async(name,args)=>{calls.push({rpc:name,args:structuredClone(args)});
@@ -38,6 +38,7 @@ function setup({row,packs={},href='https://atlas.example/test-map/',user={id:'me
   window:{addEventListener:(k,f)=>{if(!listeners.has(k))listeners.set(k,[]);listeners.get(k).push(f);}},
   location:{href,origin:'https://atlas.example'},history:{state:null,replaceState:(s,t,u)=>{context.location.href=String(u);}},
   sessionStorage:{getItem:k=>session.get(k)??null,setItem:(k,v)=>session.set(k,String(v)),removeItem:k=>session.delete(k)},
+  localStorage:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},
   config:{id:'test-map',tileRevision:'v1',title:'Test map',levels:[{id:'lower'}],levelId:'lower'},
   registry:{maps:[{id:'world',title:'World',tileRevision:'v6',zonesFile:'z.json',entry:true},{id:'test-map',title:'Test map',tileRevision:'v1'},{id:'map-b',title:'Map B',tileRevision:'v2'}]},
   categories:{Ore:[],Herbs:[],Personal:[]},map:{},loading:false,alignmentMode:false,siteRoot:new URL('https://atlas.example/'),
@@ -48,7 +49,7 @@ function setup({row,packs={},href='https://atlas.example/test-map/',user={id:'me
  };
  context.window.atlasPacks=undefined;vm.createContext(context);vm.runInContext(source,context);const packsApi=context.window.atlasPacks;
  const hooks={client,showDialog:title=>{const d=new Node('dialog');d.append(new Node('h2',title));d.close=()=>{d.open=false;d.onclose?.();};d.open=true;dialogs.push(d);return d;},field:(d,label,id,el)=>{el.id=id;d.append(el);return el;},signIn:()=>{context.signedIn=true;},name:()=>'Jonesy',flush:async()=>{}};
- return {packs:packsApi,context,calls,dialogs,statuses,body,hooks,get stored(){return stored;},set stored(v){stored=v;},get redraws(){return redraws;},emit:k=>{for(const f of listeners.get(k)||[])f({type:k});},
+ return {store,packs:packsApi,context,calls,dialogs,statuses,body,hooks,get stored(){return stored;},set stored(v){stored=v;},get redraws(){return redraws;},emit:k=>{for(const f of listeners.get(k)||[])f({type:k});},
   signIn(u=user){packsApi.setAccount(u,hooks);},rpcs:()=>calls.filter(c=>c.rpc),writes:()=>calls.filter(c=>c.op&&c.op!=='select')};
 }
 const buttons=(n,out=[])=>{if(n.tagName==='button')out.push(n);for(const c of n.children||[])buttons(c,out);return out;};
@@ -95,15 +96,25 @@ await test('toggle and remove write only the #shared-packs row, with its version
  const x=buttons(box).find(b=>b.className==='shared-remove');x.onclick();await press(t.dialogs.at(-1),'Remove');await settle();
  assert.deepEqual(plain(t.stored.notes.map(s=>s.id)),[B]);assert(t.writes().every(r=>r.table==='user_notes'&&(r.filters.map||r.payload.map)==='#shared-packs'));
 });
-await test('a link signed out asks to sign in and waits through it; signed in it adds the pack',async()=>{
+await test('signed out, a link adds the pack to this browser with no account writes; signing in moves it to the account',async()=>{
  const t=setup({href:'https://atlas.example/test-map/?pack='+A+'&x=1',packs:{[A]:{name:'Kael ores',notes:[note('o1')]}}});
  t.signIn(null);await settle();assert.equal(t.context.location.href,'https://atlas.example/test-map/?x=1','the link leaves the address');
- assert.match(t.dialogs.at(-1).children.map(c=>c.textContent).join(' '),/Sign in with Discord/);await press(t.dialogs.at(-1),'Sign in with Discord');assert(t.context.signedIn);
- t.dialogs.at(-1).close();t.signIn({id:'member'});await settle();
  const d=t.dialogs.at(-1);assert.equal(t.rpcs()[0].rpc,'shared_pack');assert.deepEqual(plain(t.rpcs()[0].args.p_maps),['test-map-v1','map-b-v2']);
+ assert.match(JSON.stringify(d,(k,v)=>k==='parentElement'?undefined:v),/kept in this browser/);
  await press(d,'Add to my map');await settle();
- assert.equal(t.writes().length,1);assert.equal(t.writes()[0].op,'insert');assert.deepEqual(plain(t.stored.notes),[{id:A,on:true,name:'Kael ores',zone:null,owner:'Kael'}]);
+ assert.equal(t.writes().length,0);assert.deepEqual(JSON.parse(t.store.get('mnmaps-shared-packs')),[{id:A,on:true,name:'Kael ores',zone:null,owner:'Kael'}]);
  assert.equal(t.rpcs().at(-1).rpc,'shared_pack_notes');assert.equal(t.packs.pins().length,1);
+ const box=t.body.children.find(n=>n.id==='shared-packs'),checks=[];(function walk(n){if(n.tagName==='input')checks.push(n);for(const c of n.children||[])walk(c);})(box);
+ checks[0].checked=false;await checks[0].onchange();await settle();assert.equal(JSON.parse(t.store.get('mnmaps-shared-packs'))[0].on,false);assert.equal(t.packs.pins().length,0);assert.equal(t.writes().length,0);
+ checks[0].checked=true;await checks[0].onchange();await settle();
+ t.signIn({id:'member'});await settle();
+ assert.equal(t.writes().length,1);assert.equal(t.writes()[0].op,'insert');assert.deepEqual(plain(t.stored.notes),[{id:A,on:true,name:'Kael ores',zone:null,owner:'Kael'}]);assert.equal(t.store.has('mnmaps-shared-packs'),false);
+});
+await test('signed out, a reload keeps the added packs; unreadable browser storage is left alone',async()=>{
+ const t=setup({local:[sub(A)],packs:{[A]:{name:'A',notes:[note('o1')]}}});t.signIn(null);await settle();
+ assert.equal(t.packs.pins().length,1);assert.equal(t.rpcs().length,1);
+ const bad=setup({local:'{not json',packs:{[A]:{name:'A',notes:[]}}});bad.signIn(null);await settle();assert.equal(bad.rpcs().length,0);
+ bad.signIn({id:'member'});await settle();assert.equal(bad.writes().length,0);assert.equal(bad.store.get('mnmaps-shared-packs'),'{not json');
 });
 await test('a zone link added elsewhere opens its map',async()=>{
  const t=setup({href:'https://atlas.example/?pack='+A,packs:{[A]:{name:'B ores',zone:'map-b',notes:[note('o1')]}}});

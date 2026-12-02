@@ -67,6 +67,8 @@ returns jsonb language sql immutable set search_path = '' as $$
 $$;
 revoke all on function public.pack_markers(jsonb,text[]) from public,anon,authenticated;
 
+-- Anyone holding a link may read its pack, signed in or not (Olivier, 2026-12-02): visitors who are not signed in
+-- keep the packs they added in their browser.
 -- What a link shows before it is added: the pack's name, owner, types, zone and how many spots it has on each map.
 -- p_maps lists the current notes rows of the atlas ('<map>-<revision>'), so older editions are not counted.
 create or replace function public.shared_pack(p_id uuid,p_maps text[])
@@ -76,10 +78,10 @@ returns jsonb language sql stable security definer set search_path = '' as $$
   'counts',coalesce((select jsonb_object_agg(u.map,jsonb_array_length(public.pack_markers(u.notes,p.categories)))
    from public.user_notes u where u.user_id=p.owner and u.map=any(p_maps[1:300]) and u.map !~ '#'
     and (p.zone is null or starts_with(u.map,p.zone||'-'))),'{}'::jsonb))
- from public.shared_packs p where p.id=p_id and auth.uid() is not null;
+ from public.shared_packs p where p.id=p_id;
 $$;
 revoke all on function public.shared_pack(uuid,text[]) from public,anon,authenticated;
-grant execute on function public.shared_pack(uuid,text[]) to authenticated;
+grant execute on function public.shared_pack(uuid,text[]) to anon,authenticated;
 
 -- The markers of the added packs on one map (p_scope = '<map>-<revision>', p_map = '<map>'), with each pack's
 -- current name. Packs that no longer exist are simply missing from the answer.
@@ -88,11 +90,11 @@ returns jsonb language sql stable security definer set search_path = '' as $$
  select coalesce(jsonb_agg(jsonb_build_object('id',p.id,'name',p.name,'owner_name',p.owner_name,'zone',p.zone,
   'notes',coalesce((select public.pack_markers(u.notes,p.categories) from public.user_notes u where u.user_id=p.owner and u.map=p_scope),'[]'::jsonb))),'[]'::jsonb)
  from public.shared_packs p
- where auth.uid() is not null and p.id=any(p_ids[1:30]) and p_scope !~ '#' and char_length(p_scope)<=160
+ where p.id=any(p_ids[1:30]) and p_scope !~ '#' and char_length(p_scope)<=160
   and starts_with(p_scope,p_map||'-') and (p.zone is null or p.zone=p_map);
 $$;
 revoke all on function public.shared_pack_notes(uuid[],text,text) from public,anon,authenticated;
-grant execute on function public.shared_pack_notes(uuid[],text,text) to authenticated;
+grant execute on function public.shared_pack_notes(uuid[],text,text) to anon,authenticated;
 
 -- For the owner's share window: how many marker notes of each type they have, per map (current rows only).
 create or replace function public.my_marker_types(p_maps text[])
