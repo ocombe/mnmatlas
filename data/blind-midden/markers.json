@@ -135,51 +135,6 @@
     "switchOnClick": true
   },
   {
-    "id": "ladder-1-ground",
-    "name": "Ladder - down to the Basement",
-    "category": "Ladder",
-    "travel": "Ladder",
-    "level": "ground",
-    "x": 2304,
-    "y": 1935,
-    "approximate": true,
-    "note": "",
-    "toLevel": "basement",
-    "toMarker": "ladder-1-basement",
-    "direction": "down",
-    "switchOnClick": true
-  },
-  {
-    "id": "ladder-2-basement",
-    "name": "Ladder - up to the Ground floor",
-    "category": "Ladder",
-    "travel": "Ladder",
-    "level": "basement",
-    "x": 2254,
-    "y": 1767,
-    "approximate": true,
-    "note": "",
-    "toLevel": "ground",
-    "toMarker": "ladder-2-ground",
-    "direction": "up",
-    "switchOnClick": true
-  },
-  {
-    "id": "ladder-2-ground",
-    "name": "Ladder - down to the Basement",
-    "category": "Ladder",
-    "travel": "Ladder",
-    "level": "ground",
-    "x": 2254,
-    "y": 1767,
-    "approximate": true,
-    "note": "",
-    "toLevel": "basement",
-    "toMarker": "ladder-2-basement",
-    "direction": "down",
-    "switchOnClick": true
-  },
-  {
     "id": "secret-false-floor-sewer",
     "name": "False floor",
     "category": "Secret",
@@ -338,36 +293,6 @@
     "toLevel": "basement",
     "toMarker": "stairs-east-room-basement",
     "direction": "up",
-    "switchOnClick": true
-  },
-  {
-    "id": "ladder-3-basement",
-    "name": "Ladder - up to the Ground floor",
-    "category": "Ladder",
-    "travel": "Ladder",
-    "level": "basement",
-    "x": 2124,
-    "y": 1590,
-    "approximate": true,
-    "note": "",
-    "toLevel": "ground",
-    "toMarker": "ladder-3-ground",
-    "direction": "up",
-    "switchOnClick": true
-  },
-  {
-    "id": "ladder-3-ground",
-    "name": "Ladder - down to the Basement",
-    "category": "Ladder",
-    "travel": "Ladder",
-    "level": "ground",
-    "x": 2124,
-    "y": 1590,
-    "approximate": true,
-    "note": "",
-    "toLevel": "basement",
-    "toMarker": "ladder-3-basement",
-    "direction": "down",
     "switchOnClick": true
   },
   {
@@ -904,5 +829,25 @@
     "y": 1881,
     "level": "ground",
     "category": "Quest"
+  },
+  {
+    "id": "ladder-blurgh-1",
+    "name": "Ladder - up to Blurgh's room",
+    "category": "Ladder",
+    "travel": "Ladder",
+    "level": "ground",
+    "x": 2304,
+    "y": 1935,
+    "note": "Leads up to Blurgh the Blind's room, above this floor."
+  },
+  {
+    "id": "ladder-blurgh-2",
+    "name": "Ladder - up to Blurgh's room",
+    "category": "Ladder",
+    "travel": "Ladder",
+    "level": "ground",
+    "x": 2254,
+    "y": 1767,
+    "note": "Leads up to Blurgh the Blind's room, above this floor."
   }
 ]
