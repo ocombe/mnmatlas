@@ -201,8 +201,8 @@
     "community": true,
     "name": "Stairwell Down",
     "note": "",
-    "x": 4404,
-    "y": 1753,
+    "x": 4422,
+    "y": 1713,
     "level": "level-2",
     "category": "Stairs",
     "travel": "Stairs",
@@ -231,9 +231,10 @@
     "x": 4152,
     "y": 1348,
     "level": "level-4",
-    "category": "Notable NPC",
+    "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/prince-ademaar-reims",
-    "wikiId": "npc-prince-ademaar-reims"
+    "wikiId": "npc-prince-ademaar-reims",
+    "ambush": false
   },
   {
     "id": "community-2055",
@@ -243,21 +244,27 @@
     "x": 4866,
     "y": 1011,
     "level": "level-1",
-    "category": "Notable NPC",
+    "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/watcher-terial",
-    "wikiId": "npc-watcher-terial"
+    "wikiId": "npc-watcher-terial",
+    "ambush": false
   },
   {
     "id": "community-2062",
     "community": true,
     "name": "Lady Isolde",
-    "note": "",
+    "note": "Three-pack at the back of the room; the middle mob is the placeholder.",
     "x": 4464,
     "y": 1147,
     "level": "level-4",
-    "category": "Notable NPC",
+    "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/lady-isolde",
-    "wikiId": "npc-lady-isolde"
+    "wikiId": "npc-lady-isolde",
+    "ambush": false,
+    "levels": [
+      45,
+      45
+    ]
   },
   {
     "id": "community-2098",
@@ -275,16 +282,18 @@
     "id": "community-2115",
     "community": true,
     "name": "Barkmother Aelindra",
-    "note": "Common: Sleek Mail Leggings\nAC 30 STR 5 HP 25\nBRD, CLR FTR INQ PAL RNG ROG SHD SHM",
-    "x": 1132,
-    "y": 4011,
+    "note": "Common: Sleek Mail Leggings\nAC 30 STR 5 HP 25\nBRD, CLR FTR INQ PAL RNG ROG SHD SHM\n\nPH is one of the 4 withered rootkeepers in a circle",
+    "x": 1216,
+    "y": 4147,
     "level": "level-1",
     "category": "Named mob",
     "levels": [
       41,
       41
     ],
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/barkmother-aelindra",
+    "wikiId": "npc-barkmother-aelindra"
   },
   {
     "id": "community-2135",
@@ -294,9 +303,10 @@
     "x": 4349,
     "y": 1704,
     "level": "level-2",
-    "category": "Notable NPC",
+    "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/a-destitute-chaplain",
-    "wikiId": "npc-a-destitute-chaplain"
+    "wikiId": "npc-a-destitute-chaplain",
+    "ambush": false
   },
   {
     "id": "community-2197",
@@ -359,5 +369,205 @@
         "wikiId": "npc-a-thirsting-feeder"
       }
     ]
+  },
+  {
+    "id": "community-2215",
+    "community": true,
+    "name": "Valtheris",
+    "note": "",
+    "x": 4206,
+    "y": 1170,
+    "level": "level-4",
+    "category": "Mob camp",
+    "levels": [
+      44,
+      45
+    ],
+    "mobs": [
+      {
+        "name": "A Valtheris priest",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-priest",
+        "wikiId": "npc-a-valtheris-priest"
+      },
+      {
+        "name": "A Valtheris elder",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-elder",
+        "wikiId": "npc-a-valtheris-elder"
+      },
+      {
+        "name": "A Valtheris bloodlord",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-bloodlord",
+        "wikiId": "npc-a-valtheris-bloodlord"
+      },
+      {
+        "name": "A Valtheris phantasmist",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-phantasmist",
+        "wikiId": "npc-a-valtheris-phantasmist"
+      },
+      {
+        "name": "A Valtheris rake",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-rake",
+        "wikiId": "npc-a-valtheris-rake"
+      },
+      {
+        "name": "A Valtheris bloodmage",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-bloodmage",
+        "wikiId": "npc-a-valtheris-bloodmage"
+      }
+    ]
+  },
+  {
+    "id": "community-2221",
+    "community": true,
+    "name": "An ancient sanguisuge",
+    "note": "Paths around this area; its placeholder is the patrolling mob.",
+    "x": 4079,
+    "y": 1052,
+    "level": "level-4",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-ancient-sanguisuge",
+    "wikiId": "npc-an-ancient-sanguisuge",
+    "levels": [
+      45,
+      45
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2222",
+    "community": true,
+    "name": "A Valtheris andrapodist",
+    "note": "",
+    "x": 4301,
+    "y": 1462,
+    "level": "level-5",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-andrapodist",
+    "wikiId": "npc-a-valtheris-andrapodist",
+    "levels": [
+      40,
+      40
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2223",
+    "community": true,
+    "name": "Valtheris",
+    "note": "",
+    "x": 4327,
+    "y": 1488,
+    "level": "level-5",
+    "category": "Mob camp",
+    "levels": [
+      42,
+      43
+    ],
+    "mobs": [
+      {
+        "name": "A Valtheris devout",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-devout",
+        "wikiId": "npc-a-valtheris-devout"
+      },
+      {
+        "name": "A Valtheris champion",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-champion",
+        "wikiId": "npc-a-valtheris-champion"
+      },
+      {
+        "name": "A Valtheris bloodmage",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-bloodmage",
+        "wikiId": "npc-a-valtheris-bloodmage"
+      },
+      {
+        "name": "A Valtheris bloodknight",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-bloodknight",
+        "wikiId": "npc-a-valtheris-bloodknight"
+      },
+      {
+        "name": "A Valtheris phantasmist",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-phantasmist",
+        "wikiId": "npc-a-valtheris-phantasmist"
+      },
+      {
+        "name": "A Valtheris illusionist",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-illusionist",
+        "wikiId": "npc-a-valtheris-illusionist"
+      }
+    ]
+  },
+  {
+    "id": "community-2225",
+    "community": true,
+    "name": "a Valtheris mixologist",
+    "note": "",
+    "x": 4096,
+    "y": 1491,
+    "level": "level-3",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-mixologist",
+    "wikiId": "npc-a-valtheris-mixologist"
+  },
+  {
+    "id": "community-2335",
+    "community": true,
+    "name": "A conscript liaison",
+    "note": "",
+    "x": 4560,
+    "y": 1264,
+    "level": "level-3",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-conscript-liaison",
+    "wikiId": "npc-a-conscript-liaison",
+    "ambush": false
+  },
+  {
+    "id": "community-2553",
+    "community": true,
+    "name": "charcutier",
+    "note": "SK mob",
+    "x": 4514,
+    "y": 1589,
+    "level": "level-4",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/charcutier",
+    "wikiId": "npc-charcutier",
+    "ambush": false
+  },
+  {
+    "id": "community-2569",
+    "community": true,
+    "name": "Skeletons",
+    "note": "Window room with five skeletons.",
+    "x": 4442,
+    "y": 1409,
+    "level": "level-2",
+    "category": "Mob camp"
+  },
+  {
+    "id": "community-2608",
+    "community": true,
+    "name": "a bloodied roper",
+    "note": "Roper cave pool",
+    "x": 3222,
+    "y": 2121,
+    "level": "level-5",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-bloodied-roper",
+    "wikiId": "npc-a-bloodied-roper",
+    "ambush": false
+  },
+  {
+    "id": "community-2612",
+    "community": true,
+    "name": "A conscript overseer",
+    "note": "Keep Floor 0 - Room North of Chapel",
+    "x": 4411,
+    "y": 1541,
+    "level": "level-2",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-conscript-overseer",
+    "wikiId": "npc-a-conscript-overseer",
+    "ambush": false
   }
 ]

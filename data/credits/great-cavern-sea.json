@@ -217,6 +217,10 @@
     {
       "name": null,
       "what": "edited"
+    },
+    {
+      "name": "msisepleld",
+      "what": "reshaped"
     }
   ],
   "marker:community-1308": [
@@ -227,6 +231,10 @@
     {
       "name": null,
       "what": "edited"
+    },
+    {
+      "name": "msisepleld",
+      "what": "reshaped"
     }
   ],
   "marker:community-1309": [
@@ -257,6 +265,10 @@
     {
       "name": "phob0s89",
       "what": "added"
+    },
+    {
+      "name": "zombiez_.",
+      "what": "removed"
     }
   ],
   "label:to-blind-midden": [
@@ -365,6 +377,10 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
     }
   ],
   "marker:community-1588": [
@@ -398,6 +414,10 @@
     },
     {
       "name": null,
+      "what": "edited"
+    },
+    {
+      "name": "darkhayn",
       "what": "edited"
     }
   ],
@@ -446,6 +466,76 @@
   "marker:community-2048": [
     {
       "name": "darkhayn",
+      "what": "added"
+    }
+  ],
+  "marker:community-2205": [
+    {
+      "name": "zombiez_.",
+      "what": "added"
+    }
+  ],
+  "marker:community-2206": [
+    {
+      "name": "zombiez_.",
+      "what": "added"
+    }
+  ],
+  "marker:community-2207": [
+    {
+      "name": "zombiez_.",
+      "what": "added"
+    }
+  ],
+  "marker:community-2210": [
+    {
+      "name": "zombiez_.",
+      "what": "added"
+    }
+  ],
+  "marker:community-2211": [
+    {
+      "name": "zombiez_.",
+      "what": "added"
+    }
+  ],
+  "marker:community-2212": [
+    {
+      "name": "zombiez_.",
+      "what": "added"
+    }
+  ],
+  "marker:community-2288": [
+    {
+      "name": "nicny86",
+      "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
+    }
+  ],
+  "marker:community-2338": [
+    {
+      "name": "shifty.9724",
+      "what": "added"
+    }
+  ],
+  "marker:community-2405": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2436": [
+    {
+      "name": "msisepleld",
+      "what": "added"
+    }
+  ],
+  "marker:community-2579": [
+    {
+      "name": "wight9064",
       "what": "added"
     }
   ]

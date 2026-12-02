@@ -1159,7 +1159,9 @@
     "note": "",
     "x": 2720,
     "y": 6514,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/bonescraper-zekkir",
+    "wikiId": "npc-bonescraper-zekkir"
   },
   {
     "id": "community-401",
@@ -3173,7 +3175,7 @@
     "id": "community-1680",
     "community": true,
     "name": "Baron Mhyrlus",
-    "note": "Cons red to a lv 34",
+    "note": "Cons dark blue at 59. mycothane slaver is PH",
     "x": 2255,
     "y": 4256,
     "level": "city",
@@ -3403,23 +3405,22 @@
     "x": 485,
     "y": 530,
     "level": "tunnels",
-    "category": "Class trainer",
-    "classes": [
-      "Rogue"
+    "category": "Vendor",
+    "vendor": "Spell scribe",
+    "sells": [
+      "Spell scrolls"
     ]
   },
   {
     "id": "community-2182",
     "community": true,
     "name": "a shadowknight instructor",
-    "note": "a shadowknight instructor with spells",
+    "note": "a shadowknight instructor vendor with spells to purchase.",
     "x": 350,
     "y": 465,
     "level": "tunnels",
-    "category": "Class trainer",
-    "classes": [
-      "Shadow Knight"
-    ]
+    "category": "Vendor",
+    "vendor": "Spell scribe"
   },
   {
     "id": "community-2184",
@@ -3489,5 +3490,51 @@
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/a-deepgulp-warrior",
     "wikiId": "npc-1790076502237-wipid"
+  },
+  {
+    "id": "community-2259",
+    "community": true,
+    "name": "Zorvanna Velgarrith",
+    "note": "The rogue trainer to acquire class abilities.",
+    "x": 539,
+    "y": 473,
+    "level": "tunnels",
+    "category": "Class trainer",
+    "classes": [
+      "Rogue"
+    ]
+  },
+  {
+    "id": "community-2261",
+    "community": true,
+    "name": "Vhalrek Velgarrith",
+    "note": "The Shadow Knight Trainer to learn ability. Vhalrek is also a point of interest relating to the House Velgarrith Starter Quest.",
+    "x": 334,
+    "y": 523,
+    "level": "tunnels",
+    "category": "Class trainer",
+    "classes": [
+      "Shadow Knight"
+    ]
+  },
+  {
+    "id": "community-2262",
+    "community": true,
+    "name": "Serath Velgarrith",
+    "note": "Part of the Velgarrith Shadow knight guild.",
+    "x": 281,
+    "y": 547,
+    "level": "tunnels",
+    "category": "Notable NPC"
+  },
+  {
+    "id": "community-2402",
+    "community": true,
+    "name": "Shrieve Marvok",
+    "note": "",
+    "x": 6385,
+    "y": 2069,
+    "level": "city",
+    "category": "Notable NPC"
   }
 ]

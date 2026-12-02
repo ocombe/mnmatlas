@@ -585,6 +585,10 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": "niceassbroham",
+      "what": "edited"
     }
   ],
   "marker:community-401": [
@@ -1235,6 +1239,10 @@
     {
       "name": "mogbert",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1681": [
@@ -1329,12 +1337,20 @@
     {
       "name": "msisepleld",
       "what": "added"
+    },
+    {
+      "name": "msisepleld",
+      "what": "edited"
     }
   ],
   "marker:community-2182": [
     {
       "name": "msisepleld",
       "what": "added"
+    },
+    {
+      "name": "msisepleld",
+      "what": "edited"
     }
   ],
   "marker:cook-vashuk": [
@@ -1376,6 +1392,30 @@
   "marker:community-2195": [
     {
       "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2259": [
+    {
+      "name": "msisepleld",
+      "what": "added"
+    }
+  ],
+  "marker:community-2261": [
+    {
+      "name": "msisepleld",
+      "what": "added"
+    }
+  ],
+  "marker:community-2262": [
+    {
+      "name": "msisepleld",
+      "what": "added"
+    }
+  ],
+  "marker:community-2402": [
+    {
+      "name": "mogbert",
       "what": "added"
     }
   ]

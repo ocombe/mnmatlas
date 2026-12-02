@@ -200,13 +200,14 @@
    25,
    25
   ],
-  "x": 4588,
-  "y": 5563,
+  "x": 2624,
+  "y": 5560,
   "minZoom": 3,
-  "approximate": true,
-  "note": "Near the western cliffs by the tree house.",
+  "approximate": false,
+  "note": "Found up in the woods below the shady farmers and the Thoran named.",
   "wiki": "https://monstersandmemories.wiki/npcs/timberfang",
-  "wikiId": "npc-timberfang"
+  "wikiId": "npc-timberfang",
+  "community": true
  },
  {
   "id": "poachers-28-30-1",
@@ -392,13 +393,14 @@
    45,
    45
   ],
-  "x": 3605,
-  "y": 7333,
+  "x": 5202,
+  "y": 6833,
   "minZoom": 3,
-  "approximate": true,
+  "approximate": false,
   "note": "Hill giant bandits. At the giants’ fire near the road to the Vale of Zintar.",
   "wiki": "https://monstersandmemories.wiki/npcs/brukk-goldgut",
-  "wikiId": "npc-brukk-goldgut"
+  "wikiId": "npc-brukk-goldgut",
+  "community": true
  },
  {
   "id": "community-308",
@@ -865,8 +867,8 @@
   "community": true,
   "name": "A deadwood recluse",
   "note": "Spider Log",
-  "x": 2240,
-  "y": 1372,
+  "x": 2223,
+  "y": 1343,
   "category": "Mob camp",
   "wiki": "https://monstersandmemories.wiki/npcs/a-deadwood-recluse",
   "wikiId": "npc-a-deadwood-recluse",
@@ -880,7 +882,29 @@
     "wiki": "https://monstersandmemories.wiki/npcs/a-deadwood-recluse",
     "wikiId": "npc-a-deadwood-recluse"
    }
-  ]
+  ],
+  "shape": {
+   "form": "outline",
+   "kind": "area",
+   "points": [
+    [
+     1769,
+     1613
+    ],
+    [
+     1929,
+     1845
+    ],
+    [
+     2707,
+     978
+    ],
+    [
+     2587,
+     831
+    ]
+   ]
+  }
  },
  {
   "id": "community-1961",
@@ -958,5 +982,256 @@
   "y": 2648,
   "category": "Tradeskill",
   "trade": "Survival"
+ },
+ {
+  "id": "community-2200",
+  "community": true,
+  "name": "Wizard Exodus spot",
+  "note": "CURRENTLY Wizard exodus takes you here since the recent patch.  I don't know if they are going to keep it or change back to old spot on the south border of the map.",
+  "x": 3244,
+  "y": 3564,
+  "category": "Respawn point"
+ },
+ {
+  "id": "community-2278",
+  "community": true,
+  "name": "A sleeping emissary",
+  "note": "Only there at night.\nPart of the Faelindral Rogue Quest chain.\nThe trunk is usable near him with correct commands.",
+  "x": 2720,
+  "y": 3147,
+  "category": "Quest NPC",
+  "wiki": "https://monstersandmemories.miraheze.org/wiki/Rogue_Starter_Quest_(Faelindral)#Part_4a_-_Road_Trip"
+ },
+ {
+  "id": "community-2366",
+  "community": true,
+  "name": "A poacher pathfinder",
+  "note": "",
+  "x": 5401,
+  "y": 4158,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-poacher-pathfinder",
+  "wikiId": "npc-a-poacher-pathfinder"
+ },
+ {
+  "id": "community-2367",
+  "community": true,
+  "name": "a Sangrel arcanist",
+  "note": "",
+  "x": 5644,
+  "y": 5410,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-sangrel-arcanist",
+  "wikiId": "npc-a-sangrel-arcanist"
+ },
+ {
+  "id": "community-2368",
+  "community": true,
+  "name": "a Sangrel entangler",
+  "note": "",
+  "x": 5406,
+  "y": 4974,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-sangrel-entangler",
+  "wikiId": "npc-a-sangrel-entangler"
+ },
+ {
+  "id": "community-2369",
+  "community": true,
+  "name": "a Sangrel grappler",
+  "note": "",
+  "x": 5600,
+  "y": 5584,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-sangrel-grappler",
+  "wikiId": "npc-a-sangrel-grappler"
+ },
+ {
+  "id": "community-2370",
+  "community": true,
+  "name": "a Sangrel hunter",
+  "note": "",
+  "x": 5640,
+  "y": 5276,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-sangrel-hunter",
+  "wikiId": "npc-a-sangrel-hunter"
+ },
+ {
+  "id": "community-2371",
+  "community": true,
+  "name": "a Sangrel shadowblade",
+  "note": "",
+  "x": 5450,
+  "y": 4930,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-sangrel-shadowblade",
+  "wikiId": "npc-a-sangrel-shadowblade"
+ },
+ {
+  "id": "community-2372",
+  "community": true,
+  "name": "a Sangrel striker",
+  "note": "",
+  "x": 5582,
+  "y": 5514,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-sangrel-striker",
+  "wikiId": "npc-a-sangrel-striker"
+ },
+ {
+  "id": "community-2445",
+  "community": true,
+  "name": "Marta Turnwell",
+  "note": "",
+  "x": 2597,
+  "y": 3037,
+  "category": "Vendor",
+  "wiki": "https://monstersandmemories.wiki/npcs/marta-turnwell",
+  "vendor": "Produce vendor"
+ },
+ {
+  "id": "community-2446",
+  "community": true,
+  "name": "Elsabeth Orchard",
+  "note": "Fruit Vendor",
+  "x": 2594,
+  "y": 3005,
+  "category": "Vendor",
+  "wiki": "https://monstersandmemories.wiki/npcs/elsabeth-orchard",
+  "wikiId": "npc-elsabeth-orchard",
+  "vendor": "Grocer"
+ },
+ {
+  "id": "community-2475",
+  "community": true,
+  "name": "Cook",
+  "note": "Cook - next to the oven",
+  "x": 2875,
+  "y": 2775,
+  "category": "Vendor",
+  "vendor": "Cook",
+  "sells": [
+   "Food & drink",
+   "Materials"
+  ]
+ },
+ {
+  "id": "community-2537",
+  "community": true,
+  "name": "An undead poacher",
+  "note": "",
+  "x": 3993,
+  "y": 4513,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/an-undead-poacher",
+  "wikiId": "npc-an-undead-poacher"
+ },
+ {
+  "id": "community-2538",
+  "community": true,
+  "name": "Basilisks",
+  "note": "",
+  "x": 1423,
+  "y": 6002,
+  "category": "Mob camp",
+  "shape": {
+   "form": "outline",
+   "kind": "area",
+   "points": [
+    [
+     1017,
+     6517
+    ],
+    [
+     1050,
+     6329
+    ],
+    [
+     1433,
+     6147
+    ],
+    [
+     1795,
+     6036
+    ],
+    [
+     1816,
+     5964
+    ],
+    [
+     1801,
+     5883
+    ],
+    [
+     1795,
+     5650
+    ],
+    [
+     1711,
+     5539
+    ],
+    [
+     1564,
+     5527
+    ],
+    [
+     1430,
+     5468
+    ],
+    [
+     1373,
+     5423
+    ],
+    [
+     1328,
+     5429
+    ],
+    [
+     1379,
+     5503
+    ],
+    [
+     1543,
+     5557
+    ],
+    [
+     1678,
+     5650
+    ],
+    [
+     1744,
+     5701
+    ],
+    [
+     1777,
+     5928
+    ],
+    [
+     1642,
+     6018
+    ],
+    [
+     1358,
+     6078
+    ],
+    [
+     1256,
+     6144
+    ],
+    [
+     1083,
+     6221
+    ],
+    [
+     951,
+     6308
+    ],
+    [
+     912,
+     6422
+    ]
+   ]
+  }
  }
 ]

@@ -689,5 +689,48 @@
    30,
    30
   ]
+ },
+ {
+  "id": "community-2233",
+  "community": true,
+  "name": "Nadia Al-Hakim",
+  "note": "",
+  "x": 5862,
+  "y": 6507,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/nadia-al-hakim",
+  "wikiId": "npc-nadia-al-hakim"
+ },
+ {
+  "id": "community-2303",
+  "community": true,
+  "name": "Porbin o' the Patch",
+  "note": "",
+  "x": 3917,
+  "y": 5135,
+  "category": "Named mob",
+  "ambush": false
+ },
+ {
+  "id": "community-2387",
+  "community": true,
+  "name": "War Wizard Leonath",
+  "note": "within broken tower",
+  "x": 3848,
+  "y": 4878,
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/war-wizard-leonath",
+  "wikiId": "npc-war-wizard-leonath",
+  "ambush": false
+ },
+ {
+  "id": "community-2501",
+  "community": true,
+  "name": "Poacher Grukdu",
+  "note": "Sells Drake Wax. Climb rope up side of cliff face to cave opening.",
+  "x": 6273,
+  "y": 3461,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/poacher-grukdu"
  }
 ]

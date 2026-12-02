@@ -44,9 +44,9 @@
     "id": "community-2122",
     "community": true,
     "name": "Hrask",
-    "note": "",
-    "x": 745,
-    "y": 2053,
+    "note": "Named Polar Bear. Static Spawn On Back Right Side Of Cave.",
+    "x": 1257,
+    "y": 2393,
     "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/hrask",
     "wikiId": "npc-hrask",
@@ -69,5 +69,64 @@
       47,
       47
     ]
+  },
+  {
+    "id": "community-2299",
+    "community": true,
+    "name": "Softpaws",
+    "note": "Spawned on top of the flat rock with 2 other wolves next to it, and another one wandering back and forth.  Giving him fresh squirrel meat (rare from treants, 100% from Thornbark) should enable all mobs in the first area to drop glinting scale of nature, or Thornbark to drop 6.  The key to the 2nd area.  If he is killed, it will reset and the glinting scales won't drop until someone spawns and feeds him again, so don't kill it if you still need a scale.\n\nTurning in the squirrel meat if you are KOS may require feign death.\n\nDropped wolfclaws 13/26 1hs 7str 2sta hp10 mana5.  9str from wiki is outdated.\n\nAccording to wiki, it can spawn in place of any wolf on top of a flat rock and may have other possible PHs.",
+    "x": 965,
+    "y": 1525,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/softpaws",
+    "wikiId": "npc-softpaws",
+    "levels": [
+      41,
+      41
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2420",
+    "community": true,
+    "name": "A forgotten shadow",
+    "note": "Spawns in Area 3 • Firepits. a forgotten shadow can be found in the southeast group trees. a forgotten shadow is a static spawn standing directly beside one of the middle trees. There is also 2 static shadows by a forgotten shadow. 1 to his left and 1 to his right. There is as well 2 dynamic shadows in the area.",
+    "x": 4546,
+    "y": 1068,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-forgotten-shadow",
+    "wikiId": "npc-a-forgotten-shadow",
+    "levels": [
+      42,
+      42
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2424",
+    "community": true,
+    "name": "Softpaws",
+    "note": "Spawns on top of flat rock viewable from cave entrance.",
+    "x": 1236,
+    "y": 674,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/softpaws",
+    "wikiId": "npc-softpaws",
+    "levels": [
+      41,
+      41
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2614",
+    "community": true,
+    "name": "Shadowfunnel",
+    "note": "Spawns in north east tunnel",
+    "x": 4862,
+    "y": 643,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/shadowfunnel",
+    "wikiId": "npc-shadowfunnel"
   }
 ]

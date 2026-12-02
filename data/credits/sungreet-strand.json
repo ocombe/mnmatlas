@@ -371,6 +371,10 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": "mildew__________________________",
+      "what": "edited"
     }
   ],
   "marker:goblin-11-15-2": [
@@ -412,6 +416,36 @@
   "marker:community-2187": [
     {
       "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2284": [
+    {
+      "name": "xyshina",
+      "what": "added"
+    }
+  ],
+  "marker:community-2333": [
+    {
+      "name": "cormeister",
+      "what": "added"
+    }
+  ],
+  "marker:generic-6-10-5": [
+    {
+      "name": "raddan",
+      "what": "edited"
+    }
+  ],
+  "marker:wanted-mercenary-captain-hulg": [
+    {
+      "name": "grumpymetatron.2681",
+      "what": "moved"
+    }
+  ],
+  "marker:community-2517": [
+    {
+      "name": "grumpymetatron.2681",
       "what": "added"
     }
   ]

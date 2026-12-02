@@ -193,8 +193,8 @@
     "name": "Vizier Zarakh",
     "category": "Named mob",
     "note": "yellow to 38",
-    "x": 949,
-    "y": 3897,
+    "x": 1124,
+    "y": 4272,
     "levels": [
       40,
       40
@@ -1041,17 +1041,6 @@
     ]
   },
   {
-    "id": "community-1777",
-    "community": true,
-    "name": "Zig-zag to climb the slope",
-    "note": "",
-    "x": 2644,
-    "y": 1924,
-    "category": "Passage",
-    "way": "Climb",
-    "oneWay": false
-  },
-  {
     "id": "community-1702",
     "community": true,
     "name": "Passkiller",
@@ -1071,7 +1060,7 @@
     "id": "community-1835",
     "community": true,
     "name": "Dunemother Nezra",
-    "note": "Seems to spawns from any spiders or larger spiders maybe?",
+    "note": "",
     "x": 1430,
     "y": 1049,
     "category": "Named mob",
@@ -1079,7 +1068,9 @@
     "levels": [
       32,
       32
-    ]
+    ],
+    "wiki": "https://monstersandmemories.wiki/npcs/dunemother-nezra",
+    "wikiId": "npc-dunemother-nezra"
   },
   {
     "id": "community-1917",
@@ -1217,8 +1208,8 @@
     "community": true,
     "name": "Ashlight",
     "note": "Placeholder appears to be the Ghouls/Ratkin on the first Pyramid/Ziggaraut up the ramp from the lower area.",
-    "x": 1509,
-    "y": 1422,
+    "x": 3932,
+    "y": 2110,
     "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/ashlight",
     "wikiId": "npc-ashlight",
@@ -1326,7 +1317,7 @@
     "id": "community-2132",
     "community": true,
     "name": "Old Gholruun",
-    "note": "Giant alligator NPC, likely added with the 11/12/2026 patch.  Dropped fontpearl which can be turned in to Warden Neh'ma for the grate key to the locked grate in Shaded Dunes, and Half Cloak of Gholruun. ac6 str3 sta4  Sv Cold +2 all/all back slot.\n\nUnsure yet if other alligators are PH or it's a long spawn.",
+    "note": "Giant alligator NPC, likely added with the 12 November 2026 patch.  Dropped fontpearl which can be turned in to Warden Neh'ma for the grate key to the locked grate in Shaded Dunes, and Half Cloak of Gholruun. ac6 str3 sta4  Sv Cold +2 all/all back slot.\n\nUnsure yet if other alligators are PH or it's a long spawn.",
     "x": 5295,
     "y": 4960,
     "category": "Named mob",
@@ -1404,5 +1395,28 @@
     "x": 2317,
     "y": 4493,
     "category": "Fishing spot"
+  },
+  {
+    "id": "community-2291",
+    "community": true,
+    "name": "Kholvek the Groundtaker",
+    "note": "",
+    "x": 1612,
+    "y": 5152,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/kholvek-the-groundtaker",
+    "wikiId": "npc-kholvek-the-groundtaker"
+  },
+  {
+    "id": "community-2357",
+    "community": true,
+    "name": "Thousandcap Gorger",
+    "note": "",
+    "x": 2534,
+    "y": 5833,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/thousandcap-gorger",
+    "wikiId": "npc-thousandcap-gorger",
+    "ambush": false
   }
 ]

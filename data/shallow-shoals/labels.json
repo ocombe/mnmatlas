@@ -103,14 +103,15 @@
   {
    "id": "to-grimtide-sanctum",
    "name": "Grimtide Sanctum",
-   "x": 6390,
-   "y": 4990,
+   "x": 6333,
+   "y": 4654,
    "kind": "exit",
    "priority": 90,
    "minZoom": 1.5,
    "arrow": "down",
    "toMap": "grimtide-sanctum",
-   "toPlace": "to-shallow-shoals"
+   "toPlace": "to-shallow-shoals",
+   "community": true
   },
   {
    "id": "to-hidden-grotto",
@@ -190,6 +191,50 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
    }
+  },
+  {
+   "id": "community-2408",
+   "community": true,
+   "name": "Spectre Island",
+   "note": "",
+   "x": 2567,
+   "y": 9888,
+   "kind": "building",
+   "priority": 50,
+   "minZoom": 0
+  },
+  {
+   "id": "community-2409",
+   "community": true,
+   "name": "Researcher Island",
+   "note": "",
+   "x": 2199,
+   "y": 10984,
+   "kind": "building",
+   "priority": 50,
+   "minZoom": 0
+  },
+  {
+   "id": "community-2410",
+   "community": true,
+   "name": "Castaway Island",
+   "note": "",
+   "x": 1784,
+   "y": 4820,
+   "kind": "building",
+   "priority": 50,
+   "minZoom": 0
+  },
+  {
+   "id": "community-2412",
+   "community": true,
+   "name": "Fisher's Island",
+   "note": "Island with a lot of fishermen and fisherwomen.",
+   "x": 2442,
+   "y": 2884,
+   "kind": "building",
+   "priority": 50,
+   "minZoom": 0
   }
  ],
  "trainers": []

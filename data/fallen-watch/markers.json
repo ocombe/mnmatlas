@@ -377,5 +377,16 @@
       50,
       50
     ]
+  },
+  {
+    "id": "community-2484",
+    "community": true,
+    "name": "Yellowfang",
+    "note": "",
+    "x": 2333,
+    "y": 1580,
+    "level": "floor-3",
+    "category": "Named mob",
+    "ambush": false
   }
 ]

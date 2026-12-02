@@ -79,6 +79,10 @@
     {
       "name": "purebeard",
       "what": "moved"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
     }
   ],
   "marker:community-1972": [
@@ -108,6 +112,36 @@
   "marker:community-2106": [
     {
       "name": "raenardo",
+      "what": "added"
+    }
+  ],
+  "marker:community-2199": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    }
+  ],
+  "marker:community-2275": [
+    {
+      "name": "darkhayn",
+      "what": "added"
+    }
+  ],
+  "marker:community-2444": [
+    {
+      "name": "kuro_gensui",
+      "what": "added"
+    }
+  ],
+  "marker:community-2510": [
+    {
+      "name": "raddan",
+      "what": "added"
+    }
+  ],
+  "label:community-2513": [
+    {
+      "name": "hungam",
       "what": "added"
     }
   ]

@@ -35,46 +35,46 @@
   "to-keepers-bight": {
    "to-vale-of-zintar": 5573,
    "to-fallen-pass": 9555,
-   "to-grimtide-sanctum": 2446,
+   "to-grimtide-sanctum": 2459,
    "boat-zaedins-landing": 7179,
    "boat-player-island": 6085
   },
   "to-vale-of-zintar": {
    "to-keepers-bight": 5573,
    "to-fallen-pass": 3885,
-   "to-grimtide-sanctum": 3469,
+   "to-grimtide-sanctum": 3583,
    "boat-zaedins-landing": 5173,
    "boat-player-island": 2034
   },
   "to-fallen-pass": {
    "to-keepers-bight": 9718,
    "to-vale-of-zintar": 3885,
-   "to-grimtide-sanctum": 7120,
+   "to-grimtide-sanctum": 7295,
    "boat-zaedins-landing": 6102,
    "boat-player-island": 3310
   },
   "to-grimtide-sanctum": {
-   "to-keepers-bight": 2608,
-   "to-vale-of-zintar": 3479,
-   "to-fallen-pass": 7102,
-   "boat-zaedins-landing": 3413,
-   "boat-player-island": 3642
+   "to-keepers-bight": 2452,
+   "to-vale-of-zintar": 3584,
+   "to-fallen-pass": 7278,
+   "boat-zaedins-landing": 4293,
+   "boat-player-island": 3836
   },
   "boat-zaedins-landing": {
    "to-keepers-bight": 7160,
    "to-vale-of-zintar": 5210,
    "to-fallen-pass": 6151,
-   "to-grimtide-sanctum": 4067,
+   "to-grimtide-sanctum": 4761,
    "boat-player-island": 3162
   },
   "boat-player-island": {
    "to-keepers-bight": 6222,
    "to-vale-of-zintar": 2013,
    "to-fallen-pass": 3322,
-   "to-grimtide-sanctum": 3585,
+   "to-grimtide-sanctum": 3788,
    "boat-zaedins-landing": 3153
   }
  },
- "betweenKey": "0612578704-2381602340",
+ "betweenKey": "3951189777-4197682813",
  "unreached": []
 }

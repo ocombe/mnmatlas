@@ -1,13 +1,14 @@
 [
  {
   "id": "zaedin-appraiser",
-  "name": "Silver Ledger appraiser",
+  "name": "a Silver Ledger appraiser",
   "category": "Notable NPC",
-  "x": 1530,
-  "y": 7330,
+  "x": 1598,
+  "y": 7150,
   "minZoom": 3,
-  "approximate": true,
-  "note": "Behind a locked gate at Zaedin’s Landing."
+  "approximate": false,
+  "note": "Behind a locked gate at Zaedin’s Landing. On a ledge on the north east side of island, accessed through the tunnels under the lighthouse.",
+  "community": true
  },
  {
   "id": "black-shoals-witchguard",
@@ -45,7 +46,7 @@
   "y": 13153,
   "minZoom": 3,
   "approximate": false,
-  "note": "Pirate Island, with Gallows Krane and the Ghost of Selam.",
+  "note": "Pirate Island, with Gallows Krane and the Ghost of Selam, The Hangman's Advocate",
   "wiki": "https://monstersandmemories.wiki/npcs/captain-jonas-cossa",
   "wikiId": "npc-captain-jonas-cossa",
   "community": true
@@ -725,5 +726,347 @@
     "wikiId": "npc-a-spectre"
    }
   ]
+ },
+ {
+  "id": "community-2228",
+  "community": true,
+  "name": "A raging elemental",
+  "note": "",
+  "x": 1748,
+  "y": 7239,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-raging-elemental",
+  "wikiId": "npc-a-raging-elemental",
+  "shape": {
+   "form": "outline",
+   "kind": "area",
+   "points": [
+    [
+     1726,
+     7426
+    ],
+    [
+     1873,
+     7220
+    ],
+    [
+     1642,
+     7002
+    ],
+    [
+     1669,
+     7125
+    ],
+    [
+     1765,
+     7211
+    ],
+    [
+     1640,
+     7430
+    ]
+   ]
+  }
+ },
+ {
+  "id": "community-2230",
+  "community": true,
+  "name": "Crowne Duval",
+  "note": "Under the Gazebo",
+  "x": 3763,
+  "y": 13161,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/crowne-duval",
+  "wikiId": "npc-crowne-duval"
+ },
+ {
+  "id": "community-2231",
+  "community": true,
+  "name": "Enforcer Gritjaw",
+  "note": "",
+  "x": 1776,
+  "y": 5036,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/enforcer-gritjaw",
+  "wikiId": "npc-enforcer-gritjaw"
+ },
+ {
+  "id": "community-2343",
+  "community": true,
+  "name": "The Hangman's Advocate",
+  "note": "",
+  "x": 3772,
+  "y": 13155,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/the-hangmans-advocate",
+  "wikiId": "npc-the-hangmans-advocate"
+ },
+ {
+  "id": "community-2374",
+  "community": true,
+  "name": "Wizard Exodus",
+  "note": "Wizards go here when using exodus",
+  "x": 4178,
+  "y": 10285,
+  "category": "Respawn point"
+ },
+ {
+  "id": "community-2413",
+  "community": true,
+  "name": "Finnel Tidehook",
+  "note": "",
+  "x": 2594,
+  "y": 3182,
+  "category": "Named mob",
+  "levels": [
+   32,
+   32
+  ],
+  "ambush": false
+ },
+ {
+  "id": "community-2414",
+  "community": true,
+  "name": "Grimtide Roaming Sharks",
+  "note": "There are 2 sharks that spawn in this area and path. Their pathing is odd but attempt to follow the path to find these mobs.",
+  "x": 6278,
+  "y": 4401,
+  "category": "Mob camp",
+  "levels": [
+   35,
+   37
+  ],
+  "mobs": [
+   {
+    "name": "A roaming shark",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-roaming-shark",
+    "wikiId": "npc-a-roaming-shark"
+   }
+  ],
+  "shape": {
+   "kind": "path",
+   "loop": true,
+   "points": [
+    [
+     6278,
+     4401
+    ],
+    [
+     6081,
+     4507
+    ],
+    [
+     6278,
+     4400
+    ],
+    [
+     6268,
+     4626
+    ],
+    [
+     6195,
+     4793
+    ],
+    [
+     6061,
+     4734
+    ],
+    [
+     6195,
+     4792
+    ],
+    [
+     6269,
+     4626
+    ]
+   ]
+  }
+ },
+ {
+  "id": "community-2415",
+  "community": true,
+  "name": "Pirate Island Roaming Sharks",
+  "note": "There are 2 sharks that spawn an 8min 30sec respawn timer. Attempt to follow the path to find these sharks. They will respawn around the marker.",
+  "x": 3207,
+  "y": 12665,
+  "category": "Mob camp",
+  "levels": [
+   35,
+   37
+  ],
+  "shape": {
+   "kind": "path",
+   "loop": true,
+   "points": [
+    [
+     3207,
+     12665
+    ],
+    [
+     3060,
+     12740
+    ]
+   ]
+  }
+ },
+ {
+  "id": "community-2531",
+  "community": true,
+  "name": "a Witchguard corruptor",
+  "note": "Placeholder for Witchlord Kruurgal",
+  "x": 5373,
+  "y": 1807,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-witchguard-corruptor",
+  "wikiId": "npc-a-witchguard-corruptor"
+ },
+ {
+  "id": "community-2532",
+  "community": true,
+  "name": "A landing lieutenant",
+  "note": "Placeholder for Captain Harkan Saafir",
+  "x": 1390,
+  "y": 7248,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-landing-lieutenant",
+  "wikiId": "npc-a-landing-lieutenant"
+ },
+ {
+  "id": "community-2533",
+  "community": true,
+  "name": "A werejackal cub",
+  "note": "Spawns at night",
+  "x": 3139,
+  "y": 10922,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-werejackal-cub",
+  "wikiId": "npc-a-werejackal-cub",
+  "shape": {
+   "form": "outline",
+   "kind": "area",
+   "points": [
+    [
+     3046,
+     10957
+    ],
+    [
+     3057,
+     10991
+    ],
+    [
+     3086,
+     11015
+    ],
+    [
+     3142,
+     10986
+    ],
+    [
+     3170,
+     11033
+    ],
+    [
+     3209,
+     11022
+    ],
+    [
+     3217,
+     10993
+    ],
+    [
+     3240,
+     10943
+    ],
+    [
+     3175,
+     10934
+    ],
+    [
+     3207,
+     10837
+    ],
+    [
+     3169,
+     10799
+    ],
+    [
+     3113,
+     10823
+    ],
+    [
+     3080,
+     10858
+    ]
+   ]
+  }
+ },
+ {
+  "id": "community-2534",
+  "community": true,
+  "name": "A werejackal elder",
+  "note": "Spawns at night",
+  "x": 3139,
+  "y": 10924,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-werejackal-elder",
+  "wikiId": "npc-a-werejackal-elder",
+  "shape": {
+   "form": "outline",
+   "kind": "area",
+   "points": [
+    [
+     3047,
+     10955
+    ],
+    [
+     3056,
+     10994
+    ],
+    [
+     3086,
+     11015
+    ],
+    [
+     3142,
+     10988
+    ],
+    [
+     3171,
+     11033
+    ],
+    [
+     3209,
+     11023
+    ],
+    [
+     3218,
+     10990
+    ],
+    [
+     3240,
+     10944
+    ],
+    [
+     3177,
+     10930
+    ],
+    [
+     3209,
+     10837
+    ],
+    [
+     3169,
+     10801
+    ],
+    [
+     3114,
+     10825
+    ],
+    [
+     3080,
+     10860
+    ]
+   ]
+  }
  }
 ]

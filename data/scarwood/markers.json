@@ -300,7 +300,9 @@
    45,
    45
   ],
-  "ambush": false
+  "ambush": false,
+  "wiki": "https://monstersandmemories.wiki/npcs/vaslir-kareth",
+  "wikiId": "npc-vaslir-kareth"
  },
  {
   "id": "community-1972",
@@ -410,5 +412,99 @@
     "wikiId": "item-mossveil-catfish"
    }
   ]
+ },
+ {
+  "id": "community-2199",
+  "community": true,
+  "name": "Wizard Exodus Spot",
+  "note": "Using Exodus as a wiz takes you here",
+  "x": 1547,
+  "y": 3764,
+  "category": "Respawn point"
+ },
+ {
+  "id": "community-2275",
+  "community": true,
+  "name": "Teyla Beastbound",
+  "note": "",
+  "x": 5670,
+  "y": 5752,
+  "category": "Named mob",
+  "ambush": false
+ },
+ {
+  "id": "community-2444",
+  "community": true,
+  "name": "krev Thisttlebrook",
+  "note": "Named can spawn out of all \"A Shady Poacher\" Placeholders in area.  this particular one roams and can walk all the way past mountain and out of sight.",
+  "x": 2606,
+  "y": 444,
+  "category": "Named mob",
+  "levels": [
+   36,
+   36
+  ],
+  "ambush": false,
+  "shape": {
+   "kind": "path",
+   "loop": false,
+   "points": [
+    [
+     2606,
+     444
+    ],
+    [
+     2818,
+     1004
+    ],
+    [
+     3362,
+     870
+    ],
+    [
+     3796,
+     614
+    ]
+   ]
+  }
+ },
+ {
+  "id": "community-2510",
+  "community": true,
+  "name": "Underwater passageway",
+  "note": "",
+  "x": 5444,
+  "y": 1391,
+  "category": "Secret",
+  "shape": {
+   "kind": "path",
+   "loop": false,
+   "points": [
+    [
+     5444,
+     1391
+    ],
+    [
+     5250,
+     1730
+    ],
+    [
+     5064,
+     1999
+    ],
+    [
+     5039,
+     2312
+    ],
+    [
+     5203,
+     2648
+    ],
+    [
+     5271,
+     2769
+    ]
+   ]
+  }
  }
 ]

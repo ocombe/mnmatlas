@@ -273,6 +273,10 @@
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": "mogbert",
+      "what": "moved"
     }
   ],
   "marker:community-1397": [
@@ -303,6 +307,10 @@
     {
       "name": "mogbert",
       "what": "added"
+    },
+    {
+      "name": "flea.ip",
+      "what": "edited"
     }
   ],
   "marker:community-1946": [
@@ -320,6 +328,36 @@
   "marker:community-1990": [
     {
       "name": "j_rook_75",
+      "what": "added"
+    }
+  ],
+  "marker:community-2245": [
+    {
+      "name": "nalumah",
+      "what": "added"
+    }
+  ],
+  "marker:community-2246": [
+    {
+      "name": "nalumah",
+      "what": "added"
+    }
+  ],
+  "marker:community-2266": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    }
+  ],
+  "marker:community-2272": [
+    {
+      "name": "flea.ip",
+      "what": "added"
+    }
+  ],
+  "marker:community-2279": [
+    {
+      "name": "zombiez_.",
       "what": "added"
     }
   ]

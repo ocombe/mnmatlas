@@ -265,6 +265,10 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "reshaped"
     }
   ],
   "marker:community-1961": [
@@ -316,6 +320,112 @@
   "marker:community-2142": [
     {
       "name": "kendouk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2200": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    }
+  ],
+  "marker:community-2278": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2366": [
+    {
+      "name": "funsl1ng3r",
+      "what": "added"
+    }
+  ],
+  "marker:community-2367": [
+    {
+      "name": "funsl1ng3r",
+      "what": "added"
+    }
+  ],
+  "marker:community-2368": [
+    {
+      "name": "funsl1ng3r",
+      "what": "added"
+    }
+  ],
+  "marker:community-2369": [
+    {
+      "name": "funsl1ng3r",
+      "what": "added"
+    }
+  ],
+  "marker:community-2370": [
+    {
+      "name": "funsl1ng3r",
+      "what": "added"
+    }
+  ],
+  "marker:community-2371": [
+    {
+      "name": "funsl1ng3r",
+      "what": "added"
+    }
+  ],
+  "marker:community-2372": [
+    {
+      "name": "funsl1ng3r",
+      "what": "added"
+    }
+  ],
+  "marker:community-2445": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2446": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2475": [
+    {
+      "name": "mxhello.",
+      "what": "added"
+    }
+  ],
+  "marker:brukk-goldgut": [
+    {
+      "name": "mekada1",
+      "what": "moved"
+    }
+  ],
+  "marker:timberfang": [
+    {
+      "name": "geaeren",
+      "what": "moved"
+    },
+    {
+      "name": "geaeren",
+      "what": "edited"
+    }
+  ],
+  "marker:community-2537": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2538": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "label:community-2572": [
+    {
+      "name": "geaeren",
       "what": "added"
     }
   ]

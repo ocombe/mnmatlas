@@ -25,9 +25,79 @@
     {
       "name": "smokaren",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "moved"
+    },
+    {
+      "name": "toastsniffer187",
+      "what": "edited"
+    },
+    {
+      "name": null,
+      "what": "moved"
     }
   ],
   "marker:community-2180": [
+    {
+      "name": "nicny86",
+      "what": "added"
+    }
+  ],
+  "marker:community-2299": [
+    {
+      "name": "sekai777",
+      "what": "added"
+    },
+    {
+      "name": "toastsniffer187",
+      "what": "edited"
+    }
+  ],
+  "label:area-1-forest": [
+    {
+      "name": null,
+      "what": "edited"
+    }
+  ],
+  "label:area-2-pond": [
+    {
+      "name": null,
+      "what": "edited"
+    }
+  ],
+  "label:area-3-firepits": [
+    {
+      "name": null,
+      "what": "edited"
+    }
+  ],
+  "label:area-4-braziers": [
+    {
+      "name": null,
+      "what": "edited"
+    }
+  ],
+  "label:area-5-ice-ring": [
+    {
+      "name": null,
+      "what": "edited"
+    }
+  ],
+  "marker:community-2420": [
+    {
+      "name": "toastsniffer187",
+      "what": "added"
+    }
+  ],
+  "marker:community-2424": [
+    {
+      "name": "toastsniffer187",
+      "what": "added"
+    }
+  ],
+  "marker:community-2614": [
     {
       "name": "nicny86",
       "what": "added"

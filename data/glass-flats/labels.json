@@ -113,6 +113,17 @@
    "arrow": "east",
    "toMap": "undead-keep",
    "toPlace": "exit-glass-flats"
+  },
+  {
+   "id": "community-2616",
+   "community": true,
+   "name": "Safe hill",
+   "note": "Players use it to go AFK, get corpse rezzes or form groups for nearby camps.",
+   "x": 3641,
+   "y": 4986,
+   "kind": "building",
+   "priority": 50,
+   "minZoom": 0
   }
  ],
  "trainers": []

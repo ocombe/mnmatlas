@@ -107,6 +107,20 @@
    "minZoom": 1.5,
    "arrow": "down",
    "toMap": "sunken-resort"
+  },
+  {
+   "id": "community-2513",
+   "community": true,
+   "name": "Portal Master Fenwick Brasswhistle",
+   "note": "",
+   "x": 9841,
+   "y": 1397,
+   "kind": "exit",
+   "priority": 50,
+   "minZoom": 0,
+   "travel": "Teleporter",
+   "toMap": "rothold",
+   "toPlace": "community-1512"
   }
  ],
  "trainers": []

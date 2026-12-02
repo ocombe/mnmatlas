@@ -330,7 +330,15 @@
   "y": 4568,
   "approximate": true,
   "note": "",
-  "minZoom": 3
+  "minZoom": 3,
+  "mobs": [
+   {
+    "name": "A water elementaling",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-water-elementaling",
+    "wikiId": "npc-a-water-elementaling"
+   }
+  ],
+  "community": true
  },
  {
   "id": "humanoid-20plus-2",
@@ -1054,11 +1062,12 @@
   "name": "Mercenary Captain Hulg",
   "category": "Quest NPC",
   "note": "Atop a watchtower above the quarry.",
-  "x": 2699,
-  "y": 4174,
-  "approximate": true,
+  "x": 2266,
+  "y": 3765,
+  "approximate": false,
   "wiki": "https://monstersandmemories.wiki/npcs/mercenary-captain-hulg",
-  "wikiId": "npc-mercenary-captain-hulg"
+  "wikiId": "npc-mercenary-captain-hulg",
+  "community": true
  },
  {
   "id": "wanted-taskmaster-feeka",
@@ -1567,7 +1576,7 @@
   "id": "community-1960",
   "community": true,
   "name": "Fishing",
-  "note": "",
+  "note": "Caps at 70",
   "x": 5117,
   "y": 5735,
   "category": "Fishing spot",
@@ -1647,5 +1656,38 @@
   "category": "Notable NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/a-hired-thug",
   "wikiId": "npc-a-hired-thug"
+ },
+ {
+  "id": "community-2284",
+  "community": true,
+  "name": "A slime covered skeleton",
+  "note": "Located in the fissure on the far northeast side of SGS.",
+  "x": 4127,
+  "y": 2007,
+  "category": "Notable NPC"
+ },
+ {
+  "id": "community-2333",
+  "community": true,
+  "name": "Ashira",
+  "note": "Soloing possible.",
+  "x": 4594,
+  "y": 3042,
+  "category": "Mob camp",
+  "levels": [
+   20,
+   22
+  ]
+ },
+ {
+  "id": "community-2517",
+  "community": true,
+  "name": "A goblin overseer",
+  "note": "On the same area as Seeric of Maelsin Thrys",
+  "x": 2458,
+  "y": 4207,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-goblin-overseer",
+  "wikiId": "npc-a-goblin-overseer"
  }
 ]

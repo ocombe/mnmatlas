@@ -169,6 +169,10 @@
     {
       "name": null,
       "what": "moved"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:wanted-grand-spiritbinder-murk": [
@@ -336,6 +340,118 @@
   "marker:wanted-sharkie": [
     {
       "name": null,
+      "what": "moved"
+    }
+  ],
+  "marker:community-2228": [
+    {
+      "name": "niceassbroham",
+      "what": "added"
+    }
+  ],
+  "marker:community-2230": [
+    {
+      "name": "niceassbroham",
+      "what": "added"
+    }
+  ],
+  "marker:community-2231": [
+    {
+      "name": "niceassbroham",
+      "what": "added"
+    }
+  ],
+  "label:to-grimtide-sanctum": [
+    {
+      "name": null,
+      "what": "moved"
+    }
+  ],
+  "marker:community-2343": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2374": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    }
+  ],
+  "label:community-2408": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "label:community-2409": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "label:community-2410": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "label:community-2412": [
+    {
+      "name": "_hericium_",
+      "what": "added"
+    }
+  ],
+  "marker:community-2413": [
+    {
+      "name": "_hericium_",
+      "what": "added"
+    }
+  ],
+  "marker:community-2414": [
+    {
+      "name": "msisepleld",
+      "what": "added"
+    }
+  ],
+  "marker:community-2415": [
+    {
+      "name": "msisepleld",
+      "what": "added"
+    }
+  ],
+  "marker:community-2531": [
+    {
+      "name": "haamyz0828",
+      "what": "added"
+    }
+  ],
+  "marker:community-2532": [
+    {
+      "name": "haamyz0828",
+      "what": "added"
+    }
+  ],
+  "marker:community-2533": [
+    {
+      "name": "haamyz0828",
+      "what": "added"
+    }
+  ],
+  "marker:community-2534": [
+    {
+      "name": "haamyz0828",
+      "what": "added"
+    }
+  ],
+  "marker:zaedin-appraiser": [
+    {
+      "name": "j_rook_75",
+      "what": "edited"
+    },
+    {
+      "name": "j_rook_75",
       "what": "moved"
     }
   ]

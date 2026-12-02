@@ -71,6 +71,10 @@
     {
       "name": "politik",
       "what": "edited"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1408": [
@@ -100,6 +104,10 @@
   "marker:beach-hunters-rami-al-qawwaasr": [
     {
       "name": "nicny86",
+      "what": "moved"
+    },
+    {
+      "name": null,
       "what": "moved"
     }
   ],
@@ -133,9 +141,31 @@
     {
       "name": null,
       "what": "moved"
+    },
+    {
+      "name": null,
+      "what": "moved"
     }
   ],
   "marker:community-2130": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2201": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    }
+  ],
+  "marker:community-2489": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2490": [
     {
       "name": null,
       "what": "added"

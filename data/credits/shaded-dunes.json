@@ -55,6 +55,10 @@
     {
       "name": "argus_q",
       "what": "reshaped"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-619": [
@@ -220,6 +224,30 @@
   "marker:community-1607": [
     {
       "name": "zetherin.",
+      "what": "added"
+    }
+  ],
+  "marker:community-2214": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2224": [
+    {
+      "name": "zombiez_.",
+      "what": "added"
+    }
+  ],
+  "marker:community-2232": [
+    {
+      "name": "niceassbroham",
+      "what": "added"
+    }
+  ],
+  "marker:community-2325": [
+    {
+      "name": "murphy0306",
       "what": "added"
     }
   ]

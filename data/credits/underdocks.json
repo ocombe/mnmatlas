@@ -261,6 +261,10 @@
     {
       "name": "_arinna",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-160": [
@@ -949,6 +953,96 @@
     {
       "name": "zombiez_.",
       "what": "added"
+    }
+  ],
+  "marker:community-2202": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2203": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2216": [
+    {
+      "name": "zombiez_.",
+      "what": "added"
+    }
+  ],
+  "marker:community-2240": [
+    {
+      "name": "niceassbroham",
+      "what": "added"
+    }
+  ],
+  "marker:community-2254": [
+    {
+      "name": "wololow",
+      "what": "added"
+    }
+  ],
+  "marker:community-2416": [
+    {
+      "name": ".elandri",
+      "what": "added"
+    }
+  ],
+  "marker:community-2418": [
+    {
+      "name": "roarkdeux",
+      "what": "added"
+    }
+  ],
+  "marker:community-2487": [
+    {
+      "name": "blackheartzero",
+      "what": "added"
+    }
+  ],
+  "marker:community-2520": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2521": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2522": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2523": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2524": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2525": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:class-rogue": [
+    {
+      "name": null,
+      "what": "moved"
     }
   ]
 }

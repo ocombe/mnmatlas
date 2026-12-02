@@ -1317,5 +1317,28 @@
    22,
    22
   ]
+ },
+ {
+  "id": "community-2239",
+  "community": true,
+  "name": "Colorless Halin Serpent",
+  "note": "Under the water in a small room, non aggro to BST",
+  "x": 2036,
+  "y": 1375,
+  "level": "floor-1",
+  "category": "Mob camp",
+  "wiki": "https://monstersandmemories.wiki/npcs/colorless-halin-serpent",
+  "wikiId": "npc-colorless-halin-serpent",
+  "levels": [
+   50,
+   60
+  ],
+  "mobs": [
+   {
+    "name": "Colorless Halin Serpent",
+    "wiki": "https://monstersandmemories.wiki/npcs/colorless-halin-serpent",
+    "wikiId": "npc-colorless-halin-serpent"
+   }
+  ]
  }
 ]

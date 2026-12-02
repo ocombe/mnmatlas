@@ -104,6 +104,29 @@
    "arrow": "southeast",
    "toMap": "blacktide-bay",
    "toPlace": "ew-caves-exit-evershade-weald"
+  },
+  {
+   "id": "community-2327",
+   "community": true,
+   "name": "Spider Hill",
+   "note": "",
+   "x": 2654,
+   "y": 1366,
+   "kind": "building",
+   "priority": 50,
+   "minZoom": 0
+  },
+  {
+   "id": "community-2571",
+   "community": true,
+   "name": "to Ashenhold",
+   "note": "",
+   "x": 837,
+   "y": 3537,
+   "kind": "exit",
+   "priority": 50,
+   "minZoom": 0,
+   "travel": "Exit"
   }
  ],
  "trainers": []

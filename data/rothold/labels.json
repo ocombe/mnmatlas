@@ -296,6 +296,21 @@
       "kind": "building",
       "priority": 50,
       "minZoom": 0
+    },
+    {
+      "id": "community-2514",
+      "community": true,
+      "name": "Portal Master Tindle Cogsworth",
+      "note": "",
+      "x": 4023,
+      "y": 1611,
+      "level": "level-2",
+      "kind": "exit",
+      "priority": 50,
+      "minZoom": 0,
+      "travel": "Teleporter",
+      "toMap": "scarwood",
+      "toPlace": "to-fields-of-the-lost"
     }
   ],
   "trainers": []

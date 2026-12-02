@@ -734,8 +734,8 @@
     "community": true,
     "name": "Gurm the Half-Woken",
     "note": "",
-    "x": 2359,
-    "y": 2734,
+    "x": 2377,
+    "y": 2888,
     "level": "basement",
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/gurm-the-half-woken",
@@ -799,13 +799,15 @@
   {
     "id": "community-1945",
     "community": true,
-    "name": "Tizzix the Torturer",
+    "name": "Tormenter Tizzix",
     "note": "",
     "x": 2696,
     "y": 2966,
     "level": "basement",
     "category": "Named mob",
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/tormenter-tizzix",
+    "wikiId": "npc-tormenter-tizzix"
   },
   {
     "id": "community-1946",
@@ -849,5 +851,71 @@
     "x": 2254,
     "y": 1767,
     "note": "Leads up to Blurgh the Blind's room, above this floor."
+  },
+  {
+    "id": "community-2245",
+    "community": true,
+    "name": "Overseer Midgera",
+    "note": "Con'd below my level at 19, presumed 15? since everything else is around that level. Unsure of which was the placeholder, but the named was in the back-left corner of the room.\n\nDropped a neat belt, AC:3 ; STA:+2 ; WIS: +1 ; HP: +15 ; Belt of the Burning Bookkeeper.",
+    "x": 2096,
+    "y": 2902,
+    "level": "basement",
+    "category": "Named mob",
+    "ambush": false
+  },
+  {
+    "id": "community-2246",
+    "community": true,
+    "name": "Davosin the Domineering",
+    "note": "Con red at 20/21, presumed 25? Spawns adds (humans) at half HP.\n\nThe room has several Cthulu-esque tentacle monsters. They are functionally turrets and will *not* move. They will face you, and yank you backwards behind them repeatedly. They can be mezzed, and they will not social with the myconids. You need to CC/Mez them, and/or make sure your placement is good; as the tentacle turret mobs WILL yeet you into the hold in the corner and cause you to fall into the ogre mobs below.\n\nAnd yes, the tentacle Cthulu monsters use mouse squeeks as a placeholder noise. I hope they do not change this.\n\nDrops sick loot tho.",
+    "x": 2128,
+    "y": 1841,
+    "level": "canyon",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/davosin-the-domineering",
+    "wikiId": "npc-davosin-the-domineering",
+    "levels": [
+      26,
+      26
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2266",
+    "community": true,
+    "name": "Brekka the Big Boss",
+    "note": "",
+    "x": 2689,
+    "y": 2030,
+    "level": "canyon",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/brekka-the-big-boss",
+    "wikiId": "npc-brekka-the-big-boss",
+    "ambush": false
+  },
+  {
+    "id": "community-2272",
+    "community": true,
+    "name": "an Unheard bounty hunter",
+    "note": "This mob is a PH for Reviver Vlarek, but also serves as a quest turn-in NPC, you can turn the Deep Gnome heads into (gives the same result as giving them to Reviver Vlarek)",
+    "x": 2063,
+    "y": 1584,
+    "level": "ground",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-unheard-bounty-hunter",
+    "wikiId": "npc-an-unheard-bounty-hunter",
+    "quests": true
+  },
+  {
+    "id": "community-2279",
+    "community": true,
+    "name": "a calmed cleanser",
+    "note": "Turn in your sludge found from doing \"/take water\" from the sewers to uncover the Blind Midden's secrets",
+    "x": 2374,
+    "y": 1900,
+    "level": "ground",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-calmed-cleanser",
+    "wikiId": "npc-a-calmed-cleanser"
   }
 ]

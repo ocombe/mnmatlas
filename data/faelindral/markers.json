@@ -950,5 +950,16 @@
   "x": 2049,
   "y": 1123,
   "category": "Notable NPC"
+ },
+ {
+  "id": "community-2255",
+  "community": true,
+  "name": "Taelin Goldstem",
+  "note": "next to the Weaponsmith Lodge",
+  "x": 1484,
+  "y": 1145,
+  "category": "Quest NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/taelin-goldstem",
+  "wikiId": "npc-taelin-goldstem"
  }
 ]

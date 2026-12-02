@@ -120,7 +120,25 @@
   "y": 3406,
   "approximate": true,
   "note": "",
-  "minZoom": 3
+  "minZoom": 3,
+  "mobs": [
+   {
+    "name": "A Fellstone warrior",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-fellstone-warrior",
+    "wikiId": "npc-a-fellstone-warrior"
+   },
+   {
+    "name": "A Fellstone tracker",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-fellstone-tracker",
+    "wikiId": "npc-a-fellstone-tracker"
+   },
+   {
+    "name": "A Fellstone shaman",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-fellstone-shaman",
+    "wikiId": "npc-a-fellstone-shaman"
+   }
+  ],
+  "community": true
  },
  {
   "id": "orcs-3-11-3",
@@ -1206,5 +1224,81 @@
    14,
    14
   ]
+ },
+ {
+  "id": "community-2247",
+  "community": true,
+  "name": "Exodus",
+  "note": "Wizards and druids land here when they cast Exodus.",
+  "x": 2802,
+  "y": 3812,
+  "category": "Respawn point"
+ },
+ {
+  "id": "community-2311",
+  "community": true,
+  "name": "A Calafreyan soldier",
+  "note": "",
+  "x": 3094,
+  "y": 2917,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-calafreyan-soldier",
+  "wikiId": "npc-a-calafreyan-soldier"
+ },
+ {
+  "id": "community-2329",
+  "community": true,
+  "name": "Dragon Egg",
+  "note": "Skull with Dragon Egg under Requires a \"key\"",
+  "x": 988,
+  "y": 1775,
+  "category": "Secret"
+ },
+ {
+  "id": "community-2330",
+  "community": true,
+  "name": "Shrub Bats",
+  "note": "",
+  "x": 1118,
+  "y": 2698,
+  "category": "Mob camp",
+  "levels": [
+   1,
+   4
+  ],
+  "mobs": [
+   {
+    "name": "A shrub bat",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-shrub-bat",
+    "wikiId": "npc-1790076514211-s6a9r"
+   }
+  ]
+ },
+ {
+  "id": "community-2331",
+  "community": true,
+  "name": "A rowdy redcap",
+  "note": "Around and inside the Sporehaven Karst cave system.",
+  "x": 3205,
+  "y": 1964,
+  "category": "Mob camp",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-rowdy-redcap",
+  "wikiId": "npc-a-rowdy-redcap",
+  "mobs": [
+   {
+    "name": "A rowdy redcap",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-rowdy-redcap",
+    "wikiId": "npc-a-rowdy-redcap"
+   }
+  ]
+ },
+ {
+  "id": "community-2376",
+  "community": true,
+  "name": "Druid Starter Quest (Faelindral)",
+  "note": "This is the ramp to the cliff road, which leads to the upper level. From there, head north to the moss archway to place the lodestone.",
+  "x": 3356,
+  "y": 3496,
+  "category": "Quest"
  }
 ]

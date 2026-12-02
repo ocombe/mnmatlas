@@ -559,7 +559,7 @@
   "community": true,
   "name": "Toma the Two-Faced",
   "category": "Named mob",
-  "note": "",
+  "note": "Can also spawn at the oasis wererat camp.",
   "x": 2065,
   "y": 4085,
   "levels": [
@@ -1044,5 +1044,53 @@
   "category": "Notable NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/arrah-the-wanderer",
   "wikiId": "npc-arrah-the-wanderer"
+ },
+ {
+  "id": "community-2214",
+  "community": true,
+  "name": "Malrec Veyne",
+  "note": "Drops:\nRiverbend Scoundrel's Mask",
+  "x": 1691,
+  "y": 2354,
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/malrec-veyne",
+  "levels": [
+   13,
+   13
+  ],
+  "ambush": false
+ },
+ {
+  "id": "community-2224",
+  "community": true,
+  "name": "a mendicant",
+  "note": "",
+  "x": 2839,
+  "y": 2580,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-mendicant",
+  "wikiId": "npc-a-mendicant"
+ },
+ {
+  "id": "community-2232",
+  "community": true,
+  "name": "A shimmering shadow",
+  "note": "Possible to spawn in other locations but has been seen spawning here.",
+  "x": 3877,
+  "y": 1401,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-shimmering-shadow",
+  "wikiId": "npc-a-shimmering-shadow"
+ },
+ {
+  "id": "community-2325",
+  "community": true,
+  "name": "Snitchy the Thumbler",
+  "note": "Dropped\n-\"Toma's Signet Ring\"= 1ac (race=all, class=all) \"A dark metal ring engraved with the face of a snarling rat. It feels greasy to the touch\".\n-Smuggler's Damaged Logbook",
+  "x": 1905,
+  "y": 2672,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/snitchy-the-thumbler",
+  "wikiId": "npc-snitchy-the-thumbler"
  }
 ]

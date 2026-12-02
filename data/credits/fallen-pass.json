@@ -683,12 +683,40 @@
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": "valohalo3426",
+      "what": "moved"
     }
   ],
   "marker:community-2179": [
     {
       "name": "moff_lamp",
       "what": "added"
+    },
+    {
+      "name": "julliette76",
+      "what": "edited"
+    }
+  ],
+  "marker:community-2358": [
+    {
+      "name": null,
+      "what": "added"
+    },
+    {
+      "name": "julliette76",
+      "what": "edited"
+    }
+  ],
+  "marker:community-2359": [
+    {
+      "name": null,
+      "what": "added"
+    },
+    {
+      "name": "julliette76",
+      "what": "edited"
     }
   ]
 }

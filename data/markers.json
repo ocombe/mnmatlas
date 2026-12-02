@@ -3919,5 +3919,300 @@
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/guard-amir",
     "wikiId": "npc-guard-amir"
+  },
+  {
+    "id": "community-2227",
+    "community": true,
+    "name": "A deep estuary lurker",
+    "note": "Below Pirate Dock",
+    "x": 2306,
+    "y": 1597,
+    "category": "Mob camp",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-deep-estuary-lurker",
+    "wikiId": "npc-a-deep-estuary-lurker",
+    "mobs": [
+      {
+        "name": "A deep estuary lurker",
+        "wiki": "https://monstersandmemories.wiki/npcs/a-deep-estuary-lurker",
+        "wikiId": "npc-a-deep-estuary-lurker"
+      }
+    ]
+  },
+  {
+    "id": "community-2234",
+    "community": true,
+    "name": "A Claw aide",
+    "note": "PH for Aide Aida, you will need the key to open the door on the south of the building next to the beggar.",
+    "x": 1257,
+    "y": 1607,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-claw-aide",
+    "wikiId": "npc-a-claw-aide"
+  },
+  {
+    "id": "community-2235",
+    "community": true,
+    "name": "Aide Aida",
+    "note": "PH is a Claw aide. In the Gilded Claw Compound.",
+    "x": 1257,
+    "y": 1607,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/aide-aida",
+    "wikiId": "npc-aide-aida",
+    "levels": [
+      37,
+      37
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2236",
+    "community": true,
+    "name": "Azursen",
+    "note": "",
+    "x": 1382,
+    "y": 2164,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/azursen",
+    "wikiId": "npc-azursen"
+  },
+  {
+    "id": "community-2237",
+    "community": true,
+    "name": "Manciple Daphne",
+    "note": "Top floor",
+    "x": 1947,
+    "y": 1902,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/manciple-daphne",
+    "wikiId": "npc-manciple-daphne",
+    "levels": [
+      42,
+      42
+    ]
+  },
+  {
+    "id": "community-2238",
+    "community": true,
+    "name": "Pasha Patrice",
+    "note": "Top floor, you can either parkour from the building to the northwest to the wall then balcony, or open the door with a Claw Key",
+    "x": 1244,
+    "y": 1593,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/pasha-patrice",
+    "wikiId": "npc-pasha-patrice",
+    "levels": [
+      35,
+      35
+    ]
+  },
+  {
+    "id": "community-2252",
+    "community": true,
+    "name": "a pale cook",
+    "note": "Once inside the tower, turn left and head downstairs. You'll find him by the stove.",
+    "x": 1949,
+    "y": 1911,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-pale-cook",
+    "wikiId": "npc-a-pale-cook"
+  },
+  {
+    "id": "community-2300",
+    "community": true,
+    "name": "A bejeweled skeleton",
+    "note": "Spawns in front of the cart, at night only.",
+    "x": 1282,
+    "y": 1155,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-bejeweled-skeleton",
+    "wikiId": "npc-a-bejeweled-skeleton",
+    "levels": [
+      16,
+      16
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2301",
+    "community": true,
+    "name": "A noble skeleton",
+    "note": "Night spawn only, in place of a risen skeleton.",
+    "x": 1328,
+    "y": 1249,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-noble-skeleton",
+    "wikiId": "npc-a-noble-skeleton",
+    "levels": [
+      15,
+      15
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2323",
+    "community": true,
+    "name": "Lucille Webtooth",
+    "note": "Spawned in cubby underneath the building",
+    "x": 2239,
+    "y": 1597,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/lucille-webtooth",
+    "wikiId": "npc-lucille-webtooth"
+  },
+  {
+    "id": "community-2324",
+    "community": true,
+    "name": "An Infamous Swashbuckler",
+    "note": "",
+    "x": 2219,
+    "y": 1595,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-infamous-swashbuckler",
+    "wikiId": "npc-an-infamous-swashbuckler"
+  },
+  {
+    "id": "community-2386",
+    "community": true,
+    "name": "Jasmerin",
+    "note": "Jasermin Windlass is located in the Druid guild \"Circle of Scarce Rains\" in the Saltbreeze park. Walks around guild at night, unknown during day",
+    "x": 1674,
+    "y": 1492,
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/jasmerin",
+    "wikiId": "npc-jasmerin"
+  },
+  {
+    "id": "community-2443",
+    "community": true,
+    "name": "Njau Hansou",
+    "note": "Standing on the terrace just above Petra Gyle",
+    "x": 2236,
+    "y": 996,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/njau-hansou",
+    "wikiId": "npc-njau-hansou",
+    "quests": true
+  },
+  {
+    "id": "community-2539",
+    "community": true,
+    "name": "Bargil",
+    "note": "Spawns with Bergil in Fight #6 of the Claw Arena",
+    "x": 1244,
+    "y": 1670,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/bargil",
+    "wikiId": "npc-bargil"
+  },
+  {
+    "id": "community-2540",
+    "community": true,
+    "name": "Bergil",
+    "note": "Spawns with Bargil in Fight #6 of the Claw Arena",
+    "x": 1244,
+    "y": 1672,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/bergil",
+    "wikiId": "npc-bergil"
+  },
+  {
+    "id": "community-2541",
+    "community": true,
+    "name": "Gemfog",
+    "note": "Spawns as the final fight (#11) of the Claw Arena.  Can also be seen standing near Jorvan Ironfist on the floor above the arena.",
+    "x": 1245,
+    "y": 1671,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/gemfog",
+    "wikiId": "npc-gemfog"
+  },
+  {
+    "id": "community-2542",
+    "community": true,
+    "name": "Coglee",
+    "note": "Spawns as Fight #7 in the Claw Arena.",
+    "x": 1244,
+    "y": 1672,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/coglee",
+    "wikiId": "npc-coglee"
+  },
+  {
+    "id": "community-2543",
+    "community": true,
+    "name": "Oger",
+    "note": "Spawns as Fight #8 of the Claw Arena.",
+    "x": 1244,
+    "y": 1671,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/oger",
+    "wikiId": "npc-oger"
+  },
+  {
+    "id": "community-2544",
+    "community": true,
+    "name": "Grizzle",
+    "note": "Grizzle, Kragg, and Snaggle spawn together as Fight #10 of the Claw Arena.",
+    "x": 1244,
+    "y": 1672,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/grizzle",
+    "wikiId": "npc-grizzle"
+  },
+  {
+    "id": "community-2545",
+    "community": true,
+    "name": "Kragg",
+    "note": "Grizzle, Kragg, and Snaggle spawn together as Fight #10 of the Claw Arena.",
+    "x": 1244,
+    "y": 1673,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/kragg",
+    "wikiId": "npc-kragg"
+  },
+  {
+    "id": "community-2546",
+    "community": true,
+    "name": "Snaggle",
+    "note": "Grizzle, Kragg, and Snaggle spawn together as Fight #10 of the Claw Arena.",
+    "x": 1244,
+    "y": 1672,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/snaggle",
+    "wikiId": "npc-snaggle"
+  },
+  {
+    "id": "community-2547",
+    "community": true,
+    "name": "Nedar Darwish",
+    "note": "Spawns as Fight #9 of the Claw Arena.",
+    "x": 1244,
+    "y": 1673,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/nedar-darwish",
+    "wikiId": "npc-nedar-darwish"
+  },
+  {
+    "id": "community-2548",
+    "community": true,
+    "name": "A sanguine bat",
+    "note": "Spawns during the day in the Night Harbor Cemetery at one of 2 locations.  One is at the bottom of the dead end ramp in the middle of the cemetery and the other is in the alcove of the southern section of the cemetery, right before the ramp that goes up to the beetles.",
+    "x": 1334,
+    "y": 1252,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-sanguine-bat",
+    "wikiId": "npc-a-sanguine-bat"
+  },
+  {
+    "id": "community-2602",
+    "community": true,
+    "name": "Squire Ryland",
+    "note": "Accepts Bone Chips (in multiples of 5) for reputation with Penitent Knights of the Hospice.",
+    "x": 827,
+    "y": 1241,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/squire-ryland",
+    "wikiId": "npc-squire-ryland"
   }
 ]

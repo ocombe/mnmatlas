@@ -91,6 +91,10 @@
     {
       "name": null,
       "what": "edited"
+    },
+    {
+      "name": "darkhayn",
+      "what": "moved"
     }
   ],
   "marker:community-1003": [
@@ -267,6 +271,10 @@
     {
       "name": null,
       "what": "moved"
+    },
+    {
+      "name": "mogbert",
+      "what": "removed"
     }
   ],
   "marker:community-1835": [
@@ -276,6 +284,14 @@
     },
     {
       "name": "darkhayn",
+      "what": "edited"
+    },
+    {
+      "name": "mogbert",
+      "what": "edited"
+    },
+    {
+      "name": "mogbert",
       "what": "edited"
     }
   ],
@@ -367,6 +383,10 @@
     {
       "name": null,
       "what": "edited"
+    },
+    {
+      "name": "funsl1ng3r",
+      "what": "moved"
     }
   ],
   "marker:community-1974": [
@@ -425,6 +445,10 @@
     {
       "name": "wraithjt",
       "what": "reshaped"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2173": [
@@ -452,6 +476,18 @@
     }
   ],
   "marker:community-2177": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2291": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2357": [
     {
       "name": null,
       "what": "added"

@@ -324,10 +324,10 @@
  {
   "id": "community-1307",
   "community": true,
-  "name": "Ruin Bats",
-  "note": "dark blue to 47",
-  "x": 4772,
-  "y": 8093,
+  "name": "Ruin Bats (West)",
+  "note": "White and Yellow to 43. The bats are NOT social, but are \"Body\" aggressive.",
+  "x": 4712,
+  "y": 8171,
   "category": "Mob camp",
   "mobs": [
    {
@@ -335,37 +335,297 @@
    }
   ],
   "levels": [
-   42,
+   43,
    45
-  ]
+  ],
+  "shape": {
+   "form": "outline",
+   "kind": "area",
+   "points": [
+    [
+     4762,
+     8202
+    ],
+    [
+     4733,
+     8102
+    ],
+    [
+     4722,
+     8130
+    ],
+    [
+     4696,
+     8137
+    ],
+    [
+     4665,
+     8161
+    ],
+    [
+     4655,
+     8170
+    ],
+    [
+     4654,
+     8183
+    ],
+    [
+     4682,
+     8200
+    ],
+    [
+     4703,
+     8208
+    ],
+    [
+     4723,
+     8212
+    ],
+    [
+     4743,
+     8207
+    ]
+   ]
+  }
  },
  {
   "id": "community-1308",
   "community": true,
   "name": "Drowned Sentries",
-  "note": "Undead, dark blue con to 47",
-  "x": 5147,
-  "y": 8080,
+  "note": "Undead levels 46 to 48.",
+  "x": 5129,
+  "y": 8087,
   "category": "Mob camp",
   "mobs": [
    {
     "name": "a drowned sentry"
+   },
+   {
+    "name": "a drowned attendant",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-drowned-attendant",
+    "wikiId": "npc-a-drowned-attendant"
+   },
+   {
+    "name": "a drowned warden",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-drowned-warden",
+    "wikiId": "npc-a-drowned-warden"
+   },
+   {
+    "name": "a drowned rite-caster",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-drowned-rite-caster",
+    "wikiId": "npc-a-drowned-rite-caster"
    }
   ],
   "shape": {
-   "r": 278,
-   "form": "circle",
+   "form": "outline",
    "kind": "area",
    "points": [
     [
-     5147,
-     8080
+     5411,
+     8113
+    ],
+    [
+     5439,
+     8083
+    ],
+    [
+     5453,
+     8020
+    ],
+    [
+     5432,
+     7992
+    ],
+    [
+     5411,
+     7986
+    ],
+    [
+     5382,
+     8015
+    ],
+    [
+     5365,
+     8031
+    ],
+    [
+     5342,
+     8005
+    ],
+    [
+     5336,
+     7970
+    ],
+    [
+     5326,
+     7939
+    ],
+    [
+     5287,
+     7914
+    ],
+    [
+     5267,
+     7920
+    ],
+    [
+     5247,
+     7939
+    ],
+    [
+     5227,
+     7947
+    ],
+    [
+     5209,
+     7944
+    ],
+    [
+     5187,
+     7924
+    ],
+    [
+     5198,
+     7903
+    ],
+    [
+     5133,
+     7880
+    ],
+    [
+     5108,
+     7919
+    ],
+    [
+     5071,
+     7919
+    ],
+    [
+     5014,
+     7909
+    ],
+    [
+     4997,
+     7937
+    ],
+    [
+     5002,
+     7976
+    ],
+    [
+     4990,
+     7993
+    ],
+    [
+     4965,
+     8011
+    ],
+    [
+     4921,
+     8057
+    ],
+    [
+     4873,
+     8051
+    ],
+    [
+     4801,
+     8049
+    ],
+    [
+     4763,
+     8071
+    ],
+    [
+     4734,
+     8067
+    ],
+    [
+     4721,
+     8074
+    ],
+    [
+     4725,
+     8090
+    ],
+    [
+     4735,
+     8106
+    ],
+    [
+     4762,
+     8203
+    ],
+    [
+     4798,
+     8210
+    ],
+    [
+     4823,
+     8194
+    ],
+    [
+     4875,
+     8171
+    ],
+    [
+     4930,
+     8194
+    ],
+    [
+     4955,
+     8178
+    ],
+    [
+     4989,
+     8189
+    ],
+    [
+     5048,
+     8208
+    ],
+    [
+     5088,
+     8231
+    ],
+    [
+     5164,
+     8224
+    ],
+    [
+     5208,
+     8247
+    ],
+    [
+     5267,
+     8270
+    ],
+    [
+     5319,
+     8231
+    ],
+    [
+     5323,
+     8204
+    ],
+    [
+     5375,
+     8188
+    ],
+    [
+     5463,
+     8175
+    ],
+    [
+     5462,
+     8141
     ]
    ]
   },
   "levels": [
-   42,
-   45
+   46,
+   48
   ]
  },
  {
@@ -409,38 +669,6 @@
    14,
    18
   ]
- },
- {
-  "id": "community-1313",
-  "community": true,
-  "name": "Mooring Hands & Cargo Haulers",
-  "note": "Indifferent, blue cons to Lvl 19\nSeems to be a WIP, large packs of them randomly pathing all over the island structures.",
-  "x": 5545,
-  "y": 6609,
-  "category": "Mob camp",
-  "levels": [
-   14,
-   18
-  ],
-  "mobs": [
-   {
-    "name": "a cargo hauler"
-   },
-   {
-    "name": "a mooring hand"
-   }
-  ],
-  "shape": {
-   "r": 102,
-   "form": "circle",
-   "kind": "area",
-   "points": [
-    [
-     5545,
-     6609
-    ]
-   ]
-  }
  },
  {
   "id": "community-1318",
@@ -691,7 +919,9 @@
    45,
    45
   ],
-  "ambush": false
+  "ambush": false,
+  "wiki": "https://monstersandmemories.wiki/npcs/feedmaster-krozzik",
+  "wikiId": "npc-feedmaster-krozzik"
  },
  {
   "id": "community-1588",
@@ -725,7 +955,9 @@
   "note": "",
   "x": 6493,
   "y": 6380,
-  "category": "Quest NPC"
+  "category": "Quest NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/ysmara-velgarrith",
+  "wikiId": "npc-ysmara-velgarrith"
  },
  {
   "id": "community-1780",
@@ -854,5 +1086,187 @@
   "category": "Quest NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/sereth-vaelxirith",
   "wikiId": "npc-sereth-vael-xirith"
+ },
+ {
+  "id": "community-2205",
+  "community": true,
+  "name": "an ogre trader",
+  "note": "",
+  "x": 5573,
+  "y": 6597,
+  "category": "Vendor",
+  "wiki": "https://monstersandmemories.wiki/npcs/an-ogre-trader",
+  "wikiId": "npc-an-ogre-trader"
+ },
+ {
+  "id": "community-2206",
+  "community": true,
+  "name": "Nissa Grubbel",
+  "note": "",
+  "x": 5533,
+  "y": 6635,
+  "category": "Vendor",
+  "wiki": "https://monstersandmemories.wiki/npcs/nissa-grubbel",
+  "wikiId": "npc-nissa-grubbel"
+ },
+ {
+  "id": "community-2207",
+  "community": true,
+  "name": "a back-room buyer",
+  "note": "",
+  "x": 5507,
+  "y": 6588,
+  "category": "Vendor",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-back-room-buyer",
+  "wikiId": "npc-a-back-room-buyer"
+ },
+ {
+  "id": "community-2210",
+  "community": true,
+  "name": "Vaelros Velgarrith",
+  "note": "They're along the side of the cliffs wall, surrounded at the moment by patrolling guards.",
+  "x": 6566,
+  "y": 6241,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/vaelros-velgarrith",
+  "wikiId": "npc-vaelros-velgarrith"
+ },
+ {
+  "id": "community-2211",
+  "community": true,
+  "name": "a quiet fence",
+  "note": "You'll see him right when you climb the ladder to the top of the island. Next to the shrine keeper NPC",
+  "x": 5488,
+  "y": 6575,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-quiet-fence",
+  "wikiId": "npc-a-quiet-fence"
+ },
+ {
+  "id": "community-2212",
+  "community": true,
+  "name": "Snivvet Pocklin",
+  "note": "Along the edge of the market stalls.",
+  "x": 5518,
+  "y": 6664,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/snivvet-pocklin",
+  "wikiId": "npc-snivvet-pocklin"
+ },
+ {
+  "id": "community-2288",
+  "community": true,
+  "name": "Namrek Voss",
+  "note": "He's a human who's placeholder stands still between a rock wall and a big boulder.",
+  "x": 5019,
+  "y": 4565,
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/namrek-voss",
+  "wikiId": "npc-namrek-voss",
+  "ambush": false
+ },
+ {
+  "id": "community-2338",
+  "community": true,
+  "name": "Maevith Ithvayen",
+  "note": "",
+  "x": 1355,
+  "y": 7477,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/maevith-ithvayen",
+  "wikiId": "npc-maevith-ithvayen"
+ },
+ {
+  "id": "community-2405",
+  "community": true,
+  "name": "Tibbek",
+  "note": "",
+  "x": 4595,
+  "y": 3270,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/tibbek",
+  "wikiId": "npc-tibbek"
+ },
+ {
+  "id": "community-2436",
+  "community": true,
+  "name": "Ruin Bats (East)",
+  "note": "White and Yellow to 43. The bats are NOT social, but are \"Body\" aggressive. Putting a campfire at the tip of the peninsula is safe.",
+  "x": 5523,
+  "y": 8156,
+  "category": "Mob camp",
+  "levels": [
+   43,
+   44
+  ],
+  "shape": {
+   "form": "outline",
+   "kind": "area",
+   "points": [
+    [
+     5463,
+     8176
+    ],
+    [
+     5492,
+     8179
+    ],
+    [
+     5519,
+     8170
+    ],
+    [
+     5551,
+     8175
+    ],
+    [
+     5576,
+     8177
+    ],
+    [
+     5582,
+     8146
+    ],
+    [
+     5558,
+     8137
+    ],
+    [
+     5543,
+     8122
+    ],
+    [
+     5522,
+     8140
+    ],
+    [
+     5501,
+     8137
+    ],
+    [
+     5485,
+     8147
+    ],
+    [
+     5473,
+     8148
+    ],
+    [
+     5462,
+     8142
+    ]
+   ]
+  }
+ },
+ {
+  "id": "community-2579",
+  "community": true,
+  "name": "Maren Pike",
+  "note": "Maren Pike, for Cultar Altar Weights quest",
+  "x": 5367,
+  "y": 8135,
+  "category": "Quest NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/maren-pike",
+  "wikiId": "npc-maren-pike"
  }
 ]

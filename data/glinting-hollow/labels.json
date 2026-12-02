@@ -11,7 +11,8 @@
    "kind": "district",
    "priority": 80,
    "minZoom": 0,
-   "note": ""
+   "note": "- Kill various treants for a chance to attain Fresh Squirrel Meat.\n- Spawn Softpaws from \"Any\" flat rock (Successfully spawned from two locations, one in cave at top of ramp with solo treant guarding the cave entrance and in lower cave clockwise from that ramp).\n- Give Softpaws a Fresh Squirrel Meat (you may have to do this while invisible because of faction hits).\n- From that point on, any mob on the first floor can drop Glinting Scale of Nature.\nThornbark will drop 6x Glinting Scale of Nature if killed at this point.",
+   "community": true
   },
   {
    "id": "area-2-pond",
@@ -21,7 +22,8 @@
    "kind": "district",
    "priority": 80,
    "minZoom": 0,
-   "note": ""
+   "note": "- Kill x5 a pale wisp while in the central pond water to remove the Toxic Fumes debuff (for 5 minutes), note: the debuff returns if you kill them while out of the water.\n- Brightspark spawns from killing a pale wisp. Strig spawns near a bush in the zone up area.\n- While the debuff is removed kill Brightspark or Strig for 6x Glinting Scale of Water.\n- Killing random area trash results in a singular Glinting Scale of Water.\n- Killing a glowing wisp will reset the Event for the area. DO NOT KILL.",
+   "community": true
   },
   {
    "id": "area-3-firepits",
@@ -31,7 +33,8 @@
    "kind": "district",
    "priority": 80,
    "minZoom": 0,
-   "note": ""
+   "note": "- Kill a forgotten shadow near one of the firepits for 6x Glinting Scale of Decay\n- Killing the a large shadow or a whispering shadow near a firepit may have a chance at a key as well",
+   "community": true
   },
   {
    "id": "area-4-braziers",
@@ -41,7 +44,8 @@
    "kind": "district",
    "priority": 80,
    "minZoom": 0,
-   "note": ""
+   "note": "- Light the firepits around the area and disable the dot to attain keys. (requires a Torch, other \"torch-like\" things don't seem to work, unconfirmed if this is a bug.)\n- CONFIRMED - There is an order to lighting the fires South-East-West-Center-North.\nThe center platform is missing a ramp on one side, that ramp is on the north facing side.\n- Use /look to read the inscriptions on each brazier.\n\n-- South - Next to a ramp between 2 Dryads and a tree. Carved into the surface is a single leaf, half-charred, half-golden. An inscription reads, 'What lingers longest is not life, but the echo of its passing.'\n-- East - Up a ramp, over the bear cave where Hrask Spawns. The stone is ridden with ice fractures and feels brittle. An inscription reads, 'First bite of winter... sharp, sudden, and sure.'\n-- West - Up a ramp overlooking the center platform. Carved into the stone's face is a sleeping bear coiled in ice. An inscription reads, 'Deep cold does not rage. It waits.'\n-- Center - On the center platform. The stone is made of a stone gray slate, damp with condensation. An inscription reads, 'Between breath and silence, the veil thins.'\n-- North - At the base of the ramp leading up to the East firepit. A hollow space in the center of the stone holds a single frozen tear. - An inscription reads, 'Only when the world remembers its breath... may the heart be lit.'\n\n- After the final brazier is lit (north); you will have 12 minutes without the DoT to get keys\n\n- UNCONFIRMED - Kill Hrask while the dot is inactive for 6x Glinting Scale of Frost.\n- Kill a snowhide bear while the dot is inactive for a chance at Glinting Scale of Frost.",
+   "community": true
   },
   {
    "id": "area-5-ice-ring",
@@ -51,7 +55,8 @@
    "kind": "district",
    "priority": 80,
    "minZoom": 0,
-   "note": ""
+   "note": "- Hail the Drake at the center of the ruins to attain an ice pick.\n- Kill elementals\n- Once the snare is disabled, find the crack in the ice near one of the large rocks, equip the pick, right click the pick for Glinting Scale of Ice",
+   "community": true
   },
   {
    "id": "area-6-mushroom-ruins",

@@ -726,5 +726,17 @@
     "wiki": "https://monstersandmemories.wiki/npcs/assassin-relki",
     "wikiId": "npc-assassin-relki",
     "ambush": false
+  },
+  {
+    "id": "community-2583",
+    "community": true,
+    "name": "A Fellstone corrupter",
+    "note": "Standing on west side of the table in the middle of the room.",
+    "x": 1926,
+    "y": 1742,
+    "level": "floor-1",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-fellstone-corrupter",
+    "wikiId": "npc-a-fellstone-corrupter"
   }
 ]

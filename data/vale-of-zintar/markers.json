@@ -153,8 +153,8 @@
    40,
    40
   ],
-  "x": 1608,
-  "y": 4684,
+  "x": 1886,
+  "y": 4829,
   "approximate": false,
   "note": "Wanders the beach between the beach giants and the Fallen Pass zone line.",
   "minZoom": 3,
@@ -166,8 +166,8 @@
   "id": "beach-hunters-rami-al-qawwaasr",
   "name": "Rami Al-Qawwaasr",
   "category": "Named mob",
-  "x": 1863,
-  "y": 4834,
+  "x": 1749,
+  "y": 7051,
   "approximate": false,
   "note": "With the beach giants.",
   "minZoom": 3,
@@ -290,7 +290,7 @@
   "x": 5688,
   "y": 7274,
   "approximate": true,
-  "note": "At the corrupted Ashira camp by the Putrid Oasis. Can spawn at any of the camps and doesn't appear to have a set placeholder like the other Ashira.",
+  "note": "At the corrupted Ashira camp by the Putrid Oasis. Can spawn at any of the camps and doesn't appear to have a set placeholder like the other Ashira. Players have also seen him by Senshal's camp, north of the oasis under the Floating Citadel, and east of the oasis.",
   "minZoom": 3,
   "wiki": "https://monstersandmemories.wiki/npcs/fernic-the-cur",
   "wikiId": "npc-fernic-the-cur",
@@ -506,5 +506,41 @@
     "wikiId": "item-leytouched-mackerel"
    }
   ]
+ },
+ {
+  "id": "community-2201",
+  "community": true,
+  "name": "Wizard Exodus",
+  "note": "Wiz exodus spell takes you here in this zone.",
+  "x": 3054,
+  "y": 8990,
+  "category": "Respawn point"
+ },
+ {
+  "id": "community-2489",
+  "community": true,
+  "name": "A cave creeper",
+  "note": "Bat caves",
+  "x": 5264,
+  "y": 5388,
+  "category": "Mob camp",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-cave-creeper",
+  "wikiId": "npc-a-cave-creeper"
+ },
+ {
+  "id": "community-2490",
+  "community": true,
+  "name": "An elder cave creeper",
+  "note": "Can replace any spider, drops seem spread across both elder and normal spiders.",
+  "x": 5436,
+  "y": 5336,
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/an-elder-cave-creeper",
+  "wikiId": "npc-an-elder-cave-creeper",
+  "levels": [
+   24,
+   24
+  ],
+  "ambush": false
  }
 ]

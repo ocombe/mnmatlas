@@ -335,14 +335,15 @@
   {
     "id": "class-rogue",
     "name": "Rogue trainer",
-    "x": 2549,
-    "y": 5074,
+    "x": 2654,
+    "y": 5211,
     "level": "lower",
     "note": "Somewhere in the rogue back cave; position to confirm in game.",
     "category": "Class trainer",
     "classes": [
       "Rogue"
-    ]
+    ],
+    "community": true
   },
   {
     "id": "trade-cooking",
@@ -593,7 +594,7 @@
   {
     "id": "community-159",
     "community": true,
-    "name": "Tailoring Skill",
+    "name": "Yasmin Selvar",
     "category": "Tradeskill",
     "note": "Across from The High Note on the top terrace of the Citadel",
     "x": 3832,
@@ -2035,5 +2036,181 @@
     "category": "Vendor",
     "wiki": "https://monstersandmemories.wiki/npcs/nibrek-bitterleaf",
     "wikiId": "npc-nibrek-bitterleaf"
+  },
+  {
+    "id": "community-2202",
+    "community": true,
+    "name": "Orik Lowrider",
+    "note": "Mount merchant",
+    "x": 3866,
+    "y": 4875,
+    "level": "upper",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/orik-lowrider",
+    "wikiId": "npc-orik-lowrider"
+  },
+  {
+    "id": "community-2203",
+    "community": true,
+    "name": "Jorel Farstride",
+    "note": "",
+    "x": 3905,
+    "y": 4825,
+    "level": "upper",
+    "category": "Tradeskill",
+    "trade": "Riding"
+  },
+  {
+    "id": "community-2216",
+    "community": true,
+    "name": "Karlin Saddler",
+    "note": "Underdocks stables.",
+    "x": 3963,
+    "y": 4804,
+    "level": "upper",
+    "category": "Vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/karlin-saddler",
+    "wikiId": "npc-karlin-saddler",
+    "vendor": "Riding vendor"
+  },
+  {
+    "id": "community-2240",
+    "community": true,
+    "name": "Zedaius Ryl'dal",
+    "note": "Top floor but will path around",
+    "x": 4491,
+    "y": 3446,
+    "level": "lower",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/zedaius-ryldal",
+    "wikiId": "npc-zedaius-ryl-dal"
+  },
+  {
+    "id": "community-2254",
+    "community": true,
+    "name": "Reeba",
+    "note": "",
+    "x": 3976,
+    "y": 4361,
+    "level": "lower",
+    "category": "Vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/reeba",
+    "wikiId": "npc-reeba"
+  },
+  {
+    "id": "community-2416",
+    "community": true,
+    "name": "Overseer Magnus",
+    "note": "He is on the top floor above (same cavern) as Jorlach the Fearless in the southwest corner. Place holder is a Deepcut overseer.",
+    "x": 4543,
+    "y": 656,
+    "level": "lower",
+    "category": "Named mob",
+    "ambush": false
+  },
+  {
+    "id": "community-2418",
+    "community": true,
+    "name": "Prospector Keldara",
+    "note": "Spawns directly ahead of entrance",
+    "x": 4575,
+    "y": 824,
+    "level": "lower",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/prospector-keldara",
+    "wikiId": "npc-prospector-keldara",
+    "levels": [
+      16,
+      16
+    ]
+  },
+  {
+    "id": "community-2487",
+    "community": true,
+    "name": "The Sporefather",
+    "note": "In the room behind the hidden wall. PH is an undercap guardian the back. PH is a 6 min respawn.",
+    "x": 504,
+    "y": 5785,
+    "level": "lower",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/the-sporefather",
+    "wikiId": "npc-the-sporefather",
+    "levels": [
+      14,
+      14
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2520",
+    "community": true,
+    "name": "A Deepcut arsonist",
+    "note": "one of the PH's for Belot.  Random spawn in that area with Belot & Overseer.",
+    "x": 4750,
+    "y": 537,
+    "level": "lower",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-deepcut-arsonist",
+    "wikiId": "npc-a-deepcut-arsonist"
+  },
+  {
+    "id": "community-2521",
+    "community": true,
+    "name": "A Deepcut cursecaller",
+    "note": "Spawns in the caves / Belot / Overseer's room",
+    "x": 4656,
+    "y": 495,
+    "level": "lower",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-deepcut-cursecaller",
+    "wikiId": "npc-a-deepcut-cursecaller"
+  },
+  {
+    "id": "community-2522",
+    "community": true,
+    "name": "A Deepcut marksman",
+    "note": "Spawns in the Cave.  Wtih Belot and the Overseer.",
+    "x": 4635,
+    "y": 582,
+    "level": "lower",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-deepcut-marksman",
+    "wikiId": "npc-a-deepcut-marksman"
+  },
+  {
+    "id": "community-2523",
+    "community": true,
+    "name": "A Deepcut overseer",
+    "note": "PH for Boss",
+    "x": 4538,
+    "y": 664,
+    "level": "lower",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-deepcut-overseer",
+    "wikiId": "npc-a-deepcut-overseer"
+  },
+  {
+    "id": "community-2524",
+    "community": true,
+    "name": "A Deepcut basher",
+    "note": "Spawns in cave. Lower side caverns and boss rooms. random spawns.",
+    "x": 4453,
+    "y": 505,
+    "level": "lower",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-deepcut-basher",
+    "wikiId": "npc-a-deepcut-basher"
+  },
+  {
+    "id": "community-2525",
+    "community": true,
+    "name": "A Deepcut tracker",
+    "note": "In the caves (maybe outside too?) Lower side rooms and boss rooms.",
+    "x": 4495,
+    "y": 452,
+    "level": "lower",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-deepcut-tracker",
+    "wikiId": "npc-a-deepcut-tracker"
   }
 ]

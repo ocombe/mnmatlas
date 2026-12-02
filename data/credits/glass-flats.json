@@ -222,5 +222,35 @@
       "name": null,
       "what": "moved"
     }
+  ],
+  "marker:community-2233": [
+    {
+      "name": "niceassbroham",
+      "what": "added"
+    }
+  ],
+  "marker:community-2303": [
+    {
+      "name": "diemos85",
+      "what": "added"
+    }
+  ],
+  "marker:community-2387": [
+    {
+      "name": "darkhayn",
+      "what": "added"
+    }
+  ],
+  "marker:community-2501": [
+    {
+      "name": "j_rook_75",
+      "what": "added"
+    }
+  ],
+  "label:community-2616": [
+    {
+      "name": "katnipthief",
+      "what": "added"
+    }
   ]
 }

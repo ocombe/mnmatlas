@@ -227,5 +227,17 @@
     ],
     "ambush": false,
     "quests": false
+  },
+  {
+    "id": "community-2241",
+    "community": true,
+    "name": "Waterlord Lin'Xa",
+    "note": "",
+    "x": 2651,
+    "y": 2277,
+    "level": "floor-4",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/waterlord-linxa",
+    "wikiId": "npc-waterlord-linxa"
   }
 ]

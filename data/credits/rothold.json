@@ -51,6 +51,10 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": "deejareno",
+      "what": "moved"
     }
   ],
   "label:community-1941#level-4": [
@@ -75,18 +79,34 @@
     {
       "name": ".joshtor",
       "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
     }
   ],
   "marker:community-2055": [
     {
       "name": "aevry",
       "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
     }
   ],
   "marker:community-2062": [
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2098": [
@@ -99,12 +119,28 @@
     {
       "name": "saxthefiver",
       "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
+    },
+    {
+      "name": "mogbert",
+      "what": "moved"
+    },
+    {
+      "name": "mogbert",
+      "what": "edited"
     }
   ],
   "marker:community-2135": [
     {
       "name": "thatwhichdangles7343",
       "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
     }
   ],
   "marker:community-2197": [
@@ -116,6 +152,72 @@
   "marker:community-2198": [
     {
       "name": "mushymean",
+      "what": "added"
+    }
+  ],
+  "marker:community-2215": [
+    {
+      "name": "mushymean",
+      "what": "added"
+    }
+  ],
+  "marker:community-2221": [
+    {
+      "name": "mushymean",
+      "what": "added"
+    }
+  ],
+  "marker:community-2222": [
+    {
+      "name": "mushymean",
+      "what": "added"
+    }
+  ],
+  "marker:community-2223": [
+    {
+      "name": "mushymean",
+      "what": "added"
+    }
+  ],
+  "marker:community-2225": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2335": [
+    {
+      "name": "gobbothegreen",
+      "what": "added"
+    }
+  ],
+  "label:community-2514#level-2": [
+    {
+      "name": "hungam",
+      "what": "added"
+    }
+  ],
+  "marker:community-2553": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2569": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2608": [
+    {
+      "name": ".karynna",
+      "what": "added"
+    }
+  ],
+  "marker:community-2612": [
+    {
+      "name": null,
       "what": "added"
     }
   ]

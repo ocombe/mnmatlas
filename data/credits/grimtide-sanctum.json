@@ -3,12 +3,20 @@
     {
       "name": "moff_lamp",
       "what": "added"
+    },
+    {
+      "name": "bubbelz",
+      "what": "edited"
     }
   ],
   "marker:community-1534": [
     {
       "name": "moff_lamp",
       "what": "added"
+    },
+    {
+      "name": "bubbelz",
+      "what": "edited"
     }
   ],
   "marker:community-1698": [
@@ -21,11 +29,21 @@
     {
       "name": "xatmakin",
       "what": "added"
+    },
+    {
+      "name": "bubbelz",
+      "what": "edited"
     }
   ],
   "marker:community-1844": [
     {
       "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2570": [
+    {
+      "name": "darkhayn",
       "what": "added"
     }
   ]

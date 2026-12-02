@@ -216,6 +216,18 @@
    "arrow": "north",
    "toMap": "blacktide-bay",
    "toPlace": "caves-exit-keepers-bight-south"
+  },
+  {
+   "id": "community-2572",
+   "community": true,
+   "name": "to Ashenhold",
+   "note": "",
+   "x": 2348,
+   "y": 708,
+   "kind": "exit",
+   "priority": 50,
+   "minZoom": 0,
+   "travel": "Exit"
   }
  ],
  "trainers": []
