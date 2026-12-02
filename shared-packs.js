@@ -117,14 +117,14 @@ window.atlasPacks=(()=>{
   if(!account){const d=adapter.showDialog('Share your markers');d.append(text('p','Sign in with Discord to share your markers with your guild or friends.'));const a=text('div','','dialog-actions');a.append(button('Close',()=>d.close()),button('Sign in with Discord',()=>adapter.signIn(),'primary'));d.append(a);return;}
   const d=adapter.showDialog('Share your markers');d.append(text('p','Loading…','form-hint'));
   let mine=[],types=[];
-  try{await adapter.flush?.();const [a,b]=await Promise.all([adapter.client.from('shared_packs').select('id,name,categories,zone,updated_at').order('created_at'),adapter.client.rpc('my_marker_types',{p_maps:noteMaps().map(scopeOf)})]);if(a.error)throw a.error;if(b.error)throw b.error;mine=a.data||[];types=(b.data||[]).filter(r=>typeof r.category==='string'&&Object.hasOwn(categories,r.category));}
+  try{await adapter.flush?.();const [a,b]=await Promise.all([adapter.client.rpc('my_shared_packs'),adapter.client.rpc('my_marker_types',{p_maps:noteMaps().map(scopeOf)})]);if(a.error)throw a.error;if(b.error)throw b.error;mine=a.data||[];types=(b.data||[]).filter(r=>typeof r.category==='string'&&Object.hasOwn(categories,r.category));}
   catch{d.replaceChildren(text('h2','Share your markers'));d.append(text('p','Your markers could not be loaded. Please try again.'));const a=text('div','','dialog-actions');a.append(button('Close',()=>d.close()));d.append(a);return;}
   const scopes=new Map(noteMaps().map(c=>[scopeOf(c),c]));
   d.replaceChildren(text('h2','Share your markers'));d.querySelector('h2').id='community-title';
   d.append(text('p','Make a link for your guild or friends. Anyone who adds it sees your markers of the types you pick, read-only, including ones you add later. Your other notes stay private.'));
   if(mine.length&&!edit){
    const list=text('div','','shared-owned'),rows=text('div','','shared-owned-list');list.append(text('h3','Your links ('+mine.length+' of 20)'),rows);
-   for(const p of mine){const row=text('div','','shared-owned-row'),words=text('span','');words.append(text('strong',p.name),text('small',p.categories.join(', ')+' · '+(p.zone?mapTitle(p.zone):'All zones')));
+   for(const p of mine){const row=text('div','','shared-owned-row'),words=text('span','');const n=Number(p.followers)||0;words.append(text('strong',p.name),text('small',p.categories.join(', ')+' · '+(p.zone?mapTitle(p.zone):'All zones')+' · '+(n?n+(n===1?' account follows it':' accounts follow it'):'No accounts yet')));
     row.append(words,button('Copy link',()=>copyPack(p),'','copy'),button('Change',()=>shareDialog(p),'','edit'),button('Stop sharing',()=>stopDialog(p),'popup-delete','delete'));rows.append(row);}
    d.append(list);
   }

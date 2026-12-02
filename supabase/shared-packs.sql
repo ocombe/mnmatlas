@@ -107,4 +107,15 @@ $$;
 revoke all on function public.my_marker_types(text[]) from public,anon,authenticated;
 grant execute on function public.my_marker_types(text[]) to authenticated;
 
+-- The owner's own links with how many accounts added each (counts only, never who).
+create or replace function public.my_shared_packs()
+returns table(id uuid,name text,categories text[],zone text,created_at timestamptz,updated_at timestamptz,followers integer)
+language sql stable security definer set search_path = '' as $$
+ select p.id,p.name,p.categories,p.zone,p.created_at,p.updated_at,
+  (select count(*)::int from public.user_notes u where u.map='#shared-packs' and u.user_id<>p.owner and jsonb_typeof(u.notes)='array'
+    and exists (select 1 from jsonb_array_elements(u.notes) s where jsonb_typeof(s)='object' and s->>'id'=p.id::text))
+ from public.shared_packs p where p.owner=auth.uid() order by p.created_at;
+$$;
+revoke all on function public.my_shared_packs() from public,anon,authenticated;
+grant execute on function public.my_shared_packs() to authenticated;
 commit;
