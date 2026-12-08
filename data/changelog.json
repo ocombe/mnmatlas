@@ -1,6 +1,14 @@
 {
  "entries": [
   {
+   "date": "2026-12-09",
+   "title": "New map: Ashenhold",
+   "text": "Ashenhold, the stronghold of the Sangrel Fist between Evershade Weald and Keeper’s Bight, now has its own map: the forest valley and its streams, the moated palisade fort with its Central Tower, and the tunnels beneath, reached by the tower’s ladder. Its roads from Evershade Weald and Keeper’s Bight now lead there.",
+   "maps": [
+    "ashenhold"
+   ]
+  },
+  {
    "date": "2026-12-03",
    "title": "Share your markers",
    "text": "Signed-in travellers can now share their own markers through a link. Choose Share next to Export and Import, pick the types (ore, herbs, your own spots…) and one map or all of them, and send the link to whoever you like. Anyone who opens it can add those markers to their map, no sign-in needed: they show with a gold ring, kept apart from their own notes, and new spots of those types appear on their own. Turn a shared set off or remove it under Show on map; stop sharing at any time.",

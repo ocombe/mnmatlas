@@ -1,0 +1,28 @@
+[
+ {
+  "id": "tower-ladder-down",
+  "name": "Ladder - down to the tunnels",
+  "category": "Ladder",
+  "travel": "Ladder",
+  "level": "outside",
+  "x": 1662,
+  "y": 3570,
+  "note": "Inside the Central Tower.",
+  "toLevel": "tunnels",
+  "toMarker": "tower-ladder-up",
+  "direction": "down"
+ },
+ {
+  "id": "tower-ladder-up",
+  "name": "Ladder - up to the Central Tower",
+  "category": "Ladder",
+  "travel": "Ladder",
+  "level": "tunnels",
+  "x": 145,
+  "y": 480,
+  "note": "",
+  "toLevel": "outside",
+  "toMarker": "tower-ladder-down",
+  "direction": "up"
+ }
+]

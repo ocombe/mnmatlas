@@ -1,0 +1,44 @@
+{
+ "map": "ashenhold",
+ "tileRevision": "v1",
+ "coordinateZoom": 5,
+ "labels": [
+  {
+   "id": "to-evershade-weald",
+   "name": "to Evershade Weald",
+   "x": 1240,
+   "y": 1430,
+   "kind": "exit",
+   "priority": 95,
+   "minZoom": 0,
+   "arrow": "north",
+   "toMap": "evershade-weald",
+   "toPlace": "community-2571",
+   "level": "outside"
+  },
+  {
+   "id": "to-keepers-bight",
+   "name": "to Keeper’s Bight",
+   "x": 1640,
+   "y": 5150,
+   "kind": "exit",
+   "priority": 95,
+   "minZoom": 0,
+   "arrow": "south",
+   "toMap": "keepers-bight",
+   "toPlace": "community-2572",
+   "level": "outside"
+  },
+  {
+   "id": "central-tower",
+   "name": "Central Tower",
+   "x": 1686,
+   "y": 3470,
+   "kind": "building",
+   "priority": 80,
+   "minZoom": 2,
+   "level": "outside"
+  }
+ ],
+ "trainers": []
+}

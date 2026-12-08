@@ -1558,6 +1558,88 @@
       "legacyStorage": {}
     },
     {
+      "id": "ashenhold",
+      "routes": "data/ashenhold/routes.json",
+      "title": "Ashenhold",
+      "subtitle": "A traveller’s chart",
+      "cartoucheKicker": "The Sangrel Fist stronghold between Evershade Weald and Keeper’s Bight",
+      "breadcrumb": "Monsters & Memories / Ashenhold",
+      "description": "An illustrated fan atlas of Ashenhold, the stronghold of the Sangrel Fist: the forest valley and its streams, the moated palisade fort and its central tower, and the tunnels beneath, with place names and personal field notes.",
+      "width": 3520,
+      "height": 6080,
+      "minZoom": 0,
+      "maxNativeZoom": 5,
+      "maxZoom": 7,
+      "coordinateZoom": 5,
+      "tileSize": 256,
+      "tileRevision": "v1",
+      "tilePath": "assets/tiles/ashenhold/outside/{z}/{x}/{y}.webp",
+      "markersFile": "data/ashenhold/markers.json",
+      "labelsFile": "data/ashenhold/labels.json",
+      "hiddenAreasFile": null,
+      "defaultView": {
+        "mode": "fit",
+        "padding": 18,
+        "placeZoom": 4
+      },
+      "extraCategories": {
+        "Notable NPC": [
+          "●",
+          "#2388aa"
+        ]
+      },
+      "attribution": {
+        "map": "Illustrated fan atlas · Not an official game map",
+        "text": "Illustrated fan map; positions approximate.",
+        "sourceTitle": "",
+        "sourceUrl": "",
+        "license": "",
+        "licenseUrl": ""
+      },
+      "hiddenPrimaryStack": null,
+      "legacyStorage": {},
+      "defaultLevel": "outside",
+      "levels": [
+        {
+          "id": "outside",
+          "title": "Outside",
+          "tilePath": "assets/tiles/ashenhold/outside/{z}/{x}/{y}.webp",
+          "grid": {
+            "scale": 6,
+            "offset": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "tunnels",
+          "title": "Tunnels",
+          "width": 1856,
+          "height": 1536,
+          "minZoom": 0,
+          "maxNativeZoom": 3,
+          "maxZoom": 5,
+          "coordinateZoom": 3,
+          "tileRevision": "tunnels-v1",
+          "alignmentGroup": "ashenhold-tunnels",
+          "tilePath": "assets/tiles/ashenhold/tunnels/{z}/{x}/{y}.webp",
+          "defaultView": {
+            "mode": "fit",
+            "padding": 18,
+            "placeZoom": 3
+          },
+          "grid": {
+            "scale": 6,
+            "offset": [
+              -1568,
+              -3069
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "fallen-watch",
       "routes": "data/fallen-watch/routes.json",
       "title": "Fallen Watch",

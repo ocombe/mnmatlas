@@ -227,7 +227,9 @@
    "kind": "exit",
    "priority": 50,
    "minZoom": 0,
-   "travel": "Exit"
+   "travel": "Exit",
+   "toMap": "ashenhold",
+   "toPlace": "to-keepers-bight"
   }
  ],
  "trainers": []
