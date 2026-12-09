@@ -1572,7 +1572,7 @@
       "maxZoom": 7,
       "coordinateZoom": 5,
       "tileSize": 256,
-      "tileRevision": "v3",
+      "tileRevision": "v4",
       "tilePath": "assets/tiles/ashenhold/outside/{z}/{x}/{y}.webp",
       "markersFile": "data/ashenhold/markers.json",
       "labelsFile": "data/ashenhold/labels.json",
