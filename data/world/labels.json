@@ -76,7 +76,7 @@
    "id": "zone-evershade-weald",
    "name": "Evershade Weald",
    "x": 1568,
-   "y": 426,
+   "y": 296,
    "kind": "zone",
    "priority": 100,
    "toMap": "evershade-weald"
@@ -112,7 +112,7 @@
    "id": "city-faelindral",
    "name": "Faelindral",
    "x": 1628,
-   "y": 359,
+   "y": 229,
    "kind": "zone",
    "priority": 90,
    "toMap": "faelindral"
@@ -132,6 +132,15 @@
    "y": 135,
    "kind": "region",
    "priority": 40
+  },
+  {
+   "id": "zone-ashenhold",
+   "name": "Ashenhold",
+   "x": 1426,
+   "y": 561,
+   "kind": "zone",
+   "priority": 60,
+   "toMap": "ashenhold"
   }
  ],
  "trainers": []

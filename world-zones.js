@@ -52,8 +52,11 @@ function setupWorldZones(map,config,data){
  const hide=area=>{if(shown===area){shown=null;if(config.colourTilePath)colour.style.display='none';else area.setStyle(unlit);}};
  const hideDuringZoom=()=>{colour.style.visibility='hidden';},restore=()=>{clip();colour.style.visibility='';};
  map.on('zoomstart',hideDuringZoom);map.on('zoomend viewreset',restore);
- for(const line of Array.isArray(data.borders)?data.borders:[])
-  L.polyline(line.map(pos),{pane:'worldZones',color:'#2b1e12',weight:3.5,opacity:.8,dashArray:'1 11',lineCap:'round',interactive:false}).addTo(group);
+ // A connection is a list of points, or {points, color} where the dark dots would vanish (over the northern forest).
+ for(const b of Array.isArray(data.borders)?data.borders:[]){
+  const line=Array.isArray(b)?b:b.points;if(!Array.isArray(line))continue;
+  L.polyline(line.map(pos),{pane:'worldZones',color:(!Array.isArray(b)&&b.color)||'#2b1e12',weight:3.5,opacity:.85,dashArray:'1 11',lineCap:'round',interactive:false}).addTo(group);
+ }
  const areas=[];
  for(const z of Array.isArray(data.zones)?data.zones:[]){
   const target=z.toMap&&registry.maps.find(c=>c.id===z.toMap);

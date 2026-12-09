@@ -74,7 +74,7 @@
   "name": "Blacktide Bay",
   "category": "Dungeon",
   "x": 1643,
-  "y": 481,
+  "y": 351,
   "note": "Dungeon entrance.",
   "minZoom": 2.75,
   "toMap": "blacktide-bay"

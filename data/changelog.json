@@ -2,6 +2,15 @@
  "entries": [
   {
    "date": "2026-12-09",
+   "title": "World map: Ashenhold",
+   "text": "Ashenhold now appears on the world map, in the forest between Keeper’s Bight and Evershade Weald. Evershade Weald sits a little further north to make room; its road to Keeper’s Bight and Ashenhold’s north path are shown as dotted connections.",
+   "maps": [
+    "world",
+    "ashenhold"
+   ]
+  },
+  {
+   "date": "2026-12-09",
    "title": "New map: Ashenhold",
    "text": "Ashenhold, the stronghold of the Sangrel Fist between Evershade Weald and Keeper’s Bight, now has its own map: the forest valley and its streams, the moated palisade fort with its Central Tower, and the tunnels beneath, reached by the tower’s ladder. Its roads from Evershade Weald and Keeper’s Bight now lead there.",
    "maps": [
