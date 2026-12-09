@@ -319,6 +319,10 @@
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": "darkhayn",
+      "what": "reshaped"
     }
   ],
   "marker:barkeep-glior": [
@@ -425,6 +429,10 @@
     {
       "name": "haamyz0828",
       "what": "added"
+    },
+    {
+      "name": "haamyz0828",
+      "what": "moved"
     }
   ],
   "marker:community-2532": [
@@ -453,6 +461,30 @@
     {
       "name": "j_rook_75",
       "what": "moved"
+    }
+  ],
+  "marker:community-2636": [
+    {
+      "name": "erncollects",
+      "what": "added"
+    }
+  ],
+  "marker:community-2657": [
+    {
+      "name": "darkhayn",
+      "what": "added"
+    }
+  ],
+  "marker:community-2674": [
+    {
+      "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2675": [
+    {
+      "name": null,
+      "what": "added"
     }
   ]
 }

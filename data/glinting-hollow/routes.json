@@ -29,13 +29,17 @@
  "closedEntries": [],
  "joins": [],
  "between": {},
- "betweenKey": "3281078392-3220749668",
+ "betweenKey": "2367615814-2270677690",
  "unreached": [
   "community-1097",
   "community-1098",
   "community-2122",
   "community-2180",
   "community-2420",
-  "community-2614"
+  "community-2614",
+  "community-2647",
+  "community-2648",
+  "community-2649",
+  "community-2650"
  ]
 }

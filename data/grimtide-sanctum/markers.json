@@ -215,5 +215,17 @@
       50
     ],
     "ambush": false
+  },
+  {
+    "id": "community-2651",
+    "community": true,
+    "name": "Venomfang",
+    "note": "Water pit under broken bridge",
+    "x": 1780,
+    "y": 2153,
+    "level": "floor-1",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/venomfang",
+    "wikiId": "npc-venomfang"
   }
 ]

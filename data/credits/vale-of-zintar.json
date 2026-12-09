@@ -170,5 +170,17 @@
       "name": null,
       "what": "added"
     }
+  ],
+  "marker:lake-notables-najarica": [
+    {
+      "name": "drsirlord",
+      "what": "moved"
+    }
+  ],
+  "marker:lake-notables": [
+    {
+      "name": "drsirlord",
+      "what": "moved"
+    }
   ]
 }

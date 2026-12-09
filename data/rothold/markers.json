@@ -504,9 +504,10 @@
     "x": 4096,
     "y": 1491,
     "level": "level-3",
-    "category": "Notable NPC",
+    "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-mixologist",
-    "wikiId": "npc-a-valtheris-mixologist"
+    "wikiId": "npc-a-valtheris-mixologist",
+    "ambush": false
   },
   {
     "id": "community-2335",
@@ -569,5 +570,41 @@
     "wiki": "https://monstersandmemories.wiki/npcs/a-conscript-overseer",
     "wikiId": "npc-a-conscript-overseer",
     "ambush": false
+  },
+  {
+    "id": "community-2634",
+    "community": true,
+    "name": "Stairs to Crypt",
+    "note": "",
+    "x": 4205,
+    "y": 1621,
+    "level": "level-5",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-4",
+    "toMarker": "community-1511"
+  },
+  {
+    "id": "community-2635",
+    "community": true,
+    "name": "Locked Door",
+    "note": "Requires Crypt Key",
+    "x": 4279,
+    "y": 1776,
+    "level": "level-5",
+    "category": "Secret"
+  },
+  {
+    "id": "community-2663",
+    "community": true,
+    "name": "Stairs to keep floor -2",
+    "note": "",
+    "x": 4492,
+    "y": 1245,
+    "level": "level-3",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-4",
+    "toMarker": "community-1510"
   }
 ]

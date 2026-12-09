@@ -183,6 +183,10 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": "nicny86",
+      "what": "edited"
     }
   ],
   "marker:community-2335": [
@@ -218,6 +222,24 @@
   "marker:community-2612": [
     {
       "name": null,
+      "what": "added"
+    }
+  ],
+  "marker:community-2634": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    }
+  ],
+  "marker:community-2635": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    }
+  ],
+  "marker:community-2663": [
+    {
+      "name": "mogbert",
       "what": "added"
     }
   ]

@@ -1241,9 +1241,10 @@
   "note": "",
   "x": 3094,
   "y": 2917,
-  "category": "Notable NPC",
+  "category": "Named mob",
   "wiki": "https://monstersandmemories.wiki/npcs/a-calafreyan-soldier",
-  "wikiId": "npc-a-calafreyan-soldier"
+  "wikiId": "npc-a-calafreyan-soldier",
+  "ambush": false
  },
  {
   "id": "community-2329",

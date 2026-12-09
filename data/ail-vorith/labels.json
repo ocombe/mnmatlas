@@ -131,6 +131,18 @@
    "priority": 50,
    "minZoom": 0,
    "level": "city"
+  },
+  {
+   "id": "community-2638",
+   "community": true,
+   "name": "Ail'Vorith Myconid Colony",
+   "note": "This is an area with level 24 - 26 Myconid's that give negative faction hits to Ail'Vorith Myconid Colony faction.  Camp consists of \"a fungoid mystic\", \"a fungoid defender\", \"a fungoid warrior\", and \"a fungoid thinker\".",
+   "x": 1746,
+   "y": 2445,
+   "level": "city",
+   "kind": "building",
+   "priority": 50,
+   "minZoom": 0
   }
  ],
  "trainers": [

@@ -1,179 +1,5 @@
 [
   {
-    "at": "2026-10-27T18:48:01.044Z",
-    "rows": [
-      {
-        "id": 1553,
-        "payloadHash": "91b5f085d946efccf214223edce770b29986a19f9a09d35c0585e1649a932c20",
-        "updatedAt": "2026-10-27T17:24:32.22683+00:00",
-        "version": {
-          "map": "shallow-shoals",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "wanted-high-priest-of-muurtu",
-          "payload": {
-            "to": [
-              5451,
-              1938
-            ],
-            "from": [
-              5455,
-              1933
-            ],
-            "name": "High Priest of Muurtu",
-            "approximate": false
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1554,
-        "payloadHash": "3e7db05c9a6c43ac92f354170596dffe74879152cd475700a483c06d624b8764",
-        "updatedAt": "2026-10-27T17:24:34.536148+00:00",
-        "version": {
-          "map": "shallow-shoals",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "wanted-champion-of-muurtu",
-          "payload": {
-            "to": [
-              5836,
-              1932
-            ],
-            "from": [
-              5455,
-              1884
-            ],
-            "name": "Champion of Muurtu",
-            "approximate": false
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1555,
-        "payloadHash": "4f83dc564326d88bdfad187cbd7719fd5f16a972f74e11a025d143a263235259",
-        "updatedAt": "2026-10-27T17:24:37.910358+00:00",
-        "version": {
-          "map": "shallow-shoals",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "wanted-witchguard-hellblade",
-          "payload": {
-            "to": [
-              5793,
-              1790
-            ],
-            "from": [
-              5791,
-              1779
-            ],
-            "name": "Witchguard Hellblade",
-            "approximate": false
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1556,
-        "payloadHash": "de9b9b0296fd6483ec5a3bb2b9c17f5489c20ffbaca5518acdc868993cf8e7ca",
-        "updatedAt": "2026-10-27T17:24:40.169573+00:00",
-        "version": {
-          "map": "shallow-shoals",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "wanted-high-mother-haathala",
-          "payload": {
-            "to": [
-              4478,
-              753
-            ],
-            "from": [
-              4483,
-              743
-            ],
-            "name": "High-Mother Haathala",
-            "approximate": false
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1560,
-        "payloadHash": "5514e83d4ed7b6fe767cf5d2f69624b8706cd256f05e401569ffbdb5c84e0adb",
-        "updatedAt": "2026-10-27T17:24:45.171075+00:00",
-        "version": {
-          "map": "shallow-shoals",
-          "level": null,
-          "kind": "move-marker",
-          "target_id": "wanted-tariq-the-revealer",
-          "payload": {
-            "to": [
-              1452,
-              7420
-            ],
-            "from": [
-              1424,
-              7336
-            ],
-            "name": "Tariq the Revealer",
-            "approximate": false
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1588,
-        "payloadHash": "83b2cd812ccd7cfbb1e016a2a97b0c285fcb7fb024a8d391aa38d8491769fc4c",
-        "updatedAt": "2026-10-27T17:22:47.934485+00:00",
-        "version": {
-          "map": "great-cavern-sea",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 3118,
-            "y": 7281,
-            "name": "Sherrick",
-            "note": "PH is a goblin diver. Sherrick spawns on the southside ramp leading to the paths above.",
-            "wiki": "https://monstersandmemories.wiki/npcs/sherrick",
-            "bounty": "npc-sherrick",
-            "levels": [
-              25,
-              25
-            ],
-            "wikiId": "npc-sherrick",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      },
-      {
-        "id": 1589,
-        "payloadHash": "e9ff94d7389031e016ce8672704e648187fa9ac1d02a3174790e9efb7af67b91",
-        "updatedAt": "2026-10-27T18:41:41.775354+00:00",
-        "version": {
-          "map": "caves-of-irem",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 4482,
-            "y": 6708,
-            "name": "Highblade",
-            "note": "",
-            "wiki": "https://monstersandmemories.wiki/npcs/highblade",
-            "ambush": false,
-            "bounty": "npc-highblade",
-            "wikiId": "npc-highblade",
-            "category": "Named mob"
-          },
-          "credit": true
-        }
-      }
-    ]
-  },
-  {
     "at": "2026-10-27T20:57:38.009Z",
     "rows": [
       {
@@ -20236,6 +20062,1050 @@
             "name": "to Evershade Weald"
           },
           "credit": true
+        }
+      }
+    ]
+  },
+  {
+    "at": "2026-12-09T08:24:06.949Z",
+    "rows": [
+      {
+        "id": 2621,
+        "payloadHash": "964a620df8d817494ccc262fdbfc5f9837a3a1a9e542ce4d7fc8e65f6563807f",
+        "updatedAt": "2026-12-09T07:53:29.296951+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "edit-marker",
+          "target_id": "community-2225",
+          "payload": {
+            "from": {
+              "x": 4096,
+              "y": 1491,
+              "name": "a Valtheris mixologist",
+              "note": "",
+              "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-mixologist",
+              "level": "level-3",
+              "wikiId": "npc-a-valtheris-mixologist",
+              "category": "Notable NPC"
+            },
+            "name": "a Valtheris mixologist",
+            "ambush": false,
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2622,
+        "payloadHash": "3add3939906981236f985961fa3a88b0ff16d95722d99e64389eb49fe8124fca",
+        "updatedAt": "2026-12-09T07:53:29.294946+00:00",
+        "version": {
+          "map": "great-cavern-sea",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 5197,
+            "y": 4560,
+            "name": "a rubble beetle",
+            "note": "Spawn of 4 a rubble beetle on a 6min Spawn timer, all Lvl 43",
+            "levels": [
+              43,
+              43
+            ],
+            "category": "Mob camp"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2625,
+        "payloadHash": "6344c555a1a2e3a40d6ed4cdfa3f631765ea6e69d5397732c65e4a756760ef26",
+        "updatedAt": "2026-12-09T07:53:29.302784+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3792,
+            "y": 4110,
+            "name": "Apprentice Millen",
+            "note": "Behind desk in The Bucher's Block",
+            "wiki": "https://monstersandmemories.wiki/npcs/apprentice-millen",
+            "level": "lower",
+            "bounty": "npc-apprentice-millen",
+            "wikiId": "npc-apprentice-millen",
+            "category": "Quest NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2626,
+        "payloadHash": "09cba545c883750affccefdecb09af9a8d9961b5760ff790e420a3634190b917",
+        "updatedAt": "2026-12-09T07:53:29.302528+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3765,
+            "y": 4107,
+            "name": "Ebba Dungor",
+            "note": "The Bucher's Bock",
+            "wiki": "https://monstersandmemories.wiki/npcs/ebba-dungor",
+            "level": "lower",
+            "bounty": "npc-ebba-dungor",
+            "wikiId": "npc-ebba-dungor",
+            "category": "Quest NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2627,
+        "payloadHash": "a03d1b6ab119ded77c8f36f204cd79476296b9863b7a99bf43464dc9b9f5a846",
+        "updatedAt": "2026-12-09T07:53:29.289139+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-1681",
+          "payload": {
+            "from": {
+              "name": "Ail'trists",
+              "note": "High level Ail'trist area.  Cons red to lv 34.  Disdain to me and not sure what faction they are.",
+              "level": "city",
+              "levels": null
+            },
+            "name": "Ail'trists",
+            "note": "High level Ail'trist area.",
+            "level": "city",
+            "levels": [
+              47,
+              49
+            ]
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2628,
+        "payloadHash": "99399aa542cd14f46d54fc44c94dd3d41ed2f0ceb7896c860b2ca3436a1827bb",
+        "updatedAt": "2026-12-09T07:53:29.281984+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-1681",
+          "payload": {
+            "from": {
+              "name": "Ail'trists",
+              "note": "High level Ail'trist area."
+            },
+            "name": "Forsaken/Fallen Ail'trists",
+            "note": "High level Forsaken/Fallen Ail'trist area."
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2629,
+        "payloadHash": "bb05368617a92a26920da022725a4da0ac69a47f15f1cb179f1dc8e6cc955a10",
+        "updatedAt": "2026-12-09T07:53:29.29473+00:00",
+        "version": {
+          "map": "glinting-hollow",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2614",
+          "payload": {
+            "from": {
+              "x": 4862,
+              "y": 643,
+              "name": "Shadowfunnel",
+              "note": "Spawns in north east tunnel",
+              "wiki": "https://monstersandmemories.wiki/npcs/shadowfunnel",
+              "wikiId": "npc-shadowfunnel",
+              "category": "Notable NPC"
+            },
+            "name": "Shadowfunnel",
+            "ambush": true,
+            "levels": [
+              43,
+              43
+            ],
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2630,
+        "payloadHash": "83cdc0fac324c2ca061674c22618511adc86697a15d78624297055b8c14d93e0",
+        "updatedAt": "2026-12-09T07:53:29.288955+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-1680",
+          "payload": {
+            "from": {
+              "x": 2255,
+              "y": 4256,
+              "name": "Baron Mhyrlus",
+              "note": "Cons dark blue at 59. mycothane slaver is PH",
+              "level": "city",
+              "ambush": false,
+              "category": "Named mob"
+            },
+            "name": "Baron Mhyrlus",
+            "note": "Cons dark blue at 59. Mycothane slaver is PH (lv 51-53)",
+            "wiki": "https://monstersandmemories.wiki/npcs/baron-mhyrlus",
+            "wikiId": "npc-baron-mhyrlus"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2631,
+        "payloadHash": "ac4bc3dff5110b30fc793de15d4ae2812bcd7cc32a79ef5a8fc379d23f3e1dd5",
+        "updatedAt": "2026-12-09T07:53:29.282652+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1806,
+            "y": 4938,
+            "name": "Valias the Fallen",
+            "note": "Level 50 enchanter.",
+            "level": "city",
+            "ambush": false,
+            "levels": [
+              50,
+              50
+            ],
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2632,
+        "payloadHash": "da218dea82a4aa2606941d0464ef16e1368f1bb72aa7910ac303b0dcd42689f4",
+        "updatedAt": "2026-12-09T07:53:29.288875+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-1682",
+          "payload": {
+            "from": {
+              "x": 1520,
+              "y": 3362,
+              "name": "fungoids",
+              "note": "Dark Green and Light blue to a lv 34",
+              "level": "city",
+              "levels": [
+                28,
+                32
+              ],
+              "category": "Mob camp"
+            },
+            "name": "Fungoids",
+            "note": "Faction - Ail'vorith Myconid Colony.  Dark Green and Light blue to a lv 34"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2633,
+        "payloadHash": "b2fcd99cb7fc8e3eb890cb0cb6eaa23da5591bd5b97b636b8f58dbc08ee328be",
+        "updatedAt": "2026-12-09T07:53:29.299867+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 5409,
+            "y": 4583,
+            "name": "Sister Marwen",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/sister-marwen",
+            "level": "lower",
+            "bounty": "npc-sister-marwen",
+            "wikiId": "npc-sister-marwen",
+            "category": "Quest NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2634,
+        "payloadHash": "95de3af2237fdb6d3b5d677aa4feac6d8f9ee5a24a36bea66d962a0c608d7f13",
+        "updatedAt": "2026-12-09T07:53:29.29682+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4205,
+            "y": 1621,
+            "name": "Stairs to Crypt",
+            "note": "",
+            "level": "level-5",
+            "travel": "Stairs",
+            "toLevel": "level-4",
+            "category": "Stairs",
+            "toMarker": "community-1511"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2635,
+        "payloadHash": "17ac40a0c55c8d362ed9d4e759fb603601d3c8a4ee092c1db5a4c22a6c738291",
+        "updatedAt": "2026-12-09T07:53:29.296644+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4279,
+            "y": 1776,
+            "name": "Locked Door",
+            "note": "Requires Crypt Key",
+            "level": "level-5",
+            "category": "Secret"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2636,
+        "payloadHash": "30f361344d29cf24c539c21b4e16967b101a8ee9568bf154e430c1144e0171ee",
+        "updatedAt": "2026-12-09T07:53:29.297633+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1781,
+            "y": 5099,
+            "mobs": [
+              {
+                "name": "A castaway pirate",
+                "wiki": "https://monstersandmemories.wiki/npcs/a-castaway-pirate",
+                "wikiId": "npc-a-castaway-pirate"
+              }
+            ],
+            "name": "a castaway pirate",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-castaway-pirate",
+            "category": "Mob camp"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2638,
+        "payloadHash": "096ded2af39c7fd74b68312c57ad40a6041d1bbfd8e2fdf87c6a591d799be003",
+        "updatedAt": "2026-12-09T07:53:29.288529+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1746,
+            "y": 2445,
+            "name": "Ail'Vorith Myconid Colony",
+            "note": "This is an area with level 24 - 26 Myconid's that give negative faction hits to Ail'Vorith Myconid Colony faction.  Camp consists of \"a fungoid mystic\", \"a fungoid defender\", \"a fungoid warrior\", and \"a fungoid thinker\".",
+            "level": "city",
+            "category": "Personal",
+            "noteType": "label"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2639,
+        "payloadHash": "23b868a06a019cdc0f722dd72cd43f76020b93b2150d26d19ab2a0c650e4f3cd",
+        "updatedAt": "2026-12-09T07:53:29.290814+00:00",
+        "version": {
+          "map": "glass-flats",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 5726,
+            "y": 6653,
+            "name": "Seeker Kahain",
+            "note": "Human, black robes wandering near salt camp. Buffs: Exceptional Spellshield and Sorcerous Mind.",
+            "wiki": "https://monstersandmemories.wiki/npcs/seeker-kahain",
+            "bounty": "npc-seeker-kahain",
+            "wikiId": "npc-seeker-kahain",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2640,
+        "payloadHash": "bd33cee73f1f2b04f525fea91d94977dd6f276576d49bc095e6d0adc895d25a6",
+        "updatedAt": "2026-12-09T07:53:29.29626+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2253,
+            "y": 1774,
+            "name": "Ratan",
+            "note": "In the tavern on the water level.",
+            "wiki": "https://monstersandmemories.wiki/npcs/ratan",
+            "ambush": false,
+            "bounty": "npc-ratan",
+            "wikiId": "npc-ratan",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2641,
+        "payloadHash": "c63f672d3e2796b0acb6be73e5387c51674c0050d906e279deee366874a8bdbf",
+        "updatedAt": "2026-12-09T07:53:29.289313+00:00",
+        "version": {
+          "map": "evershade-weald",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2311",
+          "payload": {
+            "from": {
+              "x": 3094,
+              "y": 2917,
+              "name": "A Calafreyan soldier",
+              "note": "",
+              "wiki": "https://monstersandmemories.wiki/npcs/a-calafreyan-soldier",
+              "wikiId": "npc-a-calafreyan-soldier",
+              "category": "Notable NPC"
+            },
+            "name": "A Calafreyan soldier",
+            "ambush": false,
+            "category": "Named mob"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2642,
+        "payloadHash": "aa703a38a68e19e2e2a9817b3c48862ae70d267d853784363fbe11f026609367",
+        "updatedAt": "2026-12-09T07:53:29.296035+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1679,
+            "y": 2029,
+            "name": "Tansy Farwinds",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/tansy-farwinds",
+            "bounty": "npc-tansy-farwinds",
+            "wikiId": "npc-tansy-farwinds",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2643,
+        "payloadHash": "c759056cf033a500b697ae8d4862d2a4e8eb3e2a3534f0efaceb877d0721fbb8",
+        "updatedAt": "2026-12-09T07:53:29.295923+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2240,
+            "y": 1610,
+            "name": "Vadim Nightsbane",
+            "note": "Inside the room with the hole in the roof",
+            "wiki": "https://monstersandmemories.wiki/npcs/vadim-nightsbane",
+            "bounty": "npc-vadim-nightsbane-night-harbor",
+            "wikiId": "npc-vadim-nightsbane-night-harbor",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2644,
+        "payloadHash": "64b56041ea95ab1b86c38afe9fc6d71ece78b67f7575ef3cc7a0d9d2349038b1",
+        "updatedAt": "2026-12-09T07:53:29.29572+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 952,
+            "y": 1410,
+            "name": "Seraphina Yngestone",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/seraphina-yngestone",
+            "bounty": "npc-seraphina-yngestone",
+            "wikiId": "npc-seraphina-yngestone",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2645,
+        "payloadHash": "dfe6e367bd5bc2248ed078f89d1ec2ba99db8e2811d38ebcd698eb55c5ee6d9a",
+        "updatedAt": "2026-12-09T07:53:29.295426+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1246,
+            "y": 1091,
+            "name": "A crowned skeleton",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-crowned-skeleton",
+            "bounty": "npc-a-crowned-skeleton",
+            "wikiId": "npc-a-crowned-skeleton",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2647,
+        "payloadHash": "c6aac644a713d8ce683a45e3e1f80e280f83c5ec6de9d4d276da9e28ee82534c",
+        "updatedAt": "2026-12-09T07:53:29.294466+00:00",
+        "version": {
+          "map": "glinting-hollow",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4590,
+            "y": 2889,
+            "name": "A myconid prince",
+            "note": "Around the mushroom. Three mob spawn",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-myconid-prince",
+            "bounty": "npc-a-myconid-prince",
+            "wikiId": "npc-a-myconid-prince",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2648,
+        "payloadHash": "d8caf74cfe191bac0148be74b0df5d2137d9e44b31db1401f111cdb7dcaeffbc",
+        "updatedAt": "2026-12-09T07:53:29.294174+00:00",
+        "version": {
+          "map": "glinting-hollow",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2670,
+            "y": 2656,
+            "name": "Icecore",
+            "note": "Roams around the ice lake",
+            "wiki": "https://monstersandmemories.wiki/npcs/icecore",
+            "bounty": "npc-icecore",
+            "wikiId": "npc-icecore",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2649,
+        "payloadHash": "7649e43b3f059a2294226608737726c7dafb8bfc7383dce18441c5ae697b73c0",
+        "updatedAt": "2026-12-09T07:53:29.293936+00:00",
+        "version": {
+          "map": "glinting-hollow",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1112,
+            "y": 2897,
+            "name": "Sylvara Winterveil",
+            "note": "Three spawn in a row near tree, by the sloped wall",
+            "wiki": "https://monstersandmemories.wiki/npcs/sylvara-winterveil",
+            "bounty": "npc-sylvara-winterveil",
+            "wikiId": "npc-sylvara-winterveil",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2650,
+        "payloadHash": "9c55cdb9499b5c9b2c1cb3c629f3919b02aeb8741dce19b529a4f7cdd8695d53",
+        "updatedAt": "2026-12-09T07:53:29.293668+00:00",
+        "version": {
+          "map": "glinting-hollow",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3025,
+            "y": 2401,
+            "name": "an iceweb matriarch",
+            "note": "Can spawn multiple places, but often the same area as Hrask",
+            "wiki": "https://monstersandmemories.wiki/npcs/an-iceweb-matriarch",
+            "bounty": "npc-an-iceweb-matriarch",
+            "wikiId": "npc-an-iceweb-matriarch",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2651,
+        "payloadHash": "a2bca055221c1afff878fa1f8a25428adb370977d88c287c0a77398ff5c06aa1",
+        "updatedAt": "2026-12-09T07:53:29.29517+00:00",
+        "version": {
+          "map": "grimtide-sanctum",
+          "level": "floor-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1780,
+            "y": 2153,
+            "name": "Venomfang",
+            "note": "Water pit under broken bridge",
+            "wiki": "https://monstersandmemories.wiki/npcs/venomfang",
+            "level": "floor-1",
+            "bounty": "npc-venomfang",
+            "wikiId": "npc-venomfang",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2653,
+        "payloadHash": "535536ab35ba73f47e3f751800d5e2f125d4429aa258950d9f746a7f63dc9a33",
+        "updatedAt": "2026-12-09T07:53:29.288326+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-1680",
+          "payload": {
+            "from": {
+              "x": 2255,
+              "y": 4256,
+              "name": "Baron Mhyrlus",
+              "note": "Cons dark blue at 59. mycothane slaver is PH",
+              "level": "city",
+              "ambush": false,
+              "category": "Named mob"
+            },
+            "name": "Baron Mhyrlus",
+            "wiki": "https://monstersandmemories.wiki/npcs/baron-mhyrlus",
+            "wikiId": "npc-baron-mhyrlus"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2654,
+        "payloadHash": "387269b7a7b6080133b46d7461d09a86521b19d60c8599aea63fd576c100b1f6",
+        "updatedAt": "2026-12-09T07:53:29.287623+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "miral-the-dark-elf",
+          "payload": {
+            "from": {
+              "x": 4128,
+              "y": 4099,
+              "name": "Miral the Dark Elf",
+              "note": "quest npc",
+              "level": "city",
+              "category": "Quest NPC"
+            },
+            "name": "Miral the Dark Elf",
+            "wiki": "https://monstersandmemories.wiki/npcs/miral-the-dark-elf",
+            "wikiId": "npc-miral-the-dark-elf"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2655,
+        "payloadHash": "d3f830ad6ebd1ed28bd7c4f10f08a3ebddb117818d6445b1ab8709f6cd0f3f53",
+        "updatedAt": "2026-12-09T07:53:29.283472+00:00",
+        "version": {
+          "map": "glass-flats",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3709,
+            "y": 5589,
+            "name": "Esaneq",
+            "note": "Also seen here.",
+            "wiki": "https://monstersandmemories.wiki/npcs/esaneq",
+            "ambush": false,
+            "wikiId": "npc-esaneq",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2657,
+        "payloadHash": "8db33a3425880210b64a89d5d83d6b74cae878de1e2e8921dc0ca388b134b4a6",
+        "updatedAt": "2026-12-09T07:53:29.29751+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2824,
+            "y": 10073,
+            "name": "Rowan",
+            "note": "dwarf BM npc",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2659,
+        "payloadHash": "f5016349414e65dd81d37d263fc878818cdbae58b711da332959d79ab90f8998",
+        "updatedAt": "2026-12-09T07:53:29.297299+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2070",
+          "payload": {
+            "from": {
+              "name": "Sand Giants",
+              "shape": {
+                "form": "rect",
+                "kind": "area",
+                "points": [
+                  [
+                    5883,
+                    7411
+                  ],
+                  [
+                    6808,
+                    7411
+                  ],
+                  [
+                    6808,
+                    9823
+                  ],
+                  [
+                    5883,
+                    9823
+                  ]
+                ]
+              }
+            },
+            "name": "Sand Giants",
+            "shape": null
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2660,
+        "payloadHash": "157bfaea33800a8d1aecb77dbe419cf70dc4acc6cd941484ff3b6eb30218218a",
+        "updatedAt": "2026-12-09T07:53:29.299745+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4374,
+            "y": 3610,
+            "name": "Freysia Riftrend",
+            "note": "On top of the building, take the stairs outside to go up",
+            "wiki": "https://monstersandmemories.wiki/npcs/freysia-riftrend",
+            "level": "lower",
+            "bounty": "npc-1790076526837-p25e2",
+            "wikiId": "npc-1790076526837-p25e2",
+            "category": "Notable NPC"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2661,
+        "payloadHash": "9cee05d467416c7489e8ee1f83930c0fdb6d725906cf539e140d8cd5579b38fe",
+        "updatedAt": "2026-12-09T07:53:29.284329+00:00",
+        "version": {
+          "map": "fallen-pass",
+          "level": "ground",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1079,
+            "y": 2415,
+            "name": "Taskmaster Nor'Tap",
+            "note": "Spawns from any of the taskmasters at the rat camps.",
+            "wiki": "https://monstersandmemories.wiki/npcs/taskmaster-nortap",
+            "level": "ground",
+            "ambush": false,
+            "levels": [
+              41,
+              41
+            ],
+            "wikiId": "npc-taskmaster-nortap",
+            "category": "Named mob"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2663,
+        "payloadHash": "54a2ff7b94fdb601182592af36c956e1358932b349e13076a1939ca095df0324",
+        "updatedAt": "2026-12-09T07:53:29.296527+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4492,
+            "y": 1245,
+            "name": "Stairs to keep floor -2",
+            "note": "",
+            "level": "level-3",
+            "travel": "Stairs",
+            "toLevel": "level-4",
+            "category": "Stairs",
+            "toMarker": "community-1510"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2666,
+        "payloadHash": "dd1ab24498209f89445dd37b0cfc98e244f7fa5e9d031ceb525ec07ce8400fc5",
+        "updatedAt": "2026-12-09T07:53:29.299499+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4589,
+            "y": 4720,
+            "name": "Underwater Passage to Secret area",
+            "note": "",
+            "level": "lower",
+            "category": "Secret"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2667,
+        "payloadHash": "8b6461c495109424f894ab992f186ddec7cdd74b7ce09d844169db7d6b40937d",
+        "updatedAt": "2026-12-09T07:53:29.299317+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-556",
+          "payload": {
+            "from": {
+              "x": 4488,
+              "y": 3692,
+              "name": "Korien Nock",
+              "note": "",
+              "wiki": "https://monstersandmemories.wiki/npcs/korien-nock",
+              "level": "lower",
+              "wikiId": "npc-1790076528774-wcf00",
+              "classes": [
+                "Archer"
+              ],
+              "category": "Class trainer"
+            },
+            "name": "Korien Nock",
+            "trade": "Fletching",
+            "classes": null,
+            "category": "Tradeskill"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2668,
+        "payloadHash": "4c81fd013fb124ac04d75593eeab43789dbce69969019e41d8cfbc0f94248e00",
+        "updatedAt": "2026-12-09T07:53:29.302958+00:00",
+        "version": {
+          "map": "vale-of-zintar",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "lake-notables-najarica",
+          "payload": {
+            "to": [
+              2743,
+              5072
+            ],
+            "from": [
+              3014,
+              5311
+            ],
+            "name": "Najarica",
+            "approximate": false
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2669,
+        "payloadHash": "4d3eabc31153cc9b26e2739237892f83361568ecd32f686c24bb847abfda3736",
+        "updatedAt": "2026-12-09T07:53:29.302901+00:00",
+        "version": {
+          "map": "vale-of-zintar",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "lake-notables",
+          "payload": {
+            "to": [
+              2713,
+              5100
+            ],
+            "from": [
+              2992,
+              5311
+            ],
+            "name": "Mhirunne of Whispers",
+            "approximate": false
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2670,
+        "payloadHash": "3ae6708722a2a4e5fe071f91720b461e9ffed3d0d16ac95cccc57d71c202889e",
+        "updatedAt": "2026-12-09T07:53:29.297118+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "community-2531",
+          "payload": {
+            "to": [
+              5577,
+              1698
+            ],
+            "from": [
+              5373,
+              1807
+            ],
+            "name": "a Witchguard corruptor"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2671,
+        "payloadHash": "24362f3f21749b2c5767a65df1a2f7fcce9014c18b75c5077080446398044fb7",
+        "updatedAt": "2026-12-09T07:53:29.285225+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-2631",
+          "payload": {
+            "from": {
+              "name": "Valias the Fallen",
+              "note": "Level 50 enchanter."
+            },
+            "name": "Valias the Fallen",
+            "note": "Level 50 enchanter. Drops Polished Stud (+4 STA, +3 CHA, +15 Save Disease)."
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2674,
+        "payloadHash": "1ffe4c17c2076f32b5543dc07e9c5b0b89523a5471fd744a4e96e09cf8898a04",
+        "updatedAt": "2026-12-09T07:53:29.240714+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3105,
+            "y": 10905,
+            "name": "A Benu Dhai brother",
+            "note": "With the werejackal elder; werejackals here at night.",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-benu-dhai-brother",
+            "ambush": false,
+            "levels": [
+              40,
+              40
+            ],
+            "wikiId": "npc-a-benu-dhai-brother",
+            "category": "Named mob",
+            "approximate": true
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2675,
+        "payloadHash": "8d363743f1523b793b5a93e923b92116fb21cf2d927b9b0225f0f86260c11efc",
+        "updatedAt": "2026-12-09T07:53:29.240714+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3180,
+            "y": 10960,
+            "name": "A Benu Dhai sister",
+            "note": "With the werejackal elder; werejackals here at night.",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-benu-dhai-sister",
+            "ambush": false,
+            "levels": [
+              40,
+              40
+            ],
+            "wikiId": "npc-a-benu-dhai-sister",
+            "category": "Named mob",
+            "approximate": true
+          },
+          "credit": false
         }
       }
     ]

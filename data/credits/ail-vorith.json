@@ -679,6 +679,10 @@
     {
       "name": "deadmo",
       "what": "moved"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
     }
   ],
   "marker:m-yal-wehear": [
@@ -1243,18 +1247,38 @@
     {
       "name": null,
       "what": "edited"
+    },
+    {
+      "name": "mogbert",
+      "what": "edited"
+    },
+    {
+      "name": "darkhayn",
+      "what": "edited"
     }
   ],
   "marker:community-1681": [
     {
       "name": "mogbert",
       "what": "added"
+    },
+    {
+      "name": "mogbert",
+      "what": "edited"
+    },
+    {
+      "name": "mogbert",
+      "what": "edited"
     }
   ],
   "marker:community-1682": [
     {
       "name": "mogbert",
       "what": "added"
+    },
+    {
+      "name": "mogbert",
+      "what": "edited"
     }
   ],
   "marker:community-1683": [
@@ -1416,6 +1440,22 @@
   "marker:community-2402": [
     {
       "name": "mogbert",
+      "what": "added"
+    }
+  ],
+  "marker:community-2631": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    },
+    {
+      "name": "wakalevy",
+      "what": "edited"
+    }
+  ],
+  "label:community-2638#city": [
+    {
+      "name": "weagleone",
       "what": "added"
     }
   ]

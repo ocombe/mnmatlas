@@ -65,7 +65,9 @@
     "y": 4099,
     "note": "quest npc",
     "community": true,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/miral-the-dark-elf",
+    "wikiId": "npc-miral-the-dark-elf"
   },
   {
     "id": "survival-thirvol",
@@ -3175,28 +3177,34 @@
     "id": "community-1680",
     "community": true,
     "name": "Baron Mhyrlus",
-    "note": "Cons dark blue at 59. mycothane slaver is PH",
+    "note": "Cons dark blue at 59. Mycothane slaver is PH (lv 51-53)",
     "x": 2255,
     "y": 4256,
     "level": "city",
     "category": "Named mob",
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/baron-mhyrlus",
+    "wikiId": "npc-baron-mhyrlus"
   },
   {
     "id": "community-1681",
     "community": true,
-    "name": "Ail'trists",
-    "note": "High level Ail'trist area.  Cons red to lv 34.  Disdain to me and not sure what faction they are.",
+    "name": "Forsaken/Fallen Ail'trists",
+    "note": "High level Forsaken/Fallen Ail'trist area.",
     "x": 2270,
     "y": 4931,
     "level": "city",
-    "category": "Mob camp"
+    "category": "Mob camp",
+    "levels": [
+      47,
+      49
+    ]
   },
   {
     "id": "community-1682",
     "community": true,
-    "name": "fungoids",
-    "note": "Dark Green and Light blue to a lv 34",
+    "name": "Fungoids",
+    "note": "Faction - Ail'vorith Myconid Colony.  Dark Green and Light blue to a lv 34",
     "x": 1520,
     "y": 3362,
     "level": "city",
@@ -3536,5 +3544,20 @@
     "y": 2069,
     "level": "city",
     "category": "Notable NPC"
+  },
+  {
+    "id": "community-2631",
+    "community": true,
+    "name": "Valias the Fallen",
+    "note": "Level 50 enchanter. Drops Polished Stud (+4 STA, +3 CHA, +15 Save Disease).",
+    "x": 1806,
+    "y": 4938,
+    "level": "city",
+    "category": "Named mob",
+    "levels": [
+      50,
+      50
+    ],
+    "ambush": false
   }
 ]

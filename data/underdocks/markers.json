@@ -1109,16 +1109,14 @@
     "id": "community-556",
     "community": true,
     "name": "Korien Nock",
-    "category": "Class trainer",
+    "category": "Tradeskill",
     "note": "",
     "x": 4488,
     "y": 3692,
     "level": "lower",
-    "classes": [
-      "Archer"
-    ],
     "wiki": "https://monstersandmemories.wiki/npcs/korien-nock",
-    "wikiId": "npc-1790076528774-wcf00"
+    "wikiId": "npc-1790076528774-wcf00",
+    "trade": "Fletching"
   },
   {
     "id": "community-557",
@@ -2212,5 +2210,63 @@
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/a-deepcut-tracker",
     "wikiId": "npc-a-deepcut-tracker"
+  },
+  {
+    "id": "community-2625",
+    "community": true,
+    "name": "Apprentice Millen",
+    "note": "Behind desk in The Bucher's Block",
+    "x": 3792,
+    "y": 4110,
+    "level": "lower",
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/apprentice-millen",
+    "wikiId": "npc-apprentice-millen"
+  },
+  {
+    "id": "community-2626",
+    "community": true,
+    "name": "Ebba Dungor",
+    "note": "The Bucher's Bock",
+    "x": 3765,
+    "y": 4107,
+    "level": "lower",
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/ebba-dungor",
+    "wikiId": "npc-ebba-dungor"
+  },
+  {
+    "id": "community-2633",
+    "community": true,
+    "name": "Sister Marwen",
+    "note": "",
+    "x": 5409,
+    "y": 4583,
+    "level": "lower",
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/sister-marwen",
+    "wikiId": "npc-sister-marwen"
+  },
+  {
+    "id": "community-2660",
+    "community": true,
+    "name": "Freysia Riftrend",
+    "note": "On top of the building, take the stairs outside to go up",
+    "x": 4374,
+    "y": 3610,
+    "level": "lower",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/freysia-riftrend",
+    "wikiId": "npc-1790076526837-p25e2"
+  },
+  {
+    "id": "community-2666",
+    "community": true,
+    "name": "Underwater Passage to Secret area",
+    "note": "",
+    "x": 4589,
+    "y": 4720,
+    "level": "lower",
+    "category": "Secret"
   }
 ]

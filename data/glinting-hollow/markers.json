@@ -125,8 +125,57 @@
     "note": "Spawns in north east tunnel",
     "x": 4862,
     "y": 643,
-    "category": "Notable NPC",
+    "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/shadowfunnel",
-    "wikiId": "npc-shadowfunnel"
+    "wikiId": "npc-shadowfunnel",
+    "levels": [
+      43,
+      43
+    ],
+    "ambush": true
+  },
+  {
+    "id": "community-2647",
+    "community": true,
+    "name": "A myconid prince",
+    "note": "Around the mushroom. Three mob spawn",
+    "x": 4590,
+    "y": 2889,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-myconid-prince",
+    "wikiId": "npc-a-myconid-prince"
+  },
+  {
+    "id": "community-2648",
+    "community": true,
+    "name": "Icecore",
+    "note": "Roams around the ice lake",
+    "x": 2670,
+    "y": 2656,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/icecore",
+    "wikiId": "npc-icecore"
+  },
+  {
+    "id": "community-2649",
+    "community": true,
+    "name": "Sylvara Winterveil",
+    "note": "Three spawn in a row near tree, by the sloped wall",
+    "x": 1112,
+    "y": 2897,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/sylvara-winterveil",
+    "wikiId": "npc-sylvara-winterveil"
+  },
+  {
+    "id": "community-2650",
+    "community": true,
+    "name": "an iceweb matriarch",
+    "note": "Can spawn multiple places, but often the same area as Hrask",
+    "x": 3025,
+    "y": 2401,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-iceweb-matriarch",
+    "wikiId": "npc-an-iceweb-matriarch"
   }
 ]

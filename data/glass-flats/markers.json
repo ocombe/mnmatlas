@@ -732,5 +732,28 @@
   "y": 3461,
   "category": "Notable NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/poacher-grukdu"
+ },
+ {
+  "id": "community-2639",
+  "community": true,
+  "name": "Seeker Kahain",
+  "note": "Human, black robes wandering near salt camp. Buffs: Exceptional Spellshield and Sorcerous Mind.",
+  "x": 5726,
+  "y": 6653,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/seeker-kahain",
+  "wikiId": "npc-seeker-kahain"
+ },
+ {
+  "id": "community-2655",
+  "community": true,
+  "name": "Esaneq",
+  "note": "Also seen here.",
+  "x": 3709,
+  "y": 5589,
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/esaneq",
+  "wikiId": "npc-esaneq",
+  "ambush": false
  }
 ]

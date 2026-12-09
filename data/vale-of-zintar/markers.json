@@ -189,25 +189,27 @@
   "id": "lake-notables",
   "name": "Mhirunne of Whispers",
   "category": "Named mob",
-  "x": 2992,
-  "y": 5311,
-  "approximate": true,
+  "x": 2713,
+  "y": 5100,
+  "approximate": false,
   "note": "At the lake camp.",
   "minZoom": 3,
   "wiki": "https://monstersandmemories.wiki/npcs/mhirunne-of-whispers",
-  "wikiId": "npc-mhirunne-of-whispers"
+  "wikiId": "npc-mhirunne-of-whispers",
+  "community": true
  },
  {
   "id": "lake-notables-najarica",
   "name": "Najarica",
   "category": "Named mob",
-  "x": 3014,
-  "y": 5311,
-  "approximate": true,
+  "x": 2743,
+  "y": 5072,
+  "approximate": false,
   "note": "At the lake camp.",
   "minZoom": 3,
   "wiki": "https://monstersandmemories.wiki/npcs/najarica",
-  "wikiId": "npc-najarica"
+  "wikiId": "npc-najarica",
+  "community": true
  },
  {
   "id": "orcs-1",

@@ -4214,5 +4214,61 @@
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/squire-ryland",
     "wikiId": "npc-squire-ryland"
+  },
+  {
+    "id": "community-2640",
+    "community": true,
+    "name": "Ratan",
+    "note": "In the tavern on the water level.",
+    "x": 2253,
+    "y": 1774,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/ratan",
+    "wikiId": "npc-ratan",
+    "ambush": false
+  },
+  {
+    "id": "community-2642",
+    "community": true,
+    "name": "Tansy Farwinds",
+    "note": "",
+    "x": 1679,
+    "y": 2029,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/tansy-farwinds",
+    "wikiId": "npc-tansy-farwinds"
+  },
+  {
+    "id": "community-2643",
+    "community": true,
+    "name": "Vadim Nightsbane",
+    "note": "Inside the room with the hole in the roof",
+    "x": 2240,
+    "y": 1610,
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/vadim-nightsbane",
+    "wikiId": "npc-vadim-nightsbane-night-harbor"
+  },
+  {
+    "id": "community-2644",
+    "community": true,
+    "name": "Seraphina Yngestone",
+    "note": "",
+    "x": 952,
+    "y": 1410,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/seraphina-yngestone",
+    "wikiId": "npc-seraphina-yngestone"
+  },
+  {
+    "id": "community-2645",
+    "community": true,
+    "name": "A crowned skeleton",
+    "note": "",
+    "x": 1246,
+    "y": 1091,
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-crowned-skeleton",
+    "wikiId": "npc-a-crowned-skeleton"
   }
 ]

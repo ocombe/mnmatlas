@@ -683,29 +683,7 @@
    {
     "name": "a sand giant fakir"
    }
-  ],
-  "shape": {
-   "form": "rect",
-   "kind": "area",
-   "points": [
-    [
-     5883,
-     7411
-    ],
-    [
-     6808,
-     7411
-    ],
-    [
-     6808,
-     9823
-    ],
-    [
-     5883,
-     9823
-    ]
-   ]
-  }
+  ]
  },
  {
   "id": "community-2119",
@@ -914,8 +892,8 @@
   "community": true,
   "name": "a Witchguard corruptor",
   "note": "Placeholder for Witchlord Kruurgal",
-  "x": 5373,
-  "y": 1807,
+  "x": 5577,
+  "y": 1698,
   "category": "Notable NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/a-witchguard-corruptor",
   "wikiId": "npc-a-witchguard-corruptor"
@@ -1068,5 +1046,65 @@
     ]
    ]
   }
+ },
+ {
+  "id": "community-2636",
+  "community": true,
+  "name": "a castaway pirate",
+  "note": "",
+  "x": 1781,
+  "y": 5099,
+  "category": "Mob camp",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-castaway-pirate",
+  "mobs": [
+   {
+    "name": "A castaway pirate",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-castaway-pirate",
+    "wikiId": "npc-a-castaway-pirate"
+   }
+  ]
+ },
+ {
+  "id": "community-2657",
+  "community": true,
+  "name": "Rowan",
+  "note": "dwarf BM npc",
+  "x": 2824,
+  "y": 10073,
+  "category": "Notable NPC"
+ },
+ {
+  "id": "community-2674",
+  "community": true,
+  "name": "A Benu Dhai brother",
+  "note": "With the werejackal elder; werejackals here at night.",
+  "x": 3105,
+  "y": 10905,
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-benu-dhai-brother",
+  "wikiId": "npc-a-benu-dhai-brother",
+  "approximate": true,
+  "levels": [
+   40,
+   40
+  ],
+  "ambush": false
+ },
+ {
+  "id": "community-2675",
+  "community": true,
+  "name": "A Benu Dhai sister",
+  "note": "With the werejackal elder; werejackals here at night.",
+  "x": 3180,
+  "y": 10960,
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-benu-dhai-sister",
+  "wikiId": "npc-a-benu-dhai-sister",
+  "approximate": true,
+  "levels": [
+   40,
+   40
+  ],
+  "ambush": false
  }
 ]

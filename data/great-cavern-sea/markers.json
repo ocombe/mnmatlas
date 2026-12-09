@@ -1268,5 +1268,18 @@
   "category": "Quest NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/maren-pike",
   "wikiId": "npc-maren-pike"
+ },
+ {
+  "id": "community-2622",
+  "community": true,
+  "name": "a rubble beetle",
+  "note": "Spawn of 4 a rubble beetle on a 6min Spawn timer, all Lvl 43",
+  "x": 5197,
+  "y": 4560,
+  "category": "Mob camp",
+  "levels": [
+   43,
+   43
+  ]
  }
 ]
