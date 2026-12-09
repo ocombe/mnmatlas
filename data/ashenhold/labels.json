@@ -6,28 +6,30 @@
   {
    "id": "to-evershade-weald",
    "name": "to Evershade Weald",
-   "x": 1240,
-   "y": 1430,
+   "x": 1349,
+   "y": 1216,
    "kind": "exit",
    "priority": 95,
    "minZoom": 0,
    "arrow": "north",
    "toMap": "evershade-weald",
    "toPlace": "community-2571",
-   "level": "outside"
+   "level": "outside",
+   "community": true
   },
   {
    "id": "to-keepers-bight",
    "name": "to Keeper’s Bight",
-   "x": 1640,
-   "y": 5150,
+   "x": 1900,
+   "y": 5519,
    "kind": "exit",
    "priority": 95,
    "minZoom": 0,
    "arrow": "south",
    "toMap": "keepers-bight",
    "toPlace": "community-2572",
-   "level": "outside"
+   "level": "outside",
+   "community": true
   },
   {
    "id": "central-tower",
