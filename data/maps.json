@@ -1572,7 +1572,7 @@
       "maxZoom": 7,
       "coordinateZoom": 5,
       "tileSize": 256,
-      "tileRevision": "v2",
+      "tileRevision": "v3",
       "tilePath": "assets/tiles/ashenhold/outside/{z}/{x}/{y}.webp",
       "markersFile": "data/ashenhold/markers.json",
       "labelsFile": "data/ashenhold/labels.json",
@@ -1621,7 +1621,7 @@
           "maxNativeZoom": 3,
           "maxZoom": 5,
           "coordinateZoom": 3,
-          "tileRevision": "tunnels-v1",
+          "tileRevision": "tunnels-v2",
           "alignmentGroup": "ashenhold-tunnels",
           "tilePath": "assets/tiles/ashenhold/tunnels/{z}/{x}/{y}.webp",
           "defaultView": {
