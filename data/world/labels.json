@@ -76,7 +76,7 @@
    "id": "zone-evershade-weald",
    "name": "Evershade Weald",
    "x": 1568,
-   "y": 296,
+   "y": 341,
    "kind": "zone",
    "priority": 100,
    "toMap": "evershade-weald"
@@ -112,7 +112,7 @@
    "id": "city-faelindral",
    "name": "Faelindral",
    "x": 1628,
-   "y": 229,
+   "y": 274,
    "kind": "zone",
    "priority": 90,
    "toMap": "faelindral"
