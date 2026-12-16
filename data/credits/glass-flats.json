@@ -181,6 +181,10 @@
     {
       "name": "engy8920",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1914": [
@@ -233,6 +237,10 @@
     {
       "name": "diemos85",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2387": [
@@ -260,6 +268,12 @@
     }
   ],
   "marker:community-2655": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    }
+  ],
+  "marker:community-2677": [
     {
       "name": "mogbert",
       "what": "added"

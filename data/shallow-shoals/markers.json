@@ -8,7 +8,9 @@
   "minZoom": 3,
   "approximate": false,
   "note": "Behind a locked gate at Zaedin’s Landing. On a ledge on the north east side of island, accessed through the tunnels under the lighthouse.",
-  "community": true
+  "community": true,
+  "wiki": "https://monstersandmemories.wiki/npcs/a-silver-ledger-appraiser",
+  "wikiId": "npc-a-silver-ledger-appraiser"
  },
  {
   "id": "black-shoals-witchguard",
@@ -60,7 +62,9 @@
   "minZoom": 3,
   "approximate": false,
   "note": "Pirate Island: merchant and quest giver (“Ghost Haul”, “Crates for Zahara”).\nReturning the \"Coded Note\" provides 1silver, and Cossa's Crew and Cossa Pirates faction.",
-  "community": true
+  "community": true,
+  "wiki": "https://monstersandmemories.wiki/npcs/barkeep-glior",
+  "wikiId": "npc-barkeep-glior"
  },
  {
   "id": "werejackal-named",
@@ -73,8 +77,9 @@
   "x": 3150,
   "y": 10900,
   "minZoom": 3,
-  "approximate": true,
-  "note": "Werejackal Island (levels about 42–44), with Sister Elsi."
+  "approximate": false,
+  "note": "Werejackal Island (levels about 42–44), with Sister Elsi.\n\nThrallmaker only spawns at night, triggers spawn of Gidum, the Dark Spirit. Father Rau spawns in the same spot during the day.",
+  "community": true
  },
  {
   "id": "brother-luka",
@@ -85,7 +90,9 @@
   "minZoom": 3,
   "approximate": false,
   "note": "Werejackal Island: “Pelts for the Festival” (30+).",
-  "community": true
+  "community": true,
+  "wiki": "https://monstersandmemories.wiki/npcs/brother-luka",
+  "wikiId": "npc-brother-luka"
  },
  {
   "id": "realtor-wafai",
@@ -95,7 +102,10 @@
   "y": 10380,
   "minZoom": 3,
   "approximate": true,
-  "note": "Player Island: sells housing; a realtor nearby sells housing keys."
+  "note": "Player Island: sells housing; a realtor nearby sells housing keys.",
+  "wiki": "https://monstersandmemories.wiki/npcs/realtor-wafai",
+  "wikiId": "npc-realtor-wafai",
+  "community": true
  },
  {
   "id": "community-735",
@@ -800,7 +810,9 @@
    32,
    32
   ],
-  "ambush": false
+  "ambush": false,
+  "wiki": "https://monstersandmemories.wiki/npcs/finnel-tidehook",
+  "wikiId": "npc-finnel-tidehook"
  },
  {
   "id": "community-2414",
@@ -1068,7 +1080,7 @@
   "id": "community-2657",
   "community": true,
   "name": "Rowan",
-  "note": "dwarf BM npc",
+  "note": "Dwarf.\n\n\"Rowan makes a horrible gurgling sound as his breathing becomes shallower.\"",
   "x": 2824,
   "y": 10073,
   "category": "Notable NPC"
@@ -1101,6 +1113,33 @@
   "wiki": "https://monstersandmemories.wiki/npcs/a-benu-dhai-sister",
   "wikiId": "npc-a-benu-dhai-sister",
   "approximate": true,
+  "levels": [
+   40,
+   40
+  ],
+  "ambush": false
+ },
+ {
+  "id": "community-2692",
+  "community": true,
+  "name": "a Witchguard medicus",
+  "note": "",
+  "x": 5625,
+  "y": 2112,
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-witchguard-medicus",
+  "wikiId": "npc-a-witchguard-medicus"
+ },
+ {
+  "id": "community-2729",
+  "community": true,
+  "name": "Elder Mahir Sultaan",
+  "note": "Zaedin's Landing",
+  "x": 1581,
+  "y": 7096,
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/elder-mahir-sultaan",
+  "wikiId": "npc-elder-mahir-sultaan",
   "levels": [
    40,
    40

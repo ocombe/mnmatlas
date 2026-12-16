@@ -914,7 +914,9 @@
   "levels": [
    22,
    22
-  ]
+  ],
+  "wiki": "https://monstersandmemories.wiki/npcs/an-ashira-packleader",
+  "wikiId": "npc-an-ashira-packleader"
  },
  {
   "id": "community-762",
@@ -1306,8 +1308,8 @@
   "wiki": "https://monstersandmemories.wiki/npcs/balindor-silvertrowel",
   "wikiId": "npc-balindor-silvertrowel",
   "levels": [
-   54,
-   54
+   46,
+   46
   ]
  },
  {
@@ -1664,7 +1666,9 @@
   "note": "Located in the fissure on the far northeast side of SGS.",
   "x": 4127,
   "y": 2007,
-  "category": "Notable NPC"
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-slime-covered-skeleton",
+  "wikiId": "npc-a-slime-covered-skeleton"
  },
  {
   "id": "community-2333",
@@ -1677,6 +1681,18 @@
   "levels": [
    20,
    22
+  ],
+  "mobs": [
+   {
+    "name": "An ashira warrior",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-ashira-warrior",
+    "wikiId": "npc-an-ashira-warrior"
+   },
+   {
+    "name": "An ashira spearthrower",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-ashira-spearthrower",
+    "wikiId": "npc-an-ashira-spearthrower"
+   }
   ]
  },
  {
@@ -1689,5 +1705,38 @@
   "category": "Notable NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/a-goblin-overseer",
   "wikiId": "npc-a-goblin-overseer"
+ },
+ {
+  "id": "community-2680",
+  "community": true,
+  "name": "Wizard Exodus",
+  "note": "",
+  "x": 3926,
+  "y": 8820,
+  "category": "Respawn point"
+ },
+ {
+  "id": "community-2749",
+  "community": true,
+  "name": "Rime elementals",
+  "note": "Inner area behind Pyros Tower, filled with deep rime elementals.",
+  "x": 1570,
+  "y": 1392,
+  "category": "Mob camp",
+  "levels": [
+   59,
+   60
+  ],
+  "shape": {
+   "r": 363,
+   "form": "circle",
+   "kind": "area",
+   "points": [
+    [
+     1570,
+     1392
+    ]
+   ]
+  }
  }
 ]

@@ -69,6 +69,10 @@
     {
       "name": "purebeard",
       "what": "moved"
+    },
+    {
+      "name": "holzweg",
+      "what": "edited"
     }
   ],
   "marker:community-1903": [
@@ -125,12 +129,20 @@
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2444": [
     {
       "name": "kuro_gensui",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2510": [

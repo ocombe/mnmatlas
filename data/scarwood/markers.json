@@ -286,7 +286,14 @@
      5881
     ]
    ]
-  }
+  },
+  "mobs": [
+   {
+    "name": "an Ail'trist Sentry",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-ailtrist-sentry",
+    "wikiId": "npc-an-ail-trist-sentry"
+   }
+  ]
  },
  {
   "id": "community-1903",
@@ -430,12 +437,14 @@
   "x": 5670,
   "y": 5752,
   "category": "Named mob",
-  "ambush": false
+  "ambush": false,
+  "wiki": "https://monstersandmemories.wiki/npcs/teyla-beastbound",
+  "wikiId": "npc-teyla-beastbound"
  },
  {
   "id": "community-2444",
   "community": true,
-  "name": "krev Thisttlebrook",
+  "name": "Krev Thistlehook",
   "note": "Named can spawn out of all \"A Shady Poacher\" Placeholders in area.  this particular one roams and can walk all the way past mountain and out of sight.",
   "x": 2606,
   "y": 444,
@@ -466,7 +475,9 @@
      614
     ]
    ]
-  }
+  },
+  "wiki": "https://monstersandmemories.wiki/npcs/krev-thistlehook",
+  "wikiId": "npc-krev-thistlehook"
  },
  {
   "id": "community-2510",

@@ -5,14 +5,15 @@
     "category": "Stairs",
     "travel": "Stairs",
     "level": "canyon",
-    "x": 2359,
-    "y": 1999,
-    "approximate": true,
+    "x": 2199,
+    "y": 1905,
+    "approximate": false,
     "note": "",
     "toLevel": "basement",
     "toMarker": "ramp-1-basement",
     "direction": "up",
-    "switchOnClick": true
+    "switchOnClick": true,
+    "community": true
   },
   {
     "id": "ramp-2-canyon",
@@ -210,7 +211,9 @@
     "x": 2183,
     "y": 1858,
     "level": "basement",
-    "category": "Notable NPC"
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/red-hands-ellison",
+    "wikiId": "npc-red-hands-ellison"
   },
   {
     "id": "community-1236",
@@ -220,7 +223,9 @@
     "x": 2156,
     "y": 1984,
     "level": "basement",
-    "category": "Notable NPC"
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/andrew-the-framed",
+    "wikiId": "npc-andrew-the-framed"
   },
   {
     "id": "community-1237",
@@ -235,7 +240,9 @@
       15,
       15
     ],
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/ferg-the-filthy",
+    "wikiId": "npc-ferg-the-filthy"
   },
   {
     "id": "community-1238",
@@ -250,7 +257,9 @@
       15,
       15
     ],
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/pragrok-the-pickaxe",
+    "wikiId": "npc-pragrok-the-pickaxe"
   },
   {
     "id": "community-1239",
@@ -265,7 +274,9 @@
       15,
       15
     ],
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/forager-frandrah",
+    "wikiId": "npc-forager-frandrah"
   },
   {
     "id": "community-1240",
@@ -356,7 +367,9 @@
     "x": 2207,
     "y": 2236,
     "level": "ground",
-    "category": "Quest NPC"
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/chaplain-cranely",
+    "wikiId": "npc-chaplain-cranely"
   },
   {
     "id": "community-1214",
@@ -737,9 +750,10 @@
     "x": 2377,
     "y": 2888,
     "level": "basement",
-    "category": "Notable NPC",
+    "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/gurm-the-half-woken",
-    "wikiId": "npc-gurm-the-half-woken"
+    "wikiId": "npc-gurm-the-half-woken",
+    "ambush": false
   },
   {
     "id": "community-1397",
@@ -861,7 +875,13 @@
     "y": 2902,
     "level": "basement",
     "category": "Named mob",
-    "ambush": false
+    "ambush": false,
+    "levels": [
+      25,
+      25
+    ],
+    "wiki": "https://monstersandmemories.wiki/npcs/overseer-midgera",
+    "wikiId": "npc-overseer-midgera"
   },
   {
     "id": "community-2246",
@@ -917,5 +937,72 @@
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/a-calmed-cleanser",
     "wikiId": "npc-a-calmed-cleanser"
+  },
+  {
+    "id": "community-2734",
+    "community": true,
+    "name": "Dakkin the Diabolical",
+    "note": "Up the side ramps next to Enthraller Gnorrah. The placeholder is a cunning controller. Melee: he triples in size for extra damage, blinds, fears and has a poison DoT, and one add joins him every minute.",
+    "x": 2205,
+    "y": 2723,
+    "level": "basement",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/dakkin-the-diabolical",
+    "wikiId": "npc-dakkin-the-diabolical",
+    "levels": [
+      25,
+      25
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2737",
+    "community": true,
+    "name": "an Unheard recruiter",
+    "note": "",
+    "x": 2386,
+    "y": 1755,
+    "level": "ground",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-unheard-recruiter",
+    "wikiId": "npc-an-unheard-recruiter",
+    "ambush": false
+  },
+  {
+    "id": "community-2738",
+    "community": true,
+    "name": "a dirty dissolver",
+    "note": "",
+    "x": 2553,
+    "y": 2080,
+    "level": "ground",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-dirty-dissolver",
+    "wikiId": "npc-a-dirty-dissolver"
+  },
+  {
+    "id": "community-2739",
+    "community": true,
+    "name": "a muscular miner",
+    "note": "",
+    "x": 2332,
+    "y": 2127,
+    "level": "basement",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-muscular-miner",
+    "wikiId": "npc-a-muscular-miner",
+    "ambush": false
+  },
+  {
+    "id": "community-2747",
+    "community": true,
+    "name": "Coralin the Covetous",
+    "note": "Hand the Rotting Digit of the Deft to Blurgh the Blind to summon her; she asks you to kill Tizzix the Torturer. Bring his corpse to Blurgh for Coralin's Contraband, a note that points to the mushroom crates in Elixa the Experimentalist's room. Reward: Band of the Butchered Burglar.",
+    "x": 2570,
+    "y": 2656,
+    "level": "basement",
+    "category": "Quest NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/coralin-the-covetous",
+    "wikiId": "npc-coralin-the-covetous"
   }
 ]

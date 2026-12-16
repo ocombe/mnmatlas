@@ -277,6 +277,10 @@
     {
       "name": ".anduri",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:eastern-cliff-bridge": [
@@ -363,12 +367,20 @@
     {
       "name": ".anduri",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1029": [
     {
       "name": ".anduri",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "label:to-keepers-bight": [
@@ -509,6 +521,10 @@
     {
       "name": "mxhello.",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "label:community-2571": [

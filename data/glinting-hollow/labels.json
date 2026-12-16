@@ -80,6 +80,20 @@
    "note": "Portal back to the Weald.",
    "toMap": "evershade-weald",
    "toPlace": "to-glinting-hollow"
+  },
+  {
+   "id": "community-2425",
+   "community": true,
+   "name": "to Evershade Weald",
+   "note": "Leads out to the dragon skull and acorn in Evershade Weald.",
+   "x": 282,
+   "y": 714,
+   "kind": "exit",
+   "priority": 50,
+   "minZoom": 0,
+   "travel": "Exit",
+   "toMap": "evershade-weald",
+   "toPlace": "to-glinting-hollow"
   }
  ],
  "trainers": []

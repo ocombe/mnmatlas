@@ -31,6 +31,10 @@
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1214": [
@@ -149,18 +153,30 @@
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1236": [
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1237": [
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1238": [
@@ -175,6 +191,10 @@
     {
       "name": null,
       "what": "edited"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1239": [
@@ -185,6 +205,10 @@
     {
       "name": null,
       "what": "moved"
+    },
+    {
+      "name": null,
+      "what": "edited"
     },
     {
       "name": null,
@@ -277,6 +301,10 @@
     {
       "name": "mogbert",
       "what": "moved"
+    },
+    {
+      "name": "tigahawk",
+      "what": "edited"
     }
   ],
   "marker:community-1397": [
@@ -335,6 +363,14 @@
     {
       "name": "nalumah",
       "what": "added"
+    },
+    {
+      "name": "tigahawk",
+      "what": "edited"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2246": [
@@ -347,6 +383,12 @@
     {
       "name": "mogbert",
       "what": "added"
+    }
+  ],
+  "marker:ramp-1-canyon": [
+    {
+      "name": "mogbert",
+      "what": "moved"
     }
   ],
   "marker:community-2272": [
@@ -365,6 +407,36 @@
     {
       "name": "flea.ip",
       "what": "removed"
+    }
+  ],
+  "marker:community-2734": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2737": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2738": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2739": [
+    {
+      "name": "tigahawk",
+      "what": "added"
+    }
+  ],
+  "marker:community-2747": [
+    {
+      "name": "tigahawk",
+      "what": "added"
     }
   ]
 }

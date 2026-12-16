@@ -880,7 +880,9 @@
   "category": "Quest NPC",
   "note": "part of Bard starter quest",
   "x": 2576,
-  "y": 1978
+  "y": 1978,
+  "wiki": "https://monstersandmemories.wiki/npcs/wyrdguard-mithrilvine",
+  "wikiId": "npc-wyrdguard-mithrilvine"
  },
  {
   "id": "community-903",
@@ -1030,7 +1032,9 @@
   "note": "Talk to him at Level 1 to activate Solo ruleset.",
   "x": 1803,
   "y": 2517,
-  "category": "Notable NPC"
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/solitary-londrin",
+  "wikiId": "npc-solitary-londrin"
  },
  {
   "id": "druid-portal",
@@ -1048,7 +1052,9 @@
   "note": "Talk to him at Level 1 to activate the hardcore ruleset.",
   "x": 1829,
   "y": 2509,
-  "category": "Notable NPC"
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/magnificent-yelmyarr",
+  "wikiId": "npc-magnificent-yelmyarr"
  },
  {
   "id": "community-1035",
@@ -1300,6 +1306,7 @@
   "note": "This is the ramp to the cliff road, which leads to the upper level. From there, head north to the moss archway to place the lodestone.",
   "x": 3356,
   "y": 3496,
-  "category": "Quest"
+  "category": "Quest",
+  "wiki": "https://monstersandmemories.wiki/quests/druid-starter-quest-faelindral"
  }
 ]

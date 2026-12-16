@@ -158,7 +158,9 @@
   "approximate": true,
   "note": "",
   "minZoom": 3,
-  "community": true
+  "community": true,
+  "wiki": "https://monstersandmemories.wiki/npcs/nimasu",
+  "wikiId": "npc-nimasu"
  },
  {
   "id": "undead-6-10-1",
@@ -976,7 +978,9 @@
    12,
    12
   ],
-  "ambush": false
+  "ambush": false,
+  "wiki": "https://monstersandmemories.wiki/npcs/leket-the-unchosen",
+  "wikiId": "npc-leket-the-unchosen"
  },
  {
   "id": "wanted-yezkiel-the-gatekeeper",
@@ -1028,8 +1032,8 @@
   "community": true,
   "name": "Head Researcher Aashir",
   "note": "Just before night",
-  "x": 4288,
-  "y": 1417,
+  "x": 4575,
+  "y": 1414,
   "category": "Quest NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/head-researcher-aashir",
   "wikiId": "npc-head-researcher-aashir"
@@ -1092,5 +1096,14 @@
   "category": "Notable NPC",
   "wiki": "https://monstersandmemories.wiki/npcs/snitchy-the-thumbler",
   "wikiId": "npc-snitchy-the-thumbler"
+ },
+ {
+  "id": "community-2679",
+  "community": true,
+  "name": "Wizard Exodus",
+  "note": "",
+  "x": 6695,
+  "y": 2029,
+  "category": "Respawn point"
  }
 ]

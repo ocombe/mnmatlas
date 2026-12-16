@@ -126,9 +126,10 @@
    "priority": 95,
    "minZoom": 3,
    "arrow": "west",
-   "note": "Secret door in the farm courtyard by the river.",
+   "note": "Secret door in the farm courtyard by the river: click the wall to the left of the entrance.",
    "toMap": "grain-cellar",
-   "toPlace": "exit-sungreet-strand"
+   "toPlace": "exit-sungreet-strand",
+   "community": true
   },
   {
    "id": "community-981",

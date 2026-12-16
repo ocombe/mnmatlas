@@ -1733,7 +1733,9 @@
     "category": "Notable NPC",
     "note": "",
     "x": 934,
-    "y": 1602
+    "y": 1602,
+    "wiki": "https://monstersandmemories.wiki/npcs/a-priest-of-relle",
+    "wikiId": "npc-a-priest-of-relle"
   },
   {
     "id": "community-780",
@@ -2495,7 +2497,9 @@
     "note": "NPC for Corpse recovery",
     "x": 1760,
     "y": 1730,
-    "category": "Notable NPC"
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/an-opportunistic-adventurer",
+    "wikiId": "npc-an-opportunistic-adventurer"
   },
   {
     "id": "community-1011",
@@ -3275,16 +3279,6 @@
     "x": 886,
     "y": 1350,
     "category": "Respawn point"
-  },
-  {
-    "id": "community-1526",
-    "community": true,
-    "name": "Wizard Exodus",
-    "note": "Where wiz goes when they cast exodus on the north NH map",
-    "x": 1921,
-    "y": 1041,
-    "category": "Teleporter",
-    "travel": "Teleporter"
   },
   {
     "id": "community-1535",

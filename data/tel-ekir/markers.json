@@ -1340,5 +1340,15 @@
     "wikiId": "npc-colorless-halin-serpent"
    }
   ]
+ },
+ {
+  "id": "community-2681",
+  "community": true,
+  "name": "Wizard Exodus",
+  "note": "Wizard exodus takes you here.",
+  "x": 1752,
+  "y": 2605,
+  "level": "floor-1",
+  "category": "Respawn point"
  }
 ]

@@ -248,7 +248,9 @@
   "y": 2501,
   "approximate": true,
   "note": "For Bard Starter quest",
-  "community": true
+  "community": true,
+  "wiki": "https://monstersandmemories.wiki/npcs/lorinthal-skybranch",
+  "wikiId": "npc-lorinthal-skybranch"
  },
  {
   "id": "lift-traveler-s-down",
@@ -619,7 +621,9 @@
   "note": "part of the Glinting Hollow key quest",
   "x": 1320,
   "y": 747,
-  "category": "Quest NPC"
+  "category": "Quest NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/lilac-latespring",
+  "wikiId": "npc-lilac-latespring"
  },
  {
   "id": "community-1119",
@@ -752,7 +756,9 @@
   "note": "part of Bard starter quest",
   "x": 1851,
   "y": 1555,
-  "category": "Quest NPC"
+  "category": "Quest NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/listener-maplebloom",
+  "wikiId": "npc-listener-maplebloom"
  },
  {
   "id": "community-1144",
@@ -902,7 +908,9 @@
   "note": "",
   "x": 1846,
   "y": 1061,
-  "category": "Notable NPC"
+  "category": "Notable NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/burch-windbreeze",
+  "wikiId": "npc-burch-windbreeze"
  },
  {
   "id": "community-1639",

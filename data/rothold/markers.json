@@ -134,7 +134,7 @@
   {
     "id": "community-1510",
     "community": true,
-    "name": "Stairs to Dinning Hall Floor 1",
+    "name": "Stairs up to the Dining hall (floor -1)",
     "note": "",
     "x": 4516,
     "y": 1254,
@@ -142,12 +142,13 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-3",
-    "direction": "up"
+    "direction": "up",
+    "toMarker": "community-2663"
   },
   {
     "id": "community-1511",
     "community": true,
-    "name": "Stairs up to lvl 3",
+    "name": "Stairs up to floor -3",
     "note": "",
     "x": 4233,
     "y": 1522,
@@ -155,7 +156,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-5",
-    "direction": "up"
+    "direction": "up",
+    "toMarker": "community-2634"
   },
   {
     "id": "community-1512",
@@ -574,7 +576,7 @@
   {
     "id": "community-2634",
     "community": true,
-    "name": "Stairs to Crypt",
+    "name": "Stairs down to Crypt Hall",
     "note": "",
     "x": 4205,
     "y": 1621,
@@ -582,7 +584,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-4",
-    "toMarker": "community-1511"
+    "toMarker": "community-1511",
+    "direction": "down"
   },
   {
     "id": "community-2635",
@@ -597,7 +600,7 @@
   {
     "id": "community-2663",
     "community": true,
-    "name": "Stairs to keep floor -2",
+    "name": "Stairs down to floor -2",
     "note": "",
     "x": 4492,
     "y": 1245,
@@ -605,6 +608,312 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-4",
-    "toMarker": "community-1510"
+    "toMarker": "community-1510",
+    "direction": "down"
+  },
+  {
+    "id": "community-2558",
+    "community": true,
+    "name": "Ramp down to the mushroom cave",
+    "note": "Safe cave to go AFK. The climbing root up to Keep floor 0 starts here.",
+    "x": 4608,
+    "y": 1640,
+    "level": "level-4",
+    "category": "Stairs",
+    "toLevel": "level-5",
+    "toMarker": "climbing-root-5",
+    "direction": "down"
+  },
+  {
+    "id": "community-2562",
+    "community": true,
+    "name": "Hidden wall",
+    "note": "Next to the stairs up to the Keg room.",
+    "x": 4297,
+    "y": 1734,
+    "level": "level-5",
+    "category": "Secret"
+  },
+  {
+    "id": "community-2664",
+    "community": true,
+    "name": "Stairwell down",
+    "note": "Leads to a floor that is not on this map yet.",
+    "x": 4224,
+    "y": 1489,
+    "level": "level-3",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "direction": "down"
+  },
+  {
+    "id": "community-2697",
+    "community": true,
+    "name": "Hidden pit to jail cells",
+    "note": "Drops you into the jail area on floor -3.",
+    "x": 4059,
+    "y": 1568,
+    "level": "level-3",
+    "category": "Trap"
+  },
+  {
+    "id": "community-2698",
+    "community": true,
+    "name": "Pit trap landing",
+    "note": "The pit trap on floor -1 drops you here.",
+    "x": 4075,
+    "y": 1577,
+    "level": "level-5",
+    "category": "Trap"
+  },
+  {
+    "id": "community-2699",
+    "community": true,
+    "name": "Hidden keg passage",
+    "note": "One of the kegs hides a passage.",
+    "x": 4396,
+    "y": 1707,
+    "level": "level-4",
+    "category": "Secret"
+  },
+  {
+    "id": "community-2700",
+    "community": true,
+    "name": "Stairs up to floor -2",
+    "note": "",
+    "x": 4428,
+    "y": 1772,
+    "level": "level-5",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-4",
+    "direction": "up"
+  },
+  {
+    "id": "community-2701",
+    "community": true,
+    "name": "Stairs down to floor -3",
+    "note": "",
+    "x": 4467,
+    "y": 1813,
+    "level": "level-4",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-5",
+    "direction": "down"
+  },
+  {
+    "id": "community-2702",
+    "community": true,
+    "name": "Stairs up to floor -1",
+    "note": "",
+    "x": 4416,
+    "y": 1809,
+    "level": "level-4",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-3",
+    "direction": "up"
+  },
+  {
+    "id": "community-2703",
+    "community": true,
+    "name": "Stairs down to floor -2",
+    "note": "",
+    "x": 4433,
+    "y": 1764,
+    "level": "level-3",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-4",
+    "direction": "down"
+  },
+  {
+    "id": "community-2704",
+    "community": true,
+    "name": "Stairs up to Keep floor 0",
+    "note": "",
+    "x": 4397,
+    "y": 1757,
+    "level": "level-3",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-2",
+    "toMarker": "community-1937",
+    "direction": "up"
+  },
+  {
+    "id": "community-2705",
+    "community": true,
+    "name": "Stairs down to the Kitchen (floor -2)",
+    "note": "",
+    "x": 4435,
+    "y": 1632,
+    "level": "level-3",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-4",
+    "direction": "down"
+  },
+  {
+    "id": "community-2706",
+    "community": true,
+    "name": "Stairs up to floor -1",
+    "note": "",
+    "x": 4459,
+    "y": 1636,
+    "level": "level-4",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-3",
+    "direction": "up"
+  },
+  {
+    "id": "community-2709",
+    "community": true,
+    "name": "Stairs up to the Keg room (floor -2)",
+    "note": "",
+    "x": 4317,
+    "y": 1719,
+    "level": "level-5",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-4",
+    "direction": "up"
+  },
+  {
+    "id": "community-2710",
+    "community": true,
+    "name": "Stairs down to floor -3",
+    "note": "",
+    "x": 4341,
+    "y": 1678,
+    "level": "level-4",
+    "category": "Stairs",
+    "travel": "Stairs",
+    "toLevel": "level-5",
+    "direction": "down"
+  },
+  {
+    "id": "community-2711",
+    "community": true,
+    "name": "False Wall",
+    "note": "",
+    "x": 4288,
+    "y": 1581,
+    "level": "level-5",
+    "category": "Secret"
+  },
+  {
+    "id": "community-2712",
+    "community": true,
+    "name": "Root climb - up to floor -1",
+    "note": "",
+    "x": 4094,
+    "y": 1755,
+    "level": "level-5",
+    "category": "Ladder",
+    "travel": "Ladder",
+    "toLevel": "level-3",
+    "direction": "up"
+  },
+  {
+    "id": "community-2713",
+    "community": true,
+    "name": "Root climb - down to floor -3",
+    "note": "",
+    "x": 4096,
+    "y": 1700,
+    "level": "level-3",
+    "category": "Ladder",
+    "travel": "Ladder",
+    "toLevel": "level-5",
+    "direction": "down"
+  },
+  {
+    "id": "community-2714",
+    "community": true,
+    "name": "a Valtheris gaoler",
+    "note": "Rothold Jail",
+    "x": 4135,
+    "y": 1677,
+    "level": "level-5",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-gaoler",
+    "wikiId": "a Valtheris gaoler",
+    "levels": [
+      45,
+      45
+    ],
+    "ambush": false
+  },
+  {
+    "id": "community-2715",
+    "community": true,
+    "name": "One-way drop to the Rootmind caves",
+    "note": "",
+    "x": 4090,
+    "y": 2553,
+    "level": "level-5",
+    "category": "Passage",
+    "toLevel": "level-1",
+    "toMarker": "community-1360",
+    "oneWay": true
+  },
+  {
+    "id": "community-2716",
+    "community": true,
+    "name": "Waterfall message",
+    "note": "Use /look or /taste on the waterfall.",
+    "x": 3362,
+    "y": 1541,
+    "level": "level-5",
+    "category": "Secret"
+  },
+  {
+    "id": "community-2717",
+    "community": true,
+    "name": "Passage to floor -2",
+    "note": "",
+    "x": 4527,
+    "y": 1854,
+    "level": "level-5",
+    "category": "Passage",
+    "toLevel": "level-4",
+    "way": "Tunnel",
+    "oneWay": false
+  },
+  {
+    "id": "community-2718",
+    "community": true,
+    "name": "Passage to floor -3",
+    "note": "",
+    "x": 4555,
+    "y": 1804,
+    "level": "level-4",
+    "category": "Passage",
+    "toLevel": "level-5",
+    "way": "Tunnel",
+    "oneWay": false
+  },
+  {
+    "id": "community-2721",
+    "community": true,
+    "name": "Hidden Wall",
+    "note": "",
+    "x": 4336,
+    "y": 1287,
+    "level": "level-4",
+    "category": "Secret"
+  },
+  {
+    "id": "community-2722",
+    "community": true,
+    "name": "Pit trap to one way room with a bat",
+    "note": "",
+    "x": 4400,
+    "y": 1310,
+    "level": "level-4",
+    "category": "Trap"
   }
 ]

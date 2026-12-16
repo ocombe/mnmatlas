@@ -97,7 +97,9 @@
     "y": 4476,
     "note": "Hardcore.",
     "community": true,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/magnificent-vhaspire",
+    "wikiId": "npc-magnificent-vhaspire"
   },
   {
     "id": "solitary-vhaldrek",
@@ -107,7 +109,9 @@
     "y": 4466,
     "note": "Solo Self Found.",
     "community": true,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/solitary-vhaldrek",
+    "wikiId": "npc-solitary-vhaldrek"
   },
   {
     "id": "tailoring-ruzzuna",
@@ -117,7 +121,9 @@
     "y": 4403,
     "note": "Tailor in the market.",
     "level": "city",
-    "community": true
+    "community": true,
+    "wiki": "https://monstersandmemories.wiki/npcs/ruzzuna",
+    "wikiId": "npc-ruzzuna"
   },
   {
     "id": "leatherworker-vex",
@@ -353,7 +359,9 @@
     "note": "Downstairs; follow the stairs down.",
     "level": "tunnels",
     "approximate": false,
-    "community": true
+    "community": true,
+    "wiki": "https://monstersandmemories.wiki/npcs/cook-vashuk",
+    "wikiId": "npc-cook-vashuk"
   },
   {
     "id": "nyxia-ak-kin",
@@ -388,7 +396,9 @@
     "y": 3920,
     "note": "",
     "community": true,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/apprentice-esveth",
+    "wikiId": "npc-apprentice-esveth"
   },
   {
     "id": "toilmaster-vorith",
@@ -410,7 +420,9 @@
     "y": 3785,
     "note": "At the bridge.",
     "community": true,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/toilmistress-rallvessa",
+    "wikiId": "npc-toilmistress-rallvessa"
   },
   {
     "id": "community-24",
@@ -807,7 +819,9 @@
     "note": "",
     "x": 4068,
     "y": 2281,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/vaslir-vharkith",
+    "wikiId": "npc-vaslir-vharkith"
   },
   {
     "id": "community-90",
@@ -817,7 +831,9 @@
     "note": "",
     "x": 4169,
     "y": 2331,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/vaslir-kiannes",
+    "wikiId": "npc-vaslir-kiannes"
   },
   {
     "id": "community-91",
@@ -827,7 +843,9 @@
     "note": "",
     "x": 4199,
     "y": 2390,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/vaslir-maryn",
+    "wikiId": "npc-vaslir-maryn"
   },
   {
     "id": "community-225",
@@ -871,7 +889,9 @@
     "x": 4013,
     "y": 2556,
     "trade": "Fishing",
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/deepfisher-garina",
+    "wikiId": "npc-deepfisher-garina"
   },
   {
     "id": "community-232",
@@ -1151,7 +1171,9 @@
     "note": "",
     "x": 3426,
     "y": 2762,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/glaeron-kestel",
+    "wikiId": "npc-glaeron-kes-tel"
   },
   {
     "id": "community-381",
@@ -1246,7 +1268,9 @@
     "note": "",
     "x": 3910,
     "y": 6224,
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/laeran-birchshade",
+    "wikiId": "npc-laeran-birchshade"
   },
   {
     "id": "community-428",
@@ -1337,7 +1361,7 @@
     "community": true,
     "name": "Nyxa'ira",
     "category": "Named mob",
-    "note": "Found in pool room after clearing room several times, drops balanced chain hood.",
+    "note": "Found in the pool room after clearing it several times. Drops the Balanced Chain Hood and the Mana Focus (range slot, +4 INT, +15 mana).",
     "x": 3132,
     "y": 4549,
     "levels": [
@@ -1633,7 +1657,9 @@
     "x": 4208,
     "y": 2754,
     "vendor": "Baker",
-    "level": "city"
+    "level": "city",
+    "wiki": "https://monstersandmemories.wiki/npcs/baker-kaelen",
+    "wikiId": "npc-baker-kaelen"
   },
   {
     "id": "community-585",
@@ -3375,9 +3401,10 @@
     "x": 2188,
     "y": 2626,
     "level": "city",
-    "category": "Notable NPC",
+    "category": "Named mob",
     "wiki": "https://monstersandmemories.wiki/npcs/bubbles",
-    "wikiId": "npc-bubbles"
+    "wikiId": "npc-bubbles",
+    "ambush": false
   },
   {
     "id": "community-2017",
@@ -3543,13 +3570,15 @@
     "x": 6385,
     "y": 2069,
     "level": "city",
-    "category": "Notable NPC"
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/shrieve-marvok",
+    "wikiId": "npc-shrieve-marvok"
   },
   {
     "id": "community-2631",
     "community": true,
     "name": "Valias the Fallen",
-    "note": "Level 50 enchanter. Drops Polished Stud (+4 STA, +3 CHA, +15 Save Disease).",
+    "note": "Level 50 enchanter. The placeholder is the middle of the three mobs next to the fire.\n\nDrops: Polished Stud (+4 STA, +3 CHA, +15 Save Disease), common. Ancestral Chain Shins (40 AC, +7 WIS, +35 mana), uncommon. Gladiator Great Helm (47 AC, +5 STR, +5 DEX, +2 INT), rare.",
     "x": 1806,
     "y": 4938,
     "level": "city",
@@ -3558,6 +3587,20 @@
       50,
       50
     ],
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/valias-the-fallen",
+    "wikiId": "npc-valias-the-fallen-ail-vorith"
+  },
+  {
+    "id": "community-2740",
+    "community": true,
+    "name": "a bound zephyr",
+    "note": "Tied to AV Residents rep. Stationary NPC.",
+    "x": 4513,
+    "y": 2874,
+    "level": "city",
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/a-bound-zephyr",
+    "wikiId": "npc-a-bound-zephyr"
   }
 ]

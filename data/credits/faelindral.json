@@ -189,6 +189,10 @@
     {
       "name": ".anduri",
       "what": "moved"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1106": [
@@ -233,6 +237,10 @@
     {
       "name": ".anduri",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:wiki-1": [
@@ -357,6 +365,10 @@
     {
       "name": ".anduri",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:wiki-38": [
@@ -473,6 +485,10 @@
     {
       "name": ".anduri",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1639": [

@@ -269,7 +269,9 @@
     "note": "",
     "category": "Tradeskill",
     "community": true,
-    "trade": "Leatherworking"
+    "trade": "Leatherworking",
+    "wiki": "https://monstersandmemories.wiki/npcs/leatherworker-keiros",
+    "wikiId": "npc-leatherworker-keiros"
   },
   {
     "id": "wiki-fletcher-bowyer",
@@ -600,7 +602,9 @@
     "x": 3832,
     "y": 4525,
     "level": "lower",
-    "trade": "Tailoring"
+    "trade": "Tailoring",
+    "wiki": "https://monstersandmemories.wiki/npcs/yasmin-selvar",
+    "wikiId": "npc-yasmin-selvar"
   },
   {
     "id": "community-160",
@@ -630,7 +634,9 @@
     "vendor": "Tailoring vendor",
     "sells": [
       "Materials"
-    ]
+    ],
+    "wiki": "https://monstersandmemories.wiki/npcs/idris-mavri",
+    "wikiId": "npc-idris-mavri"
   },
   {
     "id": "community-147",
@@ -664,7 +670,9 @@
     "note": "On 3rd level across form the Exchange entrance.",
     "x": 3816,
     "y": 4559,
-    "level": "lower"
+    "level": "lower",
+    "wiki": "https://monstersandmemories.wiki/npcs/guild-registrar-underdocks",
+    "wikiId": "npc-guild-registrar-underdocks"
   },
   {
     "id": "community-167",
@@ -713,7 +721,9 @@
     "vendor": "Leather armorer",
     "sells": [
       "Armor"
-    ]
+    ],
+    "wiki": "https://monstersandmemories.wiki/npcs/hilari-hidecraft",
+    "wikiId": "npc-1790076528307-u8xmi"
   },
   {
     "id": "community-157",
@@ -1233,7 +1243,9 @@
     "x": 4189,
     "y": 5373,
     "level": "lower",
-    "trade": "Carpentry / Woodworking"
+    "trade": "Carpentry / Woodworking",
+    "wiki": "https://monstersandmemories.wiki/npcs/helga-hewell",
+    "wikiId": "npc-helga-hewell"
   },
   {
     "id": "community-625",
@@ -1244,7 +1256,9 @@
     "x": 2774,
     "y": 4711,
     "level": "lower",
-    "vendor": "Shady merchant"
+    "vendor": "Shady merchant",
+    "wiki": "https://monstersandmemories.wiki/npcs/swindy",
+    "wikiId": "npc-swindy"
   },
   {
     "id": "community-627",
@@ -1266,7 +1280,9 @@
     "x": 3804,
     "y": 4164,
     "level": "lower",
-    "trade": "Skinning / Tanning"
+    "trade": "Skinning / Tanning",
+    "wiki": "https://monstersandmemories.wiki/npcs/tanner-paluvian",
+    "wikiId": "npc-tanner-paluvian"
   },
   {
     "id": "community-629",
@@ -1362,7 +1378,9 @@
     "note": "Solo Ruleset NPC",
     "x": 3579,
     "y": 4348,
-    "level": "lower"
+    "level": "lower",
+    "wiki": "https://monstersandmemories.wiki/npcs/solitary-tarka",
+    "wikiId": "npc-solitary-tarka"
   },
   {
     "id": "community-645",
@@ -1372,7 +1390,9 @@
     "note": "Hardcore Ruleset NPC",
     "x": 3574,
     "y": 4373,
-    "level": "lower"
+    "level": "lower",
+    "wiki": "https://monstersandmemories.wiki/npcs/magnificent-horgus",
+    "wikiId": "npc-magnificent-horgus"
   },
   {
     "id": "community-646",
@@ -1382,7 +1402,9 @@
     "note": "Self-Found Ruleset NPC",
     "x": 3549,
     "y": 4372,
-    "level": "lower"
+    "level": "lower",
+    "wiki": "https://monstersandmemories.wiki/npcs/surtey-the-pauper",
+    "wikiId": "npc-surtey-the-pauper"
   },
   {
     "id": "community-664",
@@ -1440,7 +1462,9 @@
     "x": 4485,
     "y": 3733,
     "level": "lower",
-    "vendor": "Reagent vendor"
+    "vendor": "Reagent vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/chaltise-elymnar",
+    "wikiId": "npc-chaltise-elymnar"
   },
   {
     "id": "community-1158",
@@ -1699,7 +1723,9 @@
       14,
       14
     ],
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/riddrick-the-cursed",
+    "wikiId": "npc-riddrick-the-cursed"
   },
   {
     "id": "community-1487",
@@ -1809,7 +1835,9 @@
     "category": "Vendor",
     "sells": [
       "Food & drink"
-    ]
+    ],
+    "wiki": "https://monstersandmemories.wiki/npcs/barkeeper-yorvak",
+    "wikiId": "npc-barkeeper-yorvak"
   },
   {
     "id": "community-1833",
@@ -1843,7 +1871,9 @@
     "y": 4967,
     "level": "lower",
     "category": "Vendor",
-    "vendor": "Herbalism vendor"
+    "vendor": "Herbalism vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/clarinda-sageforth",
+    "wikiId": "npc-clarinda-sageforth"
   },
   {
     "id": "community-1861",
@@ -1854,7 +1884,9 @@
     "y": 4908,
     "level": "lower",
     "category": "Vendor",
-    "vendor": "Adventuring supplies"
+    "vendor": "Adventuring supplies",
+    "wiki": "https://monstersandmemories.wiki/npcs/tobbin-tanglefoot",
+    "wikiId": "npc-1790076535161-e3dbw"
   },
   {
     "id": "community-1877",
@@ -2056,7 +2088,9 @@
     "y": 4825,
     "level": "upper",
     "category": "Tradeskill",
-    "trade": "Riding"
+    "trade": "Riding",
+    "wiki": "https://monstersandmemories.wiki/npcs/jorel-farstride",
+    "wikiId": "npc-jorel-farstride"
   },
   {
     "id": "community-2216",
@@ -2104,7 +2138,9 @@
     "y": 656,
     "level": "lower",
     "category": "Named mob",
-    "ambush": false
+    "ambush": false,
+    "wiki": "https://monstersandmemories.wiki/npcs/overseer-magnus",
+    "wikiId": "npc-overseer-magnus"
   },
   {
     "id": "community-2418",
@@ -2268,5 +2304,18 @@
     "y": 4720,
     "level": "lower",
     "category": "Secret"
+  },
+  {
+    "id": "community-2823",
+    "community": true,
+    "name": "Krelvin Faredeil",
+    "note": "Inside Faredeil's Finest on the third level, across from the guild registry.",
+    "x": 3779,
+    "y": 4573,
+    "level": "lower",
+    "category": "Vendor",
+    "wiki": "https://monstersandmemories.wiki/npcs/krelvin-faredeil",
+    "wikiId": "npc-krelvin-faredeil",
+    "vendor": "Shady merchant"
   }
 ]

@@ -95,6 +95,10 @@
     {
       "name": "darkhayn",
       "what": "moved"
+    },
+    {
+      "name": "mogbert",
+      "what": "moved"
     }
   ],
   "marker:community-1003": [
@@ -461,12 +465,20 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2175": [
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2176": [

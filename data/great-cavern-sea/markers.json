@@ -336,7 +336,7 @@
   ],
   "levels": [
    43,
-   45
+   44
   ],
   "shape": {
    "form": "outline",
@@ -655,7 +655,9 @@
   "x": 5571,
   "y": 6613,
   "category": "Vendor",
-  "vendor": "Adventuring supplies"
+  "vendor": "Adventuring supplies",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-port-outfitter",
+  "wikiId": "npc-a-port-outfitter"
  },
  {
   "id": "community-1312",

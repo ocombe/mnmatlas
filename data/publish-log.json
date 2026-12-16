@@ -1,58 +1,5 @@
 [
   {
-    "at": "2026-10-27T20:57:38.009Z",
-    "rows": [
-      {
-        "id": 1587,
-        "payloadHash": "9fa965d0b103ca9b974ae506a4cbc045c192f565f47eb423d6c922341bf8047b",
-        "updatedAt": "2026-10-27T20:56:36.821047+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": "ground",
-          "kind": "move-marker",
-          "target_id": "ratkin-31-40-3",
-          "payload": {
-            "to": [
-              1305,
-              1628
-            ],
-            "from": [
-              1305,
-              1628
-            ],
-            "name": "Ratkin",
-            "approximate": false
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1590,
-        "payloadHash": "8d220e607e0b6f919cd2205b1dd4a0fa6b854a322b7646ede0c5d21a04cca932",
-        "updatedAt": "2026-10-27T20:57:32.066898+00:00",
-        "version": {
-          "map": "fallen-pass",
-          "level": "ground",
-          "kind": "move-marker",
-          "target_id": "bugs-21-25-1",
-          "payload": {
-            "to": [
-              2602,
-              1041
-            ],
-            "from": [
-              2438,
-              1125
-            ],
-            "name": "Beetles",
-            "approximate": false
-          },
-          "credit": false
-        }
-      }
-    ]
-  },
-  {
     "at": "2026-10-27T21:20:57.051Z",
     "rows": [
       {
@@ -21106,6 +21053,3648 @@
             "approximate": true
           },
           "credit": false
+        }
+      }
+    ]
+  },
+  {
+    "at": "2026-12-16T18:07:13.600Z",
+    "rows": [
+      {
+        "id": 2269,
+        "payloadHash": "dba9a5ad5eed07862e0bc2badb26757dba9b08693b499812eaaf6b166c453a86",
+        "updatedAt": "2026-12-16T12:59:22.66313+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "canyon",
+          "kind": "move-marker",
+          "target_id": "ramp-1-canyon",
+          "payload": {
+            "to": [
+              2199,
+              1905
+            ],
+            "from": [
+              2359,
+              1999
+            ],
+            "name": "Ramp - up to the Basement",
+            "approximate": false
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2425,
+        "payloadHash": "3ab2dfdedb1ac4b55a4e215b324f099134b8da719431cff117758d56608efbdd",
+        "updatedAt": "2026-12-16T12:59:22.641151+00:00",
+        "version": {
+          "map": "glinting-hollow",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 282,
+            "y": 714,
+            "name": "to Evershade Weald",
+            "note": "Leads out to the dragon skull and acorn in Evershade Weald.",
+            "toMap": "evershade-weald",
+            "travel": "Exit",
+            "toPlace": "to-glinting-hollow",
+            "category": "Personal",
+            "noteType": "exit"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2558,
+        "payloadHash": "d7936f82e091719e1917f9920a731d7ee7436dfe218e2e10f53fe82f4398cd37",
+        "updatedAt": "2026-12-16T12:59:22.641767+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4608,
+            "y": 1640,
+            "name": "Ramp down to the mushroom cave",
+            "note": "Safe cave to go AFK. The climbing root up to Keep floor 0 starts here.",
+            "level": "level-4",
+            "toLevel": "level-5",
+            "category": "Stairs",
+            "toMarker": "climbing-root-5",
+            "direction": "down"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2562,
+        "payloadHash": "2195f46dd8bfa4ea631c4ed788bc574cd0da40ea01c9fce191636bae19ff461c",
+        "updatedAt": "2026-12-16T12:59:22.641889+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4297,
+            "y": 1734,
+            "name": "Hidden wall",
+            "note": "Next to the stairs up to the Keg room.",
+            "level": "level-5",
+            "category": "Secret"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2664,
+        "payloadHash": "916b69f2dff99949a36e1d32ff6b8f630a325516f17f4e7e7c9e50c512a689ab",
+        "updatedAt": "2026-12-16T12:59:22.642003+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4224,
+            "y": 1489,
+            "name": "Stairwell down",
+            "note": "Leads to a floor that is not on this map yet.",
+            "level": "level-3",
+            "travel": "Stairs",
+            "category": "Stairs",
+            "direction": "down"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2676,
+        "payloadHash": "7738a523aba837da261e1eb8b2f7bc8f6e17683b6af1f2ab3a67a26e93045087",
+        "updatedAt": "2026-12-16T12:59:22.664974+00:00",
+        "version": {
+          "map": "glinting-hollow",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 782,
+            "y": 912,
+            "name": "Wizard Exodus",
+            "note": "Wizard exodus takes you to area 1, middle of the ruins",
+            "category": "Respawn point"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2677,
+        "payloadHash": "06400c123cf77a1e1b86a86587f19c5b6cb35ee9c74257f3761afcf1569cc8f4",
+        "updatedAt": "2026-12-16T12:59:22.665071+00:00",
+        "version": {
+          "map": "glass-flats",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 7409,
+            "y": 7326,
+            "name": "Wizard Exodus",
+            "note": "Wizard exodus spell takes you here.",
+            "category": "Respawn point"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2678,
+        "payloadHash": "73dc1806464caa15343d6f4eccc262c881cdfd8e9fea710aee9df007c5dbacbd",
+        "updatedAt": "2026-12-16T12:59:22.665264+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1526",
+          "payload": {
+            "from": {
+              "x": 1921,
+              "y": 1041,
+              "name": "Wizard Exodus",
+              "note": "Where wiz goes when they cast exodus on the north NH map",
+              "travel": "Teleporter",
+              "category": "Teleporter"
+            },
+            "name": "Wizard Exodus",
+            "reason": "missing",
+            "remove": true
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2679,
+        "payloadHash": "77367360cf8240b31023993bc3592bc8ae9d64a3bf3af76af87b63c767cff78d",
+        "updatedAt": "2026-12-16T12:59:22.665335+00:00",
+        "version": {
+          "map": "shaded-dunes",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 6695,
+            "y": 2029,
+            "name": "Wizard Exodus",
+            "note": "",
+            "category": "Respawn point"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2680,
+        "payloadHash": "d9aa3e1d19f6dc4d20971d8aa179c8c9ec1529ee785e1fd2f67ebf7814e268eb",
+        "updatedAt": "2026-12-16T12:59:22.665701+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3926,
+            "y": 8820,
+            "name": "Wizard Exodus",
+            "note": "",
+            "category": "Respawn point"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2681,
+        "payloadHash": "6f8c8cd622068514ea09cdc638b7a278c4d36dbf5b4e0f33cf4cc7373d37a54e",
+        "updatedAt": "2026-12-16T12:59:22.665797+00:00",
+        "version": {
+          "map": "tel-ekir",
+          "level": "floor-1",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1752,
+            "y": 2605,
+            "name": "Wizard Exodus",
+            "note": "Wizard exodus takes you here.",
+            "level": "floor-1",
+            "category": "Respawn point"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2682,
+        "payloadHash": "ce79b7cb6fdeb4a91b26da44a5ff64d5f91c48ba0012a9c2b2365a1f3cd0c96d",
+        "updatedAt": "2026-12-16T12:59:22.666007+00:00",
+        "version": {
+          "map": "keepers-bight",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1722,
+            "y": 4237,
+            "name": "Secret Path",
+            "note": "Unmarked path up the cliff safe for Deep Elves to get to the river",
+            "category": "Secret"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2683,
+        "payloadHash": "504387ec4ab3aae8f040860a1faad6f9965ef47a8518d60a2af4e4c7c55bdd8e",
+        "updatedAt": "2026-12-16T12:59:22.660299+00:00",
+        "version": {
+          "map": "great-cavern-sea",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1307",
+          "payload": {
+            "from": {
+              "x": 4712,
+              "y": 8171,
+              "mobs": [
+                {
+                  "name": "a ruin bat"
+                }
+              ],
+              "name": "Ruin Bats (West)",
+              "note": "White and Yellow to 43. The bats are NOT social, but are \"Body\" aggressive.",
+              "shape": {
+                "form": "outline",
+                "kind": "area",
+                "points": [
+                  [
+                    4762,
+                    8202
+                  ],
+                  [
+                    4733,
+                    8102
+                  ],
+                  [
+                    4722,
+                    8130
+                  ],
+                  [
+                    4696,
+                    8137
+                  ],
+                  [
+                    4665,
+                    8161
+                  ],
+                  [
+                    4655,
+                    8170
+                  ],
+                  [
+                    4654,
+                    8183
+                  ],
+                  [
+                    4682,
+                    8200
+                  ],
+                  [
+                    4703,
+                    8208
+                  ],
+                  [
+                    4723,
+                    8212
+                  ],
+                  [
+                    4743,
+                    8207
+                  ]
+                ]
+              },
+              "levels": [
+                43,
+                45
+              ],
+              "category": "Mob camp"
+            },
+            "name": "Ruin Bats (West)",
+            "levels": [
+              43,
+              44
+            ]
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2684,
+        "payloadHash": "f023076515d3ec559fe4f8f05efe34c79b4d07162f0861d2ba3ecdf335d569b4",
+        "updatedAt": "2026-12-16T12:59:22.642114+00:00",
+        "version": {
+          "map": "ashenhold",
+          "level": "tunnels",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1592,
+            "y": 972,
+            "name": "Nirina Varros",
+            "note": "In front of the cart at the back wall, behind the bonfire. Several placeholder types.",
+            "wiki": "https://monstersandmemories.wiki/npcs/nirina-varros",
+            "level": "tunnels",
+            "ambush": false,
+            "bounty": "npc-nirina-varros",
+            "wikiId": "npc-nirina-varros",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2685,
+        "payloadHash": "04561eedb3a5dab0d65cfe3d1dce8aa198d7738fe1605429d3bd38a43b6fd838",
+        "updatedAt": "2026-12-16T12:59:22.643692+00:00",
+        "version": {
+          "map": "ashenhold",
+          "level": "outside",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1676,
+            "y": 3545,
+            "name": "Eyzin the Favored",
+            "note": "At the top of the tower.",
+            "wiki": "https://monstersandmemories.wiki/npcs/eyzin-the-favored",
+            "level": "outside",
+            "ambush": false,
+            "bounty": "npc-eyzin-the-favored",
+            "wikiId": "npc-eyzin-the-favored",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2686,
+        "payloadHash": "b8db620fd0d83a09cf02205b82fc884b2dc25df6535ce6a4ab2b2052c2970125",
+        "updatedAt": "2026-12-16T12:59:22.64384+00:00",
+        "version": {
+          "map": "ashenhold",
+          "level": "outside",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1898,
+            "y": 2909,
+            "name": "Violet Bloodember",
+            "note": "Pack of four.",
+            "wiki": "https://monstersandmemories.wiki/npcs/violet-bloodember",
+            "level": "outside",
+            "ambush": false,
+            "bounty": "npc-violet-bloodember-ashenhold",
+            "wikiId": "npc-violet-bloodember-ashenhold",
+            "category": "Named mob"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2687,
+        "payloadHash": "e3e1fcce8f71d557a85acdd1199900a39a94bda37379e9c84f40034b3e3f4ef6",
+        "updatedAt": "2026-12-16T12:59:22.644084+00:00",
+        "version": {
+          "map": "grimtide-sanctum",
+          "level": "floor-1",
+          "kind": "move-label",
+          "target_id": "to-shallow-shoals",
+          "payload": {
+            "to": [
+              1467,
+              2729
+            ],
+            "from": [
+              690,
+              2210
+            ],
+            "name": "to Shallow Shoals"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2688,
+        "payloadHash": "1547d0e4a48bd1e1906a0540e1fdd54151bf699201bda6077b938995758a3710",
+        "updatedAt": "2026-12-16T12:59:22.660535+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-2060",
+          "payload": {
+            "from": {
+              "x": 2188,
+              "y": 2626,
+              "name": "Bubbles",
+              "note": "",
+              "wiki": "https://monstersandmemories.wiki/npcs/bubbles",
+              "level": "city",
+              "wikiId": "npc-bubbles",
+              "category": "Notable NPC"
+            },
+            "name": "Bubbles",
+            "ambush": false,
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2689,
+        "payloadHash": "c9495e0d4cbb5fc90aebc1a261f4c105b9b6a0790d6f64e50581344f23d4a057",
+        "updatedAt": "2026-12-16T12:59:22.644342+00:00",
+        "version": {
+          "map": "grimtide-sanctum",
+          "level": "floor-3",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2967,
+            "y": 4489,
+            "name": "Ghostodon",
+            "note": "A giant ghost shark. There are Sacrifice adds which if consumed by Ghostodon give a feeding frenzy buff which increases attack speed and physical damage. There is also a chance for a Spectral Shark add.",
+            "wiki": "https://monstersandmemories.wiki/npcs/ghostodon",
+            "level": "floor-3",
+            "ambush": false,
+            "bounty": "npc-ghostodon",
+            "wikiId": "npc-ghostodon",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2690,
+        "payloadHash": "eac39f9b9f869f735f908472d4e4c11b22b73cb913c32c534c0f56553f553fb5",
+        "updatedAt": "2026-12-16T12:59:22.661045+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "werejackal-named",
+          "payload": {
+            "to": [
+              3150,
+              10900
+            ],
+            "from": [
+              3150,
+              10900
+            ],
+            "name": "Gidum, the Dark Spirit; Thrallmaker Zladen; Father Rau",
+            "approximate": false
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2691,
+        "payloadHash": "9174cb7ebb2413adf9a4c05bc2f79a3908166f7abed1568e23ca799b87d523da",
+        "updatedAt": "2026-12-16T12:59:22.661294+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "werejackal-named",
+          "payload": {
+            "from": {
+              "x": 3150,
+              "y": 10900,
+              "name": "Gidum, the Dark Spirit; Thrallmaker Zladen; Father Rau",
+              "note": "Werejackal Island (levels about 42–44), with Sister Elsi.",
+              "levels": [
+                43,
+                43
+              ],
+              "minZoom": 3,
+              "category": "Named mob",
+              "approximate": true
+            },
+            "name": "Gidum, the Dark Spirit; Thrallmaker Zladen; Father Rau",
+            "note": "Werejackal Island (levels about 42–44), with Sister Elsi.\n\nThrallmaker only spawns at night, triggers spawn of Gidum, the Dark Spirit. Father Rau spawns in the same spot during the day."
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2692,
+        "payloadHash": "8c585b2b7d8ebde43b0953c4c1f2979296fc35680012ed557e143a32492ed9dd",
+        "updatedAt": "2026-12-16T12:59:22.66137+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 5625,
+            "y": 2112,
+            "name": "a Witchguard medicus",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-witchguard-medicus",
+            "bounty": "npc-a-witchguard-medicus",
+            "wikiId": "npc-a-witchguard-medicus",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2693,
+        "payloadHash": "5695ec8ba7402dd4b4c6cf025b00ba5290da20fec7281038e294eb67ab9e839e",
+        "updatedAt": "2026-12-16T12:59:22.644564+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2333",
+          "payload": {
+            "from": {
+              "name": "Ashira"
+            },
+            "mobs": [
+              {
+                "name": "An ashira warrior",
+                "wiki": "https://monstersandmemories.wiki/npcs/an-ashira-warrior",
+                "wikiId": "npc-an-ashira-warrior"
+              },
+              {
+                "name": "An ashira spearthrower",
+                "wiki": "https://monstersandmemories.wiki/npcs/an-ashira-spearthrower",
+                "wikiId": "npc-an-ashira-spearthrower"
+              }
+            ],
+            "name": "Ashira"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2694,
+        "payloadHash": "320775d3069846357e367187adb2a2a7a5707b6f8aaa8bb4aeaf4806534e4e6f",
+        "updatedAt": "2026-12-16T12:59:22.646086+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-2631",
+          "payload": {
+            "from": {
+              "name": "Valias the Fallen",
+              "note": "Level 50 enchanter. Drops Polished Stud (+4 STA, +3 CHA, +15 Save Disease)."
+            },
+            "name": "Valias the Fallen",
+            "note": "Level 50 enchanter.\n\nDrops: Polished Stud (+4 STA, +3 CHA, +15 Save Disease), common. Ancestral Chain Shins (40 AC, +7 WIS, +35 mana), uncommon. Gladiator Great Helm (47 AC, +5 STR, +5 DEX, +2 INT), rare."
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2695,
+        "payloadHash": "3de4708680cd9739283bdc02cdb98f926d937e84807edb80299f32cf96a8c9f6",
+        "updatedAt": "2026-12-16T12:59:22.647565+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-484",
+          "payload": {
+            "from": {
+              "name": "Nyxa'ira",
+              "note": "Found in pool room after clearing room several times, drops balanced chain hood."
+            },
+            "name": "Nyxa'ira",
+            "note": "Found in the pool room after clearing it several times. Drops the Balanced Chain Hood and the Mana Focus (range slot, +4 INT, +15 mana)."
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2696,
+        "payloadHash": "77a6ee9cc5b813f43ea2edb751154f8d50bd83f9fbe2b30cedfface4a84045e3",
+        "updatedAt": "2026-12-16T12:59:22.663265+00:00",
+        "version": {
+          "map": "shaded-dunes",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "community-1539",
+          "payload": {
+            "to": [
+              4575,
+              1414
+            ],
+            "from": [
+              4288,
+              1417
+            ],
+            "name": "Head Researcher Aashir"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2697,
+        "payloadHash": "e94b9538014bf713ed14f9d9e23d9a22980c2fa0c23775bb424cf2d56968af5d",
+        "updatedAt": "2026-12-16T12:59:22.647788+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4059,
+            "y": 1568,
+            "name": "Hidden pit to jail cells",
+            "note": "Drops you into the jail area on floor -3.",
+            "level": "level-3",
+            "category": "Trap"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2698,
+        "payloadHash": "1dc8f31f2b2259aff87b077b838a7d8811b160e72919508437241b14b3134a7b",
+        "updatedAt": "2026-12-16T12:59:22.647926+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4075,
+            "y": 1577,
+            "name": "Pit trap landing",
+            "note": "The pit trap on floor -1 drops you here.",
+            "level": "level-5",
+            "category": "Trap"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2699,
+        "payloadHash": "410e7abd52533ea5312656315337f0a6570a5228347fc60bb3a784f791f6364c",
+        "updatedAt": "2026-12-16T12:59:22.648167+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4396,
+            "y": 1707,
+            "name": "Hidden keg passage",
+            "note": "One of the kegs hides a passage.",
+            "level": "level-4",
+            "category": "Secret"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2700,
+        "payloadHash": "0249c8ab6b6e49729660a3e259ee2a97683afa55b8b9641ea1a6132e63b20ec6",
+        "updatedAt": "2026-12-16T12:59:22.648294+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4428,
+            "y": 1772,
+            "name": "Stairs up to floor -2",
+            "note": "",
+            "level": "level-5",
+            "travel": "Stairs",
+            "toLevel": "level-4",
+            "category": "Stairs",
+            "direction": "up"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2701,
+        "payloadHash": "13f152820d67dd726f116ec7243c56424e0051acbf052f79329477720f1dcac0",
+        "updatedAt": "2026-12-16T12:59:22.648529+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4467,
+            "y": 1813,
+            "name": "Stairs down to floor -3",
+            "note": "",
+            "level": "level-4",
+            "travel": "Stairs",
+            "toLevel": "level-5",
+            "category": "Stairs",
+            "direction": "down"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2702,
+        "payloadHash": "e1fa31a6e1c5dcbb77a7204fc52d9128ac34cc2275f26125574e89b6d1f18cbb",
+        "updatedAt": "2026-12-16T12:59:22.648666+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4416,
+            "y": 1809,
+            "name": "Stairs up to floor -1",
+            "note": "",
+            "level": "level-4",
+            "travel": "Stairs",
+            "toLevel": "level-3",
+            "category": "Stairs",
+            "direction": "up"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2703,
+        "payloadHash": "6dbeb2b134a9dc74e725c6afd4123264adf6c61bef51951504def30f67d3bd7f",
+        "updatedAt": "2026-12-16T12:59:22.648775+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4433,
+            "y": 1764,
+            "name": "Stairs down to floor -2",
+            "note": "",
+            "level": "level-3",
+            "travel": "Stairs",
+            "toLevel": "level-4",
+            "category": "Stairs",
+            "direction": "down"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2704,
+        "payloadHash": "0b07e556ee0b88bfb2ad5ae3b6ea87db0fd60a96fc63cc61a49e90fa90548093",
+        "updatedAt": "2026-12-16T12:59:22.648879+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4397,
+            "y": 1757,
+            "name": "Stairs up to Keep floor 0",
+            "note": "",
+            "level": "level-3",
+            "travel": "Stairs",
+            "toLevel": "level-2",
+            "category": "Stairs",
+            "toMarker": "community-1937",
+            "direction": "up"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2705,
+        "payloadHash": "6a0e6d04aac60989042ca615237c427b3e44632cdf4a95dc7aff6d1c5ba38d0e",
+        "updatedAt": "2026-12-16T12:59:22.648994+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4435,
+            "y": 1632,
+            "name": "Stairs down to the Kitchen (floor -2)",
+            "note": "",
+            "level": "level-3",
+            "travel": "Stairs",
+            "toLevel": "level-4",
+            "category": "Stairs",
+            "direction": "down"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2706,
+        "payloadHash": "cafb4b30813d6d62c578d54a75fa45e7447cd183961609313d081c57008cfd40",
+        "updatedAt": "2026-12-16T12:59:22.649105+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4459,
+            "y": 1636,
+            "name": "Stairs up to floor -1",
+            "note": "",
+            "level": "level-4",
+            "travel": "Stairs",
+            "toLevel": "level-3",
+            "category": "Stairs",
+            "direction": "up"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2707,
+        "payloadHash": "a196f4db2f47dce7bc132f21fee48670ea93f8b48747cb819802e96e8fa9e04d",
+        "updatedAt": "2026-12-16T12:59:22.649212+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "edit-marker",
+          "target_id": "community-1510",
+          "payload": {
+            "from": {
+              "x": 4516,
+              "y": 1254,
+              "name": "Stairs to Dinning Hall Floor 1",
+              "note": "",
+              "level": "level-4",
+              "travel": "Stairs",
+              "toLevel": "level-3",
+              "category": "Stairs",
+              "direction": "up"
+            },
+            "name": "Stairs up to the Dining hall (floor -1)",
+            "toMarker": "community-2663",
+            "direction": "up"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2708,
+        "payloadHash": "9cc07b7e99a490e3750445b64093261d345ee9b730d42f95335d5bc05bc12df1",
+        "updatedAt": "2026-12-16T12:59:22.649281+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "edit-marker",
+          "target_id": "community-2663",
+          "payload": {
+            "from": {
+              "x": 4492,
+              "y": 1245,
+              "name": "Stairs to keep floor -2",
+              "note": "",
+              "level": "level-3",
+              "travel": "Stairs",
+              "toLevel": "level-4",
+              "category": "Stairs",
+              "toMarker": "community-1510"
+            },
+            "name": "Stairs down to floor -2",
+            "direction": "down"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2709,
+        "payloadHash": "001ae6fc48e3e0ba9b90a393d7ab33912c571811e8b0ae9c9bda6c0222aeb04d",
+        "updatedAt": "2026-12-16T12:59:22.64941+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4317,
+            "y": 1719,
+            "name": "Stairs up to the Keg room (floor -2)",
+            "note": "",
+            "level": "level-5",
+            "travel": "Stairs",
+            "toLevel": "level-4",
+            "category": "Stairs",
+            "direction": "up"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2710,
+        "payloadHash": "f4cbe3b18aed19c871b70376e0b1a65af185ab7ec6396d1595fefd69635a6b5a",
+        "updatedAt": "2026-12-16T12:59:22.64953+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4341,
+            "y": 1678,
+            "name": "Stairs down to floor -3",
+            "note": "",
+            "level": "level-4",
+            "travel": "Stairs",
+            "toLevel": "level-5",
+            "category": "Stairs",
+            "direction": "down"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2711,
+        "payloadHash": "9a4e479b11a46487cd8dc615b40df17a6b45229bb672b3181d42d26760341edb",
+        "updatedAt": "2026-12-16T12:59:22.666114+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4288,
+            "y": 1581,
+            "name": "False Wall",
+            "note": "",
+            "level": "level-5",
+            "category": "Secret"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2712,
+        "payloadHash": "f43c6594f6ed0bd66ad67150ca2cc581e08e50d4444ae5e203987e20ad815d52",
+        "updatedAt": "2026-12-16T12:59:22.649732+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4094,
+            "y": 1755,
+            "name": "Root climb - up to floor -1",
+            "note": "",
+            "level": "level-5",
+            "travel": "Ladder",
+            "toLevel": "level-3",
+            "category": "Ladder",
+            "direction": "up"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2713,
+        "payloadHash": "b2ff39032bd882cb3c91673f7ab4a1b759043529383054b8b031436c3ae65129",
+        "updatedAt": "2026-12-16T12:59:22.650563+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4096,
+            "y": 1700,
+            "name": "Root climb - down to floor -3",
+            "note": "",
+            "level": "level-3",
+            "travel": "Ladder",
+            "toLevel": "level-5",
+            "category": "Ladder",
+            "direction": "down"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2714,
+        "payloadHash": "60a530b0112f4db3901e306fa156fb8430fb7fe7bbfc387e4490fb75a211e115",
+        "updatedAt": "2026-12-16T12:59:22.659461+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4135,
+            "y": 1677,
+            "name": "a Valtheris gaoler",
+            "note": "Rothold Jail",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-valtheris-gaoler",
+            "level": "level-5",
+            "ambush": false,
+            "levels": [
+              45,
+              45
+            ],
+            "wikiId": "a Valtheris gaoler",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2715,
+        "payloadHash": "d5aff73ea438fd0677d1c6c636618f0f6d7143c07e6039ea8eb02eea2a4d8297",
+        "updatedAt": "2026-12-16T12:59:22.650778+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4090,
+            "y": 2553,
+            "name": "One-way drop to the Rootmind caves",
+            "note": "",
+            "level": "level-5",
+            "oneWay": true,
+            "toLevel": "level-1",
+            "category": "Passage",
+            "toMarker": "community-1360"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2716,
+        "payloadHash": "567a257eb934e182c131e6fad7e3dfbe5d21979f8a872b3c1bda97bd043804d0",
+        "updatedAt": "2026-12-16T12:59:22.650968+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3362,
+            "y": 1541,
+            "name": "Waterfall message",
+            "note": "Use /look or /taste on the waterfall.",
+            "level": "level-5",
+            "category": "Secret"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2717,
+        "payloadHash": "23bcf0c9f1f592954603f651fe7cf88b595817f0367c6e215389bf1ed65c0e7d",
+        "updatedAt": "2026-12-16T12:59:22.651352+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4527,
+            "y": 1854,
+            "way": "Tunnel",
+            "name": "Passage to floor -2",
+            "note": "",
+            "level": "level-5",
+            "oneWay": false,
+            "toLevel": "level-4",
+            "category": "Passage"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2718,
+        "payloadHash": "a863a4180e6415e4cd504dbbcc1db29a79b956f7bd543479b3cabafb47ce707a",
+        "updatedAt": "2026-12-16T12:59:22.65159+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4555,
+            "y": 1804,
+            "way": "Tunnel",
+            "name": "Passage to floor -3",
+            "note": "",
+            "level": "level-4",
+            "oneWay": false,
+            "toLevel": "level-5",
+            "category": "Passage"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2719,
+        "payloadHash": "30d95a22e4fc17143de5ba9302c851d5913f91e4ba1a7965c5599d0351b4a9f5",
+        "updatedAt": "2026-12-16T12:59:22.651831+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "edit-marker",
+          "target_id": "community-1511",
+          "payload": {
+            "from": {
+              "x": 4233,
+              "y": 1522,
+              "name": "Stairs up to lvl 3",
+              "note": "",
+              "level": "level-4",
+              "travel": "Stairs",
+              "toLevel": "level-5",
+              "category": "Stairs",
+              "direction": "up"
+            },
+            "name": "Stairs up to floor -3",
+            "toMarker": "community-2634"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2720,
+        "payloadHash": "854a666e632d59e6b8ee034214beb1940d0984d2050a9f489b1f37df9d744219",
+        "updatedAt": "2026-12-16T12:59:22.661119+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "edit-marker",
+          "target_id": "community-2634",
+          "payload": {
+            "from": {
+              "x": 4205,
+              "y": 1621,
+              "name": "Stairs to Crypt",
+              "note": "",
+              "level": "level-5",
+              "travel": "Stairs",
+              "toLevel": "level-4",
+              "category": "Stairs",
+              "toMarker": "community-1511"
+            },
+            "name": "Stairs down to Crypt Hall",
+            "direction": "down"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2721,
+        "payloadHash": "3b7c6ededdf70a94ed78d1aa5aefde59417f0ceeef3dd02a0d361eb57d0d3493",
+        "updatedAt": "2026-12-16T12:59:22.660721+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4336,
+            "y": 1287,
+            "name": "Hidden Wall",
+            "note": "",
+            "level": "level-4",
+            "category": "Secret"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2722,
+        "payloadHash": "b3f7dfeac118a6577071c85e96af04fac41487d2c1552d8efc3bc4224a04b7c5",
+        "updatedAt": "2026-12-16T12:59:22.660935+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4400,
+            "y": 1310,
+            "name": "Pit trap to one way room with a bat",
+            "note": "",
+            "level": "level-4",
+            "category": "Trap"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2724,
+        "payloadHash": "a8023c3d4b3cbf8331f22720dfbfb81d6001f933c2d26b5b044a094a4ce65f79",
+        "updatedAt": "2026-12-16T12:59:22.651972+00:00",
+        "version": {
+          "map": "ashenhold",
+          "level": "tunnels",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 882,
+            "y": 705,
+            "name": "A Sangrel Warlock",
+            "note": "Third tunnel room. The placeholder is a Sangrel bloodraiser.",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-sangrel-warlock",
+            "level": "tunnels",
+            "ambush": false,
+            "wikiId": "npc-a-sangrel-warlock",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2725,
+        "payloadHash": "cf689727a59609891849967132db2b01166f38895003985dd45e1a5d340c3030",
+        "updatedAt": "2026-12-16T12:59:22.652089+00:00",
+        "version": {
+          "map": "ashenhold",
+          "level": "tunnels",
+          "kind": "edit-marker",
+          "target_id": "community-2684",
+          "payload": {
+            "from": {
+              "name": "Nirina Varros",
+              "note": "In front of the cart at the back wall, behind the bonfire. Several placeholder types."
+            },
+            "name": "Nirina Varros",
+            "note": "In front of the cart at the back wall, behind the bonfire. Several placeholder types, including a Sangrel bloodraiser."
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2727,
+        "payloadHash": "153f54d4833d0964793ac46a48b8a6c5fee78c043bb488426736d84adaed3db6",
+        "updatedAt": "2026-12-16T12:59:22.652285+00:00",
+        "version": {
+          "map": "ashenhold",
+          "level": "outside",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1682,
+            "y": 3524,
+            "name": "Ladder - up to the tower loft",
+            "note": "The loft has a lockbox and Eyzin the Favored.",
+            "level": "outside",
+            "travel": "Ladder",
+            "category": "Ladder",
+            "direction": "up"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2728,
+        "payloadHash": "e306fbf859f2e3553256781ee64fa6508df0da8a882d8ec2bc01f6a0f6c37740",
+        "updatedAt": "2026-12-16T12:59:22.652502+00:00",
+        "version": {
+          "map": "ashenhold",
+          "level": "outside",
+          "kind": "edit-marker",
+          "target_id": "community-2686",
+          "payload": {
+            "from": {
+              "name": "Violet Bloodember",
+              "note": "Pack of four.",
+              "category": "Named mob"
+            },
+            "name": "Violet Bloodember",
+            "note": "Pack of four, at the elven spire bonfire. Another player found her south-west of the Central Tower.",
+            "levels": [
+              30,
+              30
+            ]
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2729,
+        "payloadHash": "60ece74b6f2d3730cd673327ba134cf6648ac140cec95ecd2db1813421e62757",
+        "updatedAt": "2026-12-16T12:59:22.664642+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1581,
+            "y": 7096,
+            "name": "Elder Mahir Sultaan",
+            "note": "Zaedin's Landing",
+            "wiki": "https://monstersandmemories.wiki/npcs/elder-mahir-sultaan",
+            "ambush": false,
+            "levels": [
+              40,
+              40
+            ],
+            "wikiId": "npc-elder-mahir-sultaan",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2730,
+        "payloadHash": "e9d48f865adb4375e6e1c9482efeb82cfa4df17c39fc6efe3ed1b8495013655f",
+        "updatedAt": "2026-12-16T12:59:22.65263+00:00",
+        "version": {
+          "map": "ashenhold",
+          "level": "tunnels",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1600,
+            "y": 916,
+            "name": "Crate with Stolen Goods",
+            "note": "/take goods to loot the Stolen Goods. A locked elven box stands nearby; no known use yet.",
+            "level": "tunnels",
+            "category": "Secret"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2731,
+        "payloadHash": "5c249e353aa294929855fd85d05e8213a81c49bcead2e280d02e536d737bc537",
+        "updatedAt": "2026-12-16T12:59:22.66476+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "edit-marker",
+          "target_id": "community-1301",
+          "payload": {
+            "from": {
+              "x": 2377,
+              "y": 2888,
+              "name": "Gurm the Half-Woken",
+              "note": "",
+              "wiki": "https://monstersandmemories.wiki/npcs/gurm-the-half-woken",
+              "level": "basement",
+              "wikiId": "npc-gurm-the-half-woken",
+              "category": "Notable NPC"
+            },
+            "name": "Gurm the Half-Woken",
+            "ambush": false,
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2734,
+        "payloadHash": "160139a8474314e504ca08b85dde39ab0bab65dfd3c647435163ff1e888edcff",
+        "updatedAt": "2026-12-16T12:59:22.65274+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2205,
+            "y": 2723,
+            "name": "Dakkin the Diabolical",
+            "note": "Up the side ramps next to Enthraller Gnorrah. The placeholder is a cunning controller. Melee: he triples in size for extra damage, blinds, fears and has a poison DoT, and one add joins him every minute.",
+            "wiki": "https://monstersandmemories.wiki/npcs/dakkin-the-diabolical",
+            "level": "basement",
+            "ambush": false,
+            "levels": [
+              25,
+              25
+            ],
+            "wikiId": "npc-dakkin-the-diabolical",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2735,
+        "payloadHash": "8e8d82f616088d5d56ba0d35d87ba22b44e142f0d8faa2edeed9e33b874a72ec",
+        "updatedAt": "2026-12-16T12:59:22.664844+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "move-marker",
+          "target_id": "community-1002",
+          "payload": {
+            "to": [
+              971,
+              3906
+            ],
+            "from": [
+              1124,
+              4272
+            ],
+            "name": "Vizier Zarakh"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2736,
+        "payloadHash": "89fda9b2992be1a4caeae9d8d6a1d1069c8797593b3c63e0807499e3234d1462",
+        "updatedAt": "2026-12-16T12:59:22.664911+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "edit-marker",
+          "target_id": "community-2245",
+          "payload": {
+            "from": {
+              "x": 2096,
+              "y": 2902,
+              "name": "Overseer Midgera",
+              "note": "Con'd below my level at 19, presumed 15? since everything else is around that level. Unsure of which was the placeholder, but the named was in the back-left corner of the room.\n\nDropped a neat belt, AC:3 ; STA:+2 ; WIS: +1 ; HP: +15 ; Belt of the Burning Bookkeeper.",
+              "level": "basement",
+              "ambush": false,
+              "category": "Named mob"
+            },
+            "name": "Overseer Midgera",
+            "wiki": "https://monstersandmemories.wiki/npcs/overseer-midgera",
+            "levels": [
+              25,
+              25
+            ]
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2737,
+        "payloadHash": "42af59ca4ba7357ee53371034d6b6b41fe73ac0d83267fb151a101844a82f016",
+        "updatedAt": "2026-12-16T12:59:22.652862+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "ground",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2386,
+            "y": 1755,
+            "name": "an Unheard recruiter",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/an-unheard-recruiter",
+            "level": "ground",
+            "ambush": false,
+            "bounty": "npc-an-unheard-recruiter",
+            "wikiId": "npc-an-unheard-recruiter",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2738,
+        "payloadHash": "d95bb5fb667100af1b729af596986de564ecd475fbab872fc0efe5169c7ed9d1",
+        "updatedAt": "2026-12-16T12:59:22.665162+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "ground",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2553,
+            "y": 2080,
+            "name": "a dirty dissolver",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-dirty-dissolver",
+            "level": "ground",
+            "bounty": "npc-a-dirty-dissolver",
+            "wikiId": "npc-a-dirty-dissolver",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2739,
+        "payloadHash": "9666b09d871a321ef44c33f61371ab7ef79b15c6715227261abfdb38ba80c0cc",
+        "updatedAt": "2026-12-16T12:59:22.652987+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2332,
+            "y": 2127,
+            "name": "a muscular miner",
+            "note": "",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-muscular-miner",
+            "level": "basement",
+            "ambush": false,
+            "bounty": "npc-a-muscular-miner",
+            "wikiId": "npc-a-muscular-miner",
+            "category": "Named mob"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2740,
+        "payloadHash": "214cba86a9d63cfeb7a1d3d1e6bde5ee85be3628f182506b37493d19b0c65246",
+        "updatedAt": "2026-12-16T12:59:22.665455+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 4513,
+            "y": 2874,
+            "name": "a bound zephyr",
+            "note": "Tied to AV Residents rep. Stationary NPC.",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-bound-zephyr",
+            "level": "city",
+            "bounty": "npc-a-bound-zephyr",
+            "wikiId": "npc-a-bound-zephyr",
+            "category": "Notable NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2743,
+        "payloadHash": "2020277ae544d40953369c9f0b251076964568ec5a276e0b38c45cfb3ed2da66",
+        "updatedAt": "2026-12-16T12:59:22.666416+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1606",
+          "payload": {
+            "from": {
+              "x": 1301,
+              "y": 4272,
+              "name": "Balindor Silvertrowel",
+              "note": "",
+              "wiki": "https://monstersandmemories.wiki/npcs/balindor-silvertrowel",
+              "levels": [
+                54,
+                54
+              ],
+              "wikiId": "npc-balindor-silvertrowel",
+              "category": "Named mob"
+            },
+            "name": "Balindor Silvertrowel",
+            "levels": [
+              46,
+              46
+            ]
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2744,
+        "payloadHash": "7f3f41b06f2fc21af4cf18843c48cc6054d8fb19c4d4675f346f6964cf06520e",
+        "updatedAt": "2026-12-16T12:59:22.653096+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "edit-label",
+          "target_id": "to-grain-cellar",
+          "payload": {
+            "from": {
+              "x": 4528,
+              "y": 4882,
+              "kind": "exit",
+              "name": "to Grain Cellar",
+              "note": "Secret door in the farm courtyard by the river.",
+              "arrow": "west",
+              "toMap": "grain-cellar",
+              "minZoom": 3,
+              "toPlace": "exit-sungreet-strand",
+              "priority": 95
+            },
+            "name": "to Grain Cellar",
+            "note": "Secret door in the farm courtyard by the river: click the wall to the left of the entrance."
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2745,
+        "payloadHash": "b39d14d9d0b579f2361e6759d9187f5c2fce46f236c3f1c2ce8969d305bb6dd7",
+        "updatedAt": "2026-12-16T12:59:22.653177+00:00",
+        "version": {
+          "map": "scarwood",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1742",
+          "payload": {
+            "from": {
+              "name": "Ail'trist Cavern Sentries"
+            },
+            "mobs": [
+              {
+                "name": "an Ail'trist Sentry",
+                "wiki": "https://monstersandmemories.wiki/npcs/an-ailtrist-sentry",
+                "wikiId": "npc-an-ail-trist-sentry"
+              }
+            ],
+            "name": "Ail'trist Cavern Sentries"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2746,
+        "payloadHash": "c39a9dce32f81abbce381d559fdef17074b71a00d951db979384b29df1825157",
+        "updatedAt": "2026-12-16T12:59:22.661609+00:00",
+        "version": {
+          "map": "grain-cellar",
+          "level": "cellar",
+          "kind": "move-marker",
+          "target_id": "rais-muzari",
+          "payload": {
+            "to": [
+              3736,
+              2009
+            ],
+            "from": [
+              3468,
+              2564.5
+            ],
+            "name": "Rais Muzari",
+            "approximate": false
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2747,
+        "payloadHash": "1bebe90aa65fcceddad158ecdd92e9baedb18c23a3124525960ab34fd6dedc90",
+        "updatedAt": "2026-12-16T12:59:22.653281+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 2570,
+            "y": 2656,
+            "name": "Coralin the Covetous",
+            "note": "Hand the Rotting Digit of the Deft to Blurgh the Blind to summon her; she asks you to kill Tizzix the Torturer. Bring his corpse to Blurgh for Coralin's Contraband, a note that points to the mushroom crates in Elixa the Experimentalist's room. Reward: Band of the Butchered Burglar.",
+            "wiki": "https://monstersandmemories.wiki/npcs/coralin-the-covetous",
+            "level": "basement",
+            "bounty": "npc-coralin-the-covetous",
+            "wikiId": "npc-coralin-the-covetous",
+            "category": "Quest NPC"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2748,
+        "payloadHash": "4fe412156113848fc3ba5c9b5e00fb8229ae525813f512562bac1a2a8725508f",
+        "updatedAt": "2026-12-16T12:59:22.661678+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-2631",
+          "payload": {
+            "from": {
+              "x": 1806,
+              "y": 4938,
+              "name": "Valias the Fallen",
+              "note": "Level 50 enchanter. Drops Polished Stud (+4 STA, +3 CHA, +15 Save Disease).",
+              "level": "city",
+              "ambush": false,
+              "levels": [
+                50,
+                50
+              ],
+              "category": "Named mob"
+            },
+            "name": "Valias the Fallen",
+            "wiki": "https://monstersandmemories.wiki/npcs/valias-the-fallen",
+            "wikiId": "npc-valias-the-fallen-ail-vorith"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2749,
+        "payloadHash": "b60e57355b8896d33f416bccff3044956b404ddb848d9d8148e54bbca302afdc",
+        "updatedAt": "2026-12-16T12:59:22.653499+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1570,
+            "y": 1392,
+            "name": "Rime elementals",
+            "note": "Inner area behind Pyros Tower, filled with deep rime elementals.",
+            "shape": {
+              "r": 363,
+              "form": "circle",
+              "kind": "area",
+              "points": [
+                [
+                  1570,
+                  1392
+                ]
+              ]
+            },
+            "levels": [
+              59,
+              60
+            ],
+            "category": "Mob camp"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2753,
+        "payloadHash": "e738b850e4c8b9ba8036b870a046a0672a317891e6537efa72b0e40cfdfd114f",
+        "updatedAt": "2026-12-16T12:59:22.630622+00:00",
+        "version": {
+          "map": "scarwood",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2275",
+          "payload": {
+            "from": {
+              "x": 5670,
+              "y": 5752,
+              "name": "Teyla Beastbound",
+              "note": "",
+              "ambush": false,
+              "category": "Named mob"
+            },
+            "name": "Teyla Beastbound",
+            "wiki": "https://monstersandmemories.wiki/npcs/teyla-beastbound",
+            "wikiId": "npc-teyla-beastbound"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2754,
+        "payloadHash": "9c9ba6fd4cb1e920bd3bc763ed41f03c027d34056484f4aab59facde409c7288",
+        "updatedAt": "2026-12-16T12:59:22.631203+00:00",
+        "version": {
+          "map": "scarwood",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2444",
+          "payload": {
+            "from": {
+              "x": 2606,
+              "y": 444,
+              "name": "krev Thisttlebrook",
+              "note": "Named can spawn out of all \"A Shady Poacher\" Placeholders in area.  this particular one roams and can walk all the way past mountain and out of sight.",
+              "shape": {
+                "kind": "path",
+                "loop": false,
+                "points": [
+                  [
+                    2606,
+                    444
+                  ],
+                  [
+                    2818,
+                    1004
+                  ],
+                  [
+                    3362,
+                    870
+                  ],
+                  [
+                    3796,
+                    614
+                  ]
+                ]
+              },
+              "ambush": false,
+              "levels": [
+                36,
+                36
+              ],
+              "category": "Named mob"
+            },
+            "name": "Krev Thistlehook",
+            "wiki": "https://monstersandmemories.wiki/npcs/krev-thistlehook",
+            "wikiId": "npc-krev-thistlehook"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2755,
+        "payloadHash": "0071228e0887ab14cf0efdf52f3b83c0929b10d92be967a861a064ae9d477785",
+        "updatedAt": "2026-12-16T12:59:22.631343+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-162",
+          "payload": {
+            "from": {
+              "x": 3876,
+              "y": 4495,
+              "name": "Idris Mavri",
+              "note": "In tailor room on the top terrace of the citadel across from the High Note",
+              "level": "lower",
+              "sells": [
+                "Materials"
+              ],
+              "vendor": "Tailoring vendor",
+              "category": "Vendor"
+            },
+            "name": "Idris Mavri",
+            "wiki": "https://monstersandmemories.wiki/npcs/idris-mavri",
+            "wikiId": "npc-idris-mavri"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2756,
+        "payloadHash": "4d3fa62bd7748e02a7668ebcc3aefb22fbf0313848b5cf0b5ebf84ab79d46f76",
+        "updatedAt": "2026-12-16T12:59:22.631516+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-146",
+          "payload": {
+            "from": {
+              "x": 3731,
+              "y": 4772,
+              "name": "Hilari Hidecraft",
+              "note": "Leather Armor Vendor",
+              "level": "lower",
+              "sells": [
+                "Armor"
+              ],
+              "vendor": "Leather armorer",
+              "category": "Vendor"
+            },
+            "name": "Hilari Hidecraft",
+            "wiki": "https://monstersandmemories.wiki/npcs/hilari-hidecraft",
+            "wikiId": "npc-1790076528307-u8xmi"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2757,
+        "payloadHash": "26249c2df40bcc186fb9432567245a14ff8f19a1866c64a6c4db0211fc29b56b",
+        "updatedAt": "2026-12-16T12:59:22.631586+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "wiki-leatherworking",
+          "payload": {
+            "from": {
+              "x": 3825,
+              "y": 4215,
+              "name": "Leatherworker Keiros",
+              "note": "",
+              "level": "lower",
+              "trade": "Leatherworking",
+              "category": "Tradeskill",
+              "approximate": true
+            },
+            "name": "Leatherworker Keiros",
+            "wiki": "https://monstersandmemories.wiki/npcs/leatherworker-keiros",
+            "wikiId": "npc-leatherworker-keiros"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2758,
+        "payloadHash": "ae6543fb66c89bc66a6a264cd87959c02777f32a0b277d5dd0b2ba26c6d0b54f",
+        "updatedAt": "2026-12-16T12:59:22.631711+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-159",
+          "payload": {
+            "from": {
+              "x": 3832,
+              "y": 4525,
+              "name": "Yasmin Selvar",
+              "note": "Across from The High Note on the top terrace of the Citadel",
+              "level": "lower",
+              "trade": "Tailoring",
+              "category": "Tradeskill"
+            },
+            "name": "Yasmin Selvar",
+            "wiki": "https://monstersandmemories.wiki/npcs/yasmin-selvar",
+            "wikiId": "npc-yasmin-selvar"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2759,
+        "payloadHash": "af83f2db42feaf919ad80738783503243823f4c735c3b9c1c0b540736341c84b",
+        "updatedAt": "2026-12-16T12:59:22.631846+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-149",
+          "payload": {
+            "from": {
+              "x": 3816,
+              "y": 4559,
+              "name": "Guild Registrar",
+              "note": "On 3rd level across form the Exchange entrance.",
+              "level": "lower",
+              "category": "Guild"
+            },
+            "name": "Guild Registrar",
+            "wiki": "https://monstersandmemories.wiki/npcs/guild-registrar-underdocks",
+            "wikiId": "npc-guild-registrar-underdocks"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2760,
+        "payloadHash": "7759af2d2e2088c43f85a2aeae6c60bedb700e7defe5b81dd1af1832c2f41ad6",
+        "updatedAt": "2026-12-16T12:59:22.631911+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-624",
+          "payload": {
+            "from": {
+              "x": 4189,
+              "y": 5373,
+              "name": "Helga Hewell",
+              "note": "",
+              "level": "lower",
+              "trade": "Carpentry / Woodworking",
+              "category": "Tradeskill"
+            },
+            "name": "Helga Hewell",
+            "wiki": "https://monstersandmemories.wiki/npcs/helga-hewell",
+            "wikiId": "npc-helga-hewell"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2761,
+        "payloadHash": "98f119c06f356319e9db661db0d814e79d0d1ee1e0a26803c8c2459e82ee8dd7",
+        "updatedAt": "2026-12-16T12:59:22.631967+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-625",
+          "payload": {
+            "from": {
+              "x": 2774,
+              "y": 4711,
+              "name": "Swindy",
+              "note": "Honestly not sure what kind of vendor this is, but it was the only one I could find that would buy my gems in the Underdocks.",
+              "level": "lower",
+              "sells": null,
+              "vendor": "Shady merchant",
+              "category": "Vendor"
+            },
+            "name": "Swindy",
+            "wiki": "https://monstersandmemories.wiki/npcs/swindy",
+            "wikiId": "npc-swindy"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2762,
+        "payloadHash": "e9206bbc718daba2e8b1e4aa220cd469746172bf178a6719ee655da6ed04d537",
+        "updatedAt": "2026-12-16T12:59:22.632023+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-628",
+          "payload": {
+            "from": {
+              "x": 3804,
+              "y": 4164,
+              "name": "Tanner Paluvian",
+              "note": "",
+              "level": "lower",
+              "trade": "Skinning / Tanning",
+              "category": "Tradeskill"
+            },
+            "name": "Tanner Paluvian",
+            "wiki": "https://monstersandmemories.wiki/npcs/tanner-paluvian",
+            "wikiId": "npc-tanner-paluvian"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2763,
+        "payloadHash": "79d5fc8475d5d1c26eab3644a1202d2595149ebdc80f94289ef3a97b906b1bcf",
+        "updatedAt": "2026-12-16T12:59:22.632076+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-644",
+          "payload": {
+            "from": {
+              "x": 3579,
+              "y": 4348,
+              "name": "Solitary Tarka",
+              "note": "Solo Ruleset NPC",
+              "level": "lower",
+              "category": "Notable NPC"
+            },
+            "name": "Solitary Tarka",
+            "wiki": "https://monstersandmemories.wiki/npcs/solitary-tarka",
+            "wikiId": "npc-solitary-tarka"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2764,
+        "payloadHash": "fe84ea2529613454108770f7563505b10a5d6d2394842fc34ec5e482cf877e18",
+        "updatedAt": "2026-12-16T12:59:22.632129+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-645",
+          "payload": {
+            "from": {
+              "x": 3574,
+              "y": 4373,
+              "name": "Magnificent Horgus",
+              "note": "Hardcore Ruleset NPC",
+              "level": "lower",
+              "category": "Notable NPC"
+            },
+            "name": "Magnificent Horgus",
+            "wiki": "https://monstersandmemories.wiki/npcs/magnificent-horgus",
+            "wikiId": "npc-magnificent-horgus"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2765,
+        "payloadHash": "f57ede02a0b0086ffc9e5dee38cac97c30cff4e3c21915287ea3e7a02f613a1f",
+        "updatedAt": "2026-12-16T12:59:22.632201+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-646",
+          "payload": {
+            "from": {
+              "x": 3549,
+              "y": 4372,
+              "name": "Surtey the Pauper",
+              "note": "Self-Found Ruleset NPC",
+              "level": "lower",
+              "category": "Notable NPC"
+            },
+            "name": "Surtey the Pauper",
+            "wiki": "https://monstersandmemories.wiki/npcs/surtey-the-pauper",
+            "wikiId": "npc-surtey-the-pauper"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2766,
+        "payloadHash": "14910d1267db65bc13213bb22f770e1b61c6e84ed5840a809de28cfd2b1a8981",
+        "updatedAt": "2026-12-16T12:59:22.632258+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-850",
+          "payload": {
+            "from": {
+              "x": 4485,
+              "y": 3733,
+              "name": "Chaltise Elymnar",
+              "note": "Elementalist Reagent Vendor.",
+              "level": "lower",
+              "sells": null,
+              "vendor": "Reagent vendor",
+              "category": "Vendor"
+            },
+            "name": "Chaltise Elymnar",
+            "wiki": "https://monstersandmemories.wiki/npcs/chaltise-elymnar",
+            "wikiId": "npc-chaltise-elymnar"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2767,
+        "payloadHash": "738e273988ad458aeb3f2179ff8507dd6c9c429d1cd1ad3035abe6ef1876b788",
+        "updatedAt": "2026-12-16T12:59:22.632316+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-1486",
+          "payload": {
+            "from": {
+              "x": 1656,
+              "y": 3624,
+              "name": "Riddrick the Cursed",
+              "note": "Mob for Archer level 8 class quest randomly spawns in one of the caves(or holes). Only unique loot is the head.",
+              "level": "lower",
+              "ambush": false,
+              "levels": [
+                14,
+                14
+              ],
+              "category": "Named mob"
+            },
+            "name": "Riddrick the Cursed",
+            "wiki": "https://monstersandmemories.wiki/npcs/riddrick-the-cursed",
+            "wikiId": "npc-riddrick-the-cursed"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2768,
+        "payloadHash": "20bba72adc22af277a1fc3594c48331824df051234570543a9dd8c43d4374027",
+        "updatedAt": "2026-12-16T12:59:22.632469+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-1832",
+          "payload": {
+            "from": {
+              "x": 4319,
+              "y": 3530,
+              "name": "Barkeeper Yorvak",
+              "note": "",
+              "level": "lower",
+              "sells": [
+                "Food & drink"
+              ],
+              "vendor": null,
+              "category": "Vendor"
+            },
+            "name": "Barkeeper Yorvak",
+            "wiki": "https://monstersandmemories.wiki/npcs/barkeeper-yorvak",
+            "wikiId": "npc-barkeeper-yorvak"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2769,
+        "payloadHash": "123022d86d524ff4905a3d4be8e6ad93e9b5a7a2ec56a92781da9594d071ed24",
+        "updatedAt": "2026-12-16T12:59:22.632624+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-2416",
+          "payload": {
+            "from": {
+              "x": 4543,
+              "y": 656,
+              "name": "Overseer Magnus",
+              "note": "He is on the top floor above (same cavern) as Jorlach the Fearless in the southwest corner. Place holder is a Deepcut overseer.",
+              "level": "lower",
+              "ambush": false,
+              "category": "Named mob"
+            },
+            "name": "Overseer Magnus",
+            "wiki": "https://monstersandmemories.wiki/npcs/overseer-magnus",
+            "wikiId": "npc-overseer-magnus"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2770,
+        "payloadHash": "9f4f8fc120d9d840e721488da410276d95d29c099d05d7838e8ff232aecd8643",
+        "updatedAt": "2026-12-16T12:59:22.632765+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-1860",
+          "payload": {
+            "from": {
+              "x": 2622,
+              "y": 4967,
+              "name": "Clarinda Sageforth",
+              "note": "Herb Pouch 2s 20c, Sickle 27c.",
+              "level": "lower",
+              "sells": null,
+              "vendor": "Herbalism vendor",
+              "category": "Vendor"
+            },
+            "name": "Clarinda Sageforth",
+            "wiki": "https://monstersandmemories.wiki/npcs/clarinda-sageforth",
+            "wikiId": "npc-clarinda-sageforth"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2771,
+        "payloadHash": "2d736555538866e862d8279bc54f869d00d81f9342e73e44437f4047cf5301da",
+        "updatedAt": "2026-12-16T12:59:22.632824+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "edit-marker",
+          "target_id": "community-1861",
+          "payload": {
+            "from": {
+              "x": 2845,
+              "y": 4908,
+              "name": "Tobbin Tanglefoot",
+              "note": "Next to the bank, West Dock.",
+              "level": "lower",
+              "sells": null,
+              "vendor": "Adventuring supplies",
+              "category": "Vendor"
+            },
+            "name": "Tobbin Tanglefoot",
+            "wiki": "https://monstersandmemories.wiki/npcs/tobbin-tanglefoot",
+            "wikiId": "npc-1790076535161-e3dbw"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2772,
+        "payloadHash": "6d38db1df7f4e9ea7e8045ba45d8ebc570def0b921a25ee52344755624bd27bb",
+        "updatedAt": "2026-12-16T12:59:22.63295+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "upper",
+          "kind": "edit-marker",
+          "target_id": "community-2203",
+          "payload": {
+            "from": {
+              "x": 3905,
+              "y": 4825,
+              "name": "Jorel Farstride",
+              "note": "",
+              "level": "upper",
+              "trade": "Riding",
+              "category": "Tradeskill"
+            },
+            "name": "Jorel Farstride",
+            "wiki": "https://monstersandmemories.wiki/npcs/jorel-farstride",
+            "wikiId": "npc-jorel-farstride"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2773,
+        "payloadHash": "cc98351e8a147c1866c62c97f1b266394423416c6cf00125f1cae705f6feedca",
+        "updatedAt": "2026-12-16T12:59:22.633082+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "magnificent-vhaspire",
+          "payload": {
+            "from": {
+              "x": 4807,
+              "y": 4476,
+              "name": "Magnificent Vhaspire",
+              "note": "Hardcore.",
+              "level": "city",
+              "category": "Notable NPC"
+            },
+            "name": "Magnificent Vhaspire",
+            "wiki": "https://monstersandmemories.wiki/npcs/magnificent-vhaspire",
+            "wikiId": "npc-magnificent-vhaspire"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2774,
+        "payloadHash": "4508d2034fd71a1bbe74a80cd13661e10b25c4350c5c471f8d7a282123302730",
+        "updatedAt": "2026-12-16T12:59:22.634509+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "solitary-vhaldrek",
+          "payload": {
+            "from": {
+              "x": 4846,
+              "y": 4466,
+              "name": "Solitary Vhaldrek",
+              "note": "Solo Self Found.",
+              "level": "city",
+              "category": "Notable NPC"
+            },
+            "name": "Solitary Vhaldrek",
+            "wiki": "https://monstersandmemories.wiki/npcs/solitary-vhaldrek",
+            "wikiId": "npc-solitary-vhaldrek"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2775,
+        "payloadHash": "4b66b7bb32bf93010c13a4667468a0a4a67b3ff10a22b48f5ed8217e3d254cfa",
+        "updatedAt": "2026-12-16T12:59:22.634593+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "tailoring-ruzzuna",
+          "payload": {
+            "from": {
+              "x": 4695,
+              "y": 4403,
+              "name": "Tailoring — Ruzzuna",
+              "note": "Tailor in the market.",
+              "level": "city",
+              "trade": null,
+              "category": "Tradeskill"
+            },
+            "name": "Tailoring — Ruzzuna",
+            "wiki": "https://monstersandmemories.wiki/npcs/ruzzuna",
+            "wikiId": "npc-ruzzuna"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2776,
+        "payloadHash": "8ff3da693d148986aa3cfd5ce7581a50f8f025bd28e55b79edd6d2f2f39740d5",
+        "updatedAt": "2026-12-16T12:59:22.634724+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "tunnels",
+          "kind": "edit-marker",
+          "target_id": "cook-vashuk",
+          "payload": {
+            "from": {
+              "x": 490,
+              "y": 219,
+              "name": "Cook Vashuk",
+              "note": "Downstairs; follow the stairs down.",
+              "level": "tunnels",
+              "trade": null,
+              "category": "Tradeskill",
+              "approximate": false
+            },
+            "name": "Cook Vashuk",
+            "wiki": "https://monstersandmemories.wiki/npcs/cook-vashuk",
+            "wikiId": "npc-cook-vashuk"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2777,
+        "payloadHash": "2be63f365dc5873e53306c5417b8a346c7f397130d2eefa031545cb271e7fdb5",
+        "updatedAt": "2026-12-16T12:59:22.635637+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "apprentice-esveth",
+          "payload": {
+            "from": {
+              "x": 4620,
+              "y": 3920,
+              "name": "Apprentice Esveth",
+              "note": "",
+              "level": "city",
+              "category": "Notable NPC"
+            },
+            "name": "Apprentice Esveth",
+            "wiki": "https://monstersandmemories.wiki/npcs/apprentice-esveth",
+            "wikiId": "npc-apprentice-esveth"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2778,
+        "payloadHash": "89a07156cdd791dd689d1cb3098c62ffbbb135133f94abd6611e72dd3a08d6ff",
+        "updatedAt": "2026-12-16T12:59:22.635824+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "toilmistress-rallvessa",
+          "payload": {
+            "from": {
+              "x": 5065,
+              "y": 3785,
+              "name": "Toilmistress Rallvessa",
+              "note": "At the bridge.",
+              "level": "city",
+              "category": "Quest NPC"
+            },
+            "name": "Toilmistress Rallvessa",
+            "wiki": "https://monstersandmemories.wiki/npcs/toilmistress-rallvessa",
+            "wikiId": "npc-toilmistress-rallvessa"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2779,
+        "payloadHash": "c49331810961b7abdb11898553c75cebe376833ed6083bb382d6df7ec46c63e8",
+        "updatedAt": "2026-12-16T12:59:22.636012+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-88",
+          "payload": {
+            "from": {
+              "x": 4068,
+              "y": 2281,
+              "name": "Vaslir Vharkith",
+              "note": "",
+              "level": "city",
+              "category": "Notable NPC"
+            },
+            "name": "Vaslir Vharkith",
+            "wiki": "https://monstersandmemories.wiki/npcs/vaslir-vharkith",
+            "wikiId": "npc-vaslir-vharkith"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2780,
+        "payloadHash": "fe5f5e17a58b4fe32c8b2096a0797085c88fcf9ab502f2a7b5c650550dfe0195",
+        "updatedAt": "2026-12-16T12:59:22.636189+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-90",
+          "payload": {
+            "from": {
+              "x": 4169,
+              "y": 2331,
+              "name": "Vaslir Kiannes",
+              "note": "",
+              "level": "city",
+              "category": "Notable NPC"
+            },
+            "name": "Vaslir Kiannes",
+            "wiki": "https://monstersandmemories.wiki/npcs/vaslir-kiannes",
+            "wikiId": "npc-vaslir-kiannes"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2781,
+        "payloadHash": "30408df5b4bde3b99e119614186fda3579c88e38424eff0673835436089947a6",
+        "updatedAt": "2026-12-16T12:59:22.636335+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-91",
+          "payload": {
+            "from": {
+              "x": 4199,
+              "y": 2390,
+              "name": "Vaslir Maryn",
+              "note": "",
+              "level": "city",
+              "category": "Notable NPC"
+            },
+            "name": "Vaslir Maryn",
+            "wiki": "https://monstersandmemories.wiki/npcs/vaslir-maryn",
+            "wikiId": "npc-vaslir-maryn"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2782,
+        "payloadHash": "2396fa5428daa921c66a0197397e338ff10790063c97e1c289006d189a301353",
+        "updatedAt": "2026-12-16T12:59:22.636425+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-231",
+          "payload": {
+            "from": {
+              "x": 4013,
+              "y": 2556,
+              "name": "Deepfisher Garina",
+              "note": "in the docks area under the city",
+              "level": "city",
+              "trade": "Fishing",
+              "category": "Tradeskill"
+            },
+            "name": "Deepfisher Garina",
+            "wiki": "https://monstersandmemories.wiki/npcs/deepfisher-garina",
+            "wikiId": "npc-deepfisher-garina"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2783,
+        "payloadHash": "d4cf16120545acd61ef74dd200878b8651decd1b6c2b99f61a6d94e1670241fb",
+        "updatedAt": "2026-12-16T12:59:22.636592+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-307",
+          "payload": {
+            "from": {
+              "x": 3426,
+              "y": 2762,
+              "name": "Glaeron Kes'tel",
+              "note": "",
+              "level": "city",
+              "category": "Notable NPC"
+            },
+            "name": "Glaeron Kes'tel",
+            "wiki": "https://monstersandmemories.wiki/npcs/glaeron-kestel",
+            "wikiId": "npc-glaeron-kes-tel"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2784,
+        "payloadHash": "c7cbae05f09b216f948e24342c0c8f0dcdb299cc2b61e089554a838bc0c3c55b",
+        "updatedAt": "2026-12-16T12:59:22.636656+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-423",
+          "payload": {
+            "from": {
+              "x": 3910,
+              "y": 6224,
+              "name": "Laeran Birchshade",
+              "note": "",
+              "level": "city",
+              "category": "Notable NPC"
+            },
+            "name": "Laeran Birchshade",
+            "wiki": "https://monstersandmemories.wiki/npcs/laeran-birchshade",
+            "wikiId": "npc-laeran-birchshade"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2785,
+        "payloadHash": "81ca482cddee266871cc9b30eb056330a774e7a5be5cd29f0c8ea38492c34c56",
+        "updatedAt": "2026-12-16T12:59:22.636883+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-584",
+          "payload": {
+            "from": {
+              "x": 4208,
+              "y": 2754,
+              "name": "Baker Kaelen",
+              "note": "",
+              "level": "city",
+              "sells": null,
+              "vendor": "Baker",
+              "category": "Vendor"
+            },
+            "name": "Baker Kaelen",
+            "wiki": "https://monstersandmemories.wiki/npcs/baker-kaelen",
+            "wikiId": "npc-baker-kaelen"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2786,
+        "payloadHash": "d1624616e2c9394a892a466f54e4bec8dbe0c3db0b1c625b16b6383330c315c3",
+        "updatedAt": "2026-12-16T12:59:22.636945+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-2402",
+          "payload": {
+            "from": {
+              "x": 6385,
+              "y": 2069,
+              "name": "Shrieve Marvok",
+              "note": "",
+              "level": "city",
+              "category": "Notable NPC"
+            },
+            "name": "Shrieve Marvok",
+            "wiki": "https://monstersandmemories.wiki/npcs/shrieve-marvok",
+            "wikiId": "npc-shrieve-marvok"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2787,
+        "payloadHash": "4fe412156113848fc3ba5c9b5e00fb8229ae525813f512562bac1a2a8725508f",
+        "updatedAt": "2026-12-16T12:59:22.637001+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-2631",
+          "payload": {
+            "from": {
+              "x": 1806,
+              "y": 4938,
+              "name": "Valias the Fallen",
+              "note": "Level 50 enchanter. Drops Polished Stud (+4 STA, +3 CHA, +15 Save Disease).",
+              "level": "city",
+              "ambush": false,
+              "levels": [
+                50,
+                50
+              ],
+              "category": "Named mob"
+            },
+            "name": "Valias the Fallen",
+            "wiki": "https://monstersandmemories.wiki/npcs/valias-the-fallen",
+            "wikiId": "npc-valias-the-fallen-ail-vorith"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2788,
+        "payloadHash": "3667827fa60199259e9daeeef26ef7609fa318c64ed27c7ec9a1cc27721574ae",
+        "updatedAt": "2026-12-16T12:59:22.637159+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "edit-marker",
+          "target_id": "community-1235",
+          "payload": {
+            "from": {
+              "x": 2183,
+              "y": 1858,
+              "name": "Red Hands Ellison",
+              "note": "",
+              "level": "basement",
+              "category": "Notable NPC"
+            },
+            "name": "Red Hands Ellison",
+            "wiki": "https://monstersandmemories.wiki/npcs/red-hands-ellison",
+            "wikiId": "npc-red-hands-ellison"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2789,
+        "payloadHash": "a5e2d8c56a933ca5b05a41f766d66d731b508b94dbd6590736a768c493d662f7",
+        "updatedAt": "2026-12-16T12:59:22.637301+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "edit-marker",
+          "target_id": "community-1236",
+          "payload": {
+            "from": {
+              "x": 2156,
+              "y": 1984,
+              "name": "Andrew the Framed",
+              "note": "",
+              "level": "basement",
+              "category": "Notable NPC"
+            },
+            "name": "Andrew the Framed",
+            "wiki": "https://monstersandmemories.wiki/npcs/andrew-the-framed",
+            "wikiId": "npc-andrew-the-framed"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2790,
+        "payloadHash": "823a6a6b0f1848a4c16885400e843b335efb2eae67b08d3f687d7ce53700e7bd",
+        "updatedAt": "2026-12-16T12:59:22.637364+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "edit-marker",
+          "target_id": "community-1237",
+          "payload": {
+            "from": {
+              "x": 2343,
+              "y": 1811,
+              "name": "Ferg the Filthy",
+              "note": "roamer named",
+              "level": "basement",
+              "ambush": false,
+              "levels": [
+                15,
+                15
+              ],
+              "category": "Named mob"
+            },
+            "name": "Ferg the Filthy",
+            "wiki": "https://monstersandmemories.wiki/npcs/ferg-the-filthy",
+            "wikiId": "npc-ferg-the-filthy"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2791,
+        "payloadHash": "0a713503086d36cc702ebb89000e5b3845fb42ad68723b3ab8ba60b59717d0ff",
+        "updatedAt": "2026-12-16T12:59:22.637573+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "edit-marker",
+          "target_id": "community-1238",
+          "payload": {
+            "from": {
+              "x": 2342,
+              "y": 1681,
+              "name": "Pragrok the Pickaxe",
+              "note": "PH is \"a muscular miner\"",
+              "level": "basement",
+              "ambush": false,
+              "levels": [
+                15,
+                15
+              ],
+              "category": "Named mob"
+            },
+            "name": "Pragrok the Pickaxe",
+            "wiki": "https://monstersandmemories.wiki/npcs/pragrok-the-pickaxe",
+            "wikiId": "npc-pragrok-the-pickaxe"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2792,
+        "payloadHash": "12919d7c460d7d3e12f9b056929acd27e0db6a01483ada27505a5454db50cf83",
+        "updatedAt": "2026-12-16T12:59:22.638486+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "edit-marker",
+          "target_id": "community-1239",
+          "payload": {
+            "from": {
+              "x": 2572,
+              "y": 1683,
+              "name": "Forager Frandrah",
+              "note": "\"a human harvester\" (standing, not the kneeling ones) is the PH",
+              "level": "basement",
+              "ambush": false,
+              "levels": [
+                15,
+                15
+              ],
+              "category": "Named mob"
+            },
+            "name": "Forager Frandrah",
+            "wiki": "https://monstersandmemories.wiki/npcs/forager-frandrah",
+            "wikiId": "npc-forager-frandrah"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2793,
+        "payloadHash": "9d247737eaae97966b325e080740f94144e0584b252f198c52f2c3b2d65a4ae9",
+        "updatedAt": "2026-12-16T12:59:22.638565+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "ground",
+          "kind": "edit-marker",
+          "target_id": "community-1213",
+          "payload": {
+            "from": {
+              "x": 2207,
+              "y": 2236,
+              "name": "Chaplain Cranely",
+              "note": "Ask you to combine Sewer Sludge + 1 item in the offering box on the altar, known combination : Enchanted Effigy + Sewer Sludge.",
+              "level": "ground",
+              "category": "Quest NPC"
+            },
+            "name": "Chaplain Cranely",
+            "wiki": "https://monstersandmemories.wiki/npcs/chaplain-cranely",
+            "wikiId": "npc-chaplain-cranely"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2794,
+        "payloadHash": "e1e8e1ae635e358d74c127f42e9796d7ba7114c5ddea9d56020a99df7aa3f87a",
+        "updatedAt": "2026-12-16T12:59:22.653617+00:00",
+        "version": {
+          "map": "blind-midden",
+          "level": "basement",
+          "kind": "edit-marker",
+          "target_id": "community-2245",
+          "payload": {
+            "from": {
+              "x": 2096,
+              "y": 2902,
+              "name": "Overseer Midgera",
+              "note": "Con'd below my level at 19, presumed 15? since everything else is around that level. Unsure of which was the placeholder, but the named was in the back-left corner of the room.\n\nDropped a neat belt, AC:3 ; STA:+2 ; WIS: +1 ; HP: +15 ; Belt of the Burning Bookkeeper.",
+              "wiki": "https://monstersandmemories.wiki/npcs/overseer-midgera",
+              "level": "basement",
+              "ambush": false,
+              "category": "Named mob"
+            },
+            "name": "Overseer Midgera",
+            "wiki": "https://monstersandmemories.wiki/npcs/overseer-midgera",
+            "wikiId": "npc-overseer-midgera"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2795,
+        "payloadHash": "886fdf6e84bc1cde1b65fe09b05b21b7b7f003aebb88db344e57450e93f437ac",
+        "updatedAt": "2026-12-16T12:59:22.638626+00:00",
+        "version": {
+          "map": "faelindral",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "maggot-npc-09",
+          "payload": {
+            "from": {
+              "x": 1328,
+              "y": 2501,
+              "name": "Lorinthal Skybranch",
+              "note": "For Bard Starter quest",
+              "category": "Quest NPC",
+              "approximate": true
+            },
+            "name": "Lorinthal Skybranch",
+            "wiki": "https://monstersandmemories.wiki/npcs/lorinthal-skybranch",
+            "wikiId": "npc-lorinthal-skybranch"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2796,
+        "payloadHash": "a9278f21d26fab74c46489a50fcf4340dfb7166f8938cfa9215dccbf2507ba92",
+        "updatedAt": "2026-12-16T12:59:22.638679+00:00",
+        "version": {
+          "map": "faelindral",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1114",
+          "payload": {
+            "from": {
+              "x": 1320,
+              "y": 747,
+              "name": "Lilac Latespring",
+              "note": "part of the Glinting Hollow key quest",
+              "category": "Quest NPC"
+            },
+            "name": "Lilac Latespring",
+            "wiki": "https://monstersandmemories.wiki/npcs/lilac-latespring",
+            "wikiId": "npc-lilac-latespring"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2797,
+        "payloadHash": "f589bd3dee69efb21a62bf39a4febc3493cca1f7d7c38b230887eeaab2fe3402",
+        "updatedAt": "2026-12-16T12:59:22.638743+00:00",
+        "version": {
+          "map": "faelindral",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1141",
+          "payload": {
+            "from": {
+              "x": 1851,
+              "y": 1555,
+              "name": "Listener Maplebloom",
+              "note": "part of Bard starter quest",
+              "category": "Quest NPC"
+            },
+            "name": "Listener Maplebloom",
+            "wiki": "https://monstersandmemories.wiki/npcs/listener-maplebloom",
+            "wikiId": "npc-listener-maplebloom"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2798,
+        "payloadHash": "c75cdeadc0d8eb3d4e96bda94e7de7524efbad21c438b14a06d36568c95f77d7",
+        "updatedAt": "2026-12-16T12:59:22.638807+00:00",
+        "version": {
+          "map": "faelindral",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1638",
+          "payload": {
+            "from": {
+              "x": 1846,
+              "y": 1061,
+              "name": "Burch Windbreeze",
+              "note": "",
+              "category": "Notable NPC"
+            },
+            "name": "Burch Windbreeze",
+            "wiki": "https://monstersandmemories.wiki/npcs/burch-windbreeze",
+            "wikiId": "npc-burch-windbreeze"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2799,
+        "payloadHash": "27f858e5b4b73ee082bea581575b3c33366d5e61ed71826dd63584cce5696cb9",
+        "updatedAt": "2026-12-16T12:59:22.638861+00:00",
+        "version": {
+          "map": "evershade-weald",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-905",
+          "payload": {
+            "from": {
+              "x": 2576,
+              "y": 1978,
+              "name": "Wyrdguard Mithrilvine",
+              "note": "part of Bard starter quest",
+              "category": "Quest NPC"
+            },
+            "name": "Wyrdguard Mithrilvine",
+            "wiki": "https://monstersandmemories.wiki/npcs/wyrdguard-mithrilvine",
+            "wikiId": "npc-wyrdguard-mithrilvine"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2800,
+        "payloadHash": "9d5ff418cfbe97b00d9eb88ee2c45e75c1899019b7c0e174a369c34e1388001b",
+        "updatedAt": "2026-12-16T12:59:22.63892+00:00",
+        "version": {
+          "map": "evershade-weald",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1027",
+          "payload": {
+            "from": {
+              "x": 1803,
+              "y": 2517,
+              "name": "Solitary Londrin",
+              "note": "Talk to him at Level 1 to activate Solo ruleset.",
+              "category": "Notable NPC"
+            },
+            "name": "Solitary Londrin",
+            "wiki": "https://monstersandmemories.wiki/npcs/solitary-londrin",
+            "wikiId": "npc-solitary-londrin"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2801,
+        "payloadHash": "742597e400793add51dec7f1e59b5de4a381ab450614e26c610885ac34714020",
+        "updatedAt": "2026-12-16T12:59:22.638973+00:00",
+        "version": {
+          "map": "evershade-weald",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1029",
+          "payload": {
+            "from": {
+              "x": 1829,
+              "y": 2509,
+              "name": "Magnificent Yelmyarr",
+              "note": "Talk to him at Level 1 to activate the hardcore ruleset.",
+              "category": "Notable NPC"
+            },
+            "name": "Magnificent Yelmyarr",
+            "wiki": "https://monstersandmemories.wiki/npcs/magnificent-yelmyarr",
+            "wikiId": "npc-magnificent-yelmyarr"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2802,
+        "payloadHash": "730de195721ed72c3f171fa717b238abd6974f653b5eb04788d26a7aa9599141",
+        "updatedAt": "2026-12-16T12:59:22.639039+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-754",
+          "payload": {
+            "from": {
+              "x": 4496,
+              "y": 2425,
+              "name": "An ashira packleader",
+              "note": "6 Min spawntimer",
+              "levels": [
+                22,
+                22
+              ],
+              "category": "Named mob"
+            },
+            "name": "An ashira packleader",
+            "wiki": "https://monstersandmemories.wiki/npcs/an-ashira-packleader",
+            "wikiId": "npc-an-ashira-packleader"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2803,
+        "payloadHash": "646d50e47cbd4b685738dbd1cb39548ca56cc3ae87d69caaf1a997faa16c2cfb",
+        "updatedAt": "2026-12-16T12:59:22.639099+00:00",
+        "version": {
+          "map": "sungreet-strand",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2284",
+          "payload": {
+            "from": {
+              "x": 4127,
+              "y": 2007,
+              "name": "A slime covered skeleton",
+              "note": "Located in the fissure on the far northeast side of SGS.",
+              "category": "Notable NPC"
+            },
+            "name": "A slime covered skeleton",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-slime-covered-skeleton",
+            "wikiId": "npc-a-slime-covered-skeleton"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2804,
+        "payloadHash": "5b41f3b6899e17cf822444f26189f93f685a1146a0206998cc9ad6a975a38387",
+        "updatedAt": "2026-12-16T12:59:22.639158+00:00",
+        "version": {
+          "map": "shaded-dunes",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "npc-2",
+          "payload": {
+            "from": {
+              "x": 2801,
+              "y": 2414,
+              "name": "Nimasu",
+              "note": "",
+              "minZoom": 3,
+              "category": "Notable NPC",
+              "approximate": true
+            },
+            "name": "Nimasu",
+            "wiki": "https://monstersandmemories.wiki/npcs/nimasu",
+            "wikiId": "npc-nimasu"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2805,
+        "payloadHash": "ed802972e5ef0714595d8456199d07e28065b6e1b2763ba210f8955930cd930b",
+        "updatedAt": "2026-12-16T12:59:22.639211+00:00",
+        "version": {
+          "map": "shaded-dunes",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1243",
+          "payload": {
+            "from": {
+              "x": 1970,
+              "y": 2520,
+              "name": "Leket the Unchosen",
+              "note": "",
+              "ambush": false,
+              "levels": [
+                12,
+                12
+              ],
+              "category": "Named mob"
+            },
+            "name": "Leket the Unchosen",
+            "wiki": "https://monstersandmemories.wiki/npcs/leket-the-unchosen",
+            "wikiId": "npc-leket-the-unchosen"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2806,
+        "payloadHash": "27a648e5d61c69cdccb63faf3044aff078bf7eabcfbd29851697a92be310430c",
+        "updatedAt": "2026-12-16T12:59:22.639262+00:00",
+        "version": {
+          "map": "glass-flats",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1842",
+          "payload": {
+            "from": {
+              "x": 8858,
+              "y": 6818,
+              "name": "Anlisia Silvereye",
+              "note": "Part of the \"Joining the Red Mantle\" questline.\nAsk's to search 4 spots marked by coloured flagpoles around the fallen structure north. Must be in a specific order.",
+              "category": "Quest NPC"
+            },
+            "name": "Anlisia Silvereye",
+            "wiki": "https://monstersandmemories.wiki/npcs/anlisia-silvereye",
+            "wikiId": "npc-anlisia-silvereye"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2807,
+        "payloadHash": "896034c6c54a15d50c0964f64b5e62c3fd5b745dc355eddd5d8a99a571c41c11",
+        "updatedAt": "2026-12-16T12:59:22.639331+00:00",
+        "version": {
+          "map": "glass-flats",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2303",
+          "payload": {
+            "from": {
+              "x": 3917,
+              "y": 5135,
+              "name": "Porbin o' the Patch",
+              "note": "",
+              "ambush": false,
+              "category": "Named mob"
+            },
+            "name": "Porbin o' the Patch",
+            "wiki": "https://monstersandmemories.wiki/npcs/porbin-o-the-patch",
+            "wikiId": "npc-porbin-o-the-patch"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2808,
+        "payloadHash": "d8afa82cd760b8fb7125deb32da62647f994a2bc481b6aafcfc38c8723f9b417",
+        "updatedAt": "2026-12-16T12:59:22.6394+00:00",
+        "version": {
+          "map": "great-cavern-sea",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1311",
+          "payload": {
+            "from": {
+              "x": 5571,
+              "y": 6613,
+              "name": "a port outfitter",
+              "note": "",
+              "sells": null,
+              "vendor": "Adventuring supplies",
+              "category": "Vendor"
+            },
+            "name": "a port outfitter",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-port-outfitter",
+            "wikiId": "npc-a-port-outfitter"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2809,
+        "payloadHash": "68ff19a23df15f9133ed248bfd879486f075d0b21a3415dd8ca6455675bd7619",
+        "updatedAt": "2026-12-16T12:59:22.639472+00:00",
+        "version": {
+          "map": "keepers-bight",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-482",
+          "payload": {
+            "from": {
+              "x": 2114,
+              "y": 4295,
+              "name": "Sacristan Lorik",
+              "note": "Sells Ritual Oil (1gp 23sp)",
+              "sells": null,
+              "vendor": null,
+              "category": "Vendor"
+            },
+            "name": "Sacristan Lorik",
+            "wiki": "https://monstersandmemories.wiki/npcs/sacristan-lorik",
+            "wikiId": "npc-sacristan-lorik"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2810,
+        "payloadHash": "f72f340397cf5c345c4c55439091fc0f54160c9318bb02297e5cd702d1e71a4c",
+        "updatedAt": "2026-12-16T12:59:22.639535+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2174",
+          "payload": {
+            "from": {
+              "x": 1351,
+              "y": 5301,
+              "name": "Waterseeder Ohmvuun",
+              "note": "When hailed in common: \"Not Sorted yet, that one.\"",
+              "color": "#b5861f",
+              "category": "Notable NPC"
+            },
+            "name": "Waterseeder Ohmvuun",
+            "wiki": "https://monstersandmemories.wiki/npcs/waterseeder-ohmvuun",
+            "wikiId": "npc-waterseeder-ohmvuun"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2811,
+        "payloadHash": "7b6aebc5252e3d055215dd2b87614ac250bb65d0176d213cbdddbd9aa32ad7f4",
+        "updatedAt": "2026-12-16T12:59:22.639597+00:00",
+        "version": {
+          "map": "caves-of-irem",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2175",
+          "payload": {
+            "from": {
+              "x": 1364,
+              "y": 5347,
+              "name": "Culler of Sporelings",
+              "note": "When hailed in common: : \"New on the ground. Gills, in the rows.:\"",
+              "category": "Notable NPC"
+            },
+            "name": "Culler of Sporelings",
+            "wiki": "https://monstersandmemories.wiki/npcs/culler-of-sporelings",
+            "wikiId": "npc-culler-of-sporelings"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2812,
+        "payloadHash": "fca5abac5951fef31565992cc9e2359284dc3fc4cb9a3ab35d79b8c4cc76f9d3",
+        "updatedAt": "2026-12-16T12:59:22.639715+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "zaedin-appraiser",
+          "payload": {
+            "from": {
+              "x": 1598,
+              "y": 7150,
+              "name": "a Silver Ledger appraiser",
+              "note": "Behind a locked gate at Zaedin’s Landing. On a ledge on the north east side of island, accessed through the tunnels under the lighthouse.",
+              "minZoom": 3,
+              "category": "Notable NPC",
+              "approximate": false
+            },
+            "name": "a Silver Ledger appraiser",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-silver-ledger-appraiser",
+            "wikiId": "npc-a-silver-ledger-appraiser"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2813,
+        "payloadHash": "e7d7a800e1c34ffc9a7e549be11fd464b765c7e4ff4df7adabdda4e08f620edf",
+        "updatedAt": "2026-12-16T12:59:22.639778+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "barkeep-glior",
+          "payload": {
+            "from": {
+              "x": 3634,
+              "y": 13230,
+              "name": "Barkeep Glior",
+              "note": "Pirate Island: merchant and quest giver (“Ghost Haul”, “Crates for Zahara”).\nReturning the \"Coded Note\" provides 1silver, and Cossa's Crew and Cossa Pirates faction.",
+              "minZoom": 3,
+              "category": "Quest NPC",
+              "approximate": false
+            },
+            "name": "Barkeep Glior",
+            "wiki": "https://monstersandmemories.wiki/npcs/barkeep-glior",
+            "wikiId": "npc-barkeep-glior"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2814,
+        "payloadHash": "7e64fc119bfa8c0e90ddefa94ce2db6c292c8c3d82896b256c8be831b50cff45",
+        "updatedAt": "2026-12-16T12:59:22.639842+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "brother-luka",
+          "payload": {
+            "from": {
+              "x": 3179,
+              "y": 11026,
+              "name": "Brother Luka",
+              "note": "Werejackal Island: “Pelts for the Festival” (30+).",
+              "minZoom": 3,
+              "category": "Quest NPC",
+              "approximate": false
+            },
+            "name": "Brother Luka",
+            "wiki": "https://monstersandmemories.wiki/npcs/brother-luka",
+            "wikiId": "npc-brother-luka"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2815,
+        "payloadHash": "b89935a5ef081f7d94b7ee45a631a0a1b2a9bf82d53348c805f01c2600a37d08",
+        "updatedAt": "2026-12-16T12:59:22.639907+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "realtor-wafai",
+          "payload": {
+            "from": {
+              "x": 4380,
+              "y": 10380,
+              "name": "Realtor Wafai",
+              "note": "Player Island: sells housing; a realtor nearby sells housing keys.",
+              "sells": null,
+              "vendor": null,
+              "minZoom": 3,
+              "category": "Vendor",
+              "approximate": true
+            },
+            "name": "Realtor Wafai",
+            "wiki": "https://monstersandmemories.wiki/npcs/realtor-wafai",
+            "wikiId": "npc-realtor-wafai"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2816,
+        "payloadHash": "d28e96743e7f71f1f800de6ccd1e9f9426adf273740d3c1803be1c8857fc79f5",
+        "updatedAt": "2026-12-16T12:59:22.639972+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2413",
+          "payload": {
+            "from": {
+              "x": 2594,
+              "y": 3182,
+              "name": "Finnel Tidehook",
+              "note": "",
+              "ambush": false,
+              "levels": [
+                32,
+                32
+              ],
+              "category": "Named mob"
+            },
+            "name": "Finnel Tidehook",
+            "wiki": "https://monstersandmemories.wiki/npcs/finnel-tidehook",
+            "wikiId": "npc-finnel-tidehook"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2817,
+        "payloadHash": "a1a26dd8e81b504cab0834885529f90901d9d1012b1eda1ed9f95aa129484e69",
+        "updatedAt": "2026-12-16T12:59:22.640028+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-779",
+          "payload": {
+            "from": {
+              "x": 934,
+              "y": 1602,
+              "name": "a priest of Relle",
+              "note": "",
+              "category": "Notable NPC"
+            },
+            "name": "a priest of Relle",
+            "wiki": "https://monstersandmemories.wiki/npcs/a-priest-of-relle",
+            "wikiId": "npc-a-priest-of-relle"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2818,
+        "payloadHash": "6324a5910b610c5393dd982dd50df2b360e3aa6b842821373778fe22d3a94d4d",
+        "updatedAt": "2026-12-16T12:59:22.640079+00:00",
+        "version": {
+          "map": "night-harbor",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-1010",
+          "payload": {
+            "from": {
+              "x": 1760,
+              "y": 1730,
+              "name": "an opportunistic adventurer",
+              "note": "NPC for Corpse recovery",
+              "category": "Notable NPC"
+            },
+            "name": "an opportunistic adventurer",
+            "wiki": "https://monstersandmemories.wiki/npcs/an-opportunistic-adventurer",
+            "wikiId": "npc-an-opportunistic-adventurer"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2819,
+        "payloadHash": "9177348825fd54e6df74e3887c0d322d5c0aa9e44d591090ffbb4da10b23561b",
+        "updatedAt": "2026-12-16T12:59:22.665639+00:00",
+        "version": {
+          "map": "evershade-weald",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2376",
+          "payload": {
+            "from": {
+              "x": 3356,
+              "y": 3496,
+              "name": "Druid Starter Quest (Faelindral)",
+              "note": "This is the ramp to the cliff road, which leads to the upper level. From there, head north to the moss archway to place the lodestone.",
+              "category": "Quest"
+            },
+            "name": "Druid Starter Quest (Faelindral)",
+            "wiki": "https://monstersandmemories.wiki/quests/druid-starter-quest-faelindral"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2820,
+        "payloadHash": "6e3328f6ba5e2be7f2632d6c1282a9b9f4c0af8901e4da4837e2585fa28fb17d",
+        "updatedAt": "2026-12-16T12:59:22.653815+00:00",
+        "version": {
+          "map": "ail-vorith",
+          "level": "city",
+          "kind": "edit-marker",
+          "target_id": "community-2631",
+          "payload": {
+            "from": {
+              "name": "Valias the Fallen",
+              "note": "Level 50 enchanter.\n\nDrops: Polished Stud (+4 STA, +3 CHA, +15 Save Disease), common. Ancestral Chain Shins (40 AC, +7 WIS, +35 mana), uncommon. Gladiator Great Helm (47 AC, +5 STR, +5 DEX, +2 INT), rare."
+            },
+            "name": "Valias the Fallen",
+            "note": "Level 50 enchanter. The placeholder is the middle of the three mobs next to the fire.\n\nDrops: Polished Stud (+4 STA, +3 CHA, +15 Save Disease), common. Ancestral Chain Shins (40 AC, +7 WIS, +35 mana), uncommon. Gladiator Great Helm (47 AC, +5 STR, +5 DEX, +2 INT), rare."
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2821,
+        "payloadHash": "bd0b8e218e62a81b66f0f0b17ed4f5258b695169ff3259419dadf3b6dfeac7bc",
+        "updatedAt": "2026-12-16T12:59:22.654635+00:00",
+        "version": {
+          "map": "shallow-shoals",
+          "level": null,
+          "kind": "edit-marker",
+          "target_id": "community-2657",
+          "payload": {
+            "from": {
+              "x": 2824,
+              "y": 10073,
+              "name": "Rowan",
+              "note": "dwarf BM npc",
+              "category": "Notable NPC"
+            },
+            "name": "Rowan",
+            "note": "Dwarf.\n\n\"Rowan makes a horrible gurgling sound as his breathing becomes shallower.\""
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2822,
+        "payloadHash": "497bc56e9c95b0a91d99ac880176587df3a11ba715521bc58c59d3048d9b5f8b",
+        "updatedAt": "2026-12-16T12:59:22.666211+00:00",
+        "version": {
+          "map": "ashenhold",
+          "level": "outside",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 1339,
+            "y": 1555,
+            "name": "Exodus/Evac",
+            "note": "using exodus/evac sends you here",
+            "level": "outside",
+            "category": "Respawn point"
+          },
+          "credit": true
+        }
+      },
+      {
+        "id": 2823,
+        "payloadHash": "ddc3c152d21c268d9f77944a25f2f7e3de06c14abbc386cff6504b7d74afc3c6",
+        "updatedAt": "2026-12-16T12:59:22.654714+00:00",
+        "version": {
+          "map": "underdocks",
+          "level": "lower",
+          "kind": "new-marker",
+          "target_id": null,
+          "payload": {
+            "x": 3779,
+            "y": 4573,
+            "name": "Krelvin Faredeil",
+            "note": "Inside Faredeil's Finest on the third level, across from the guild registry.",
+            "wiki": "https://monstersandmemories.wiki/npcs/krelvin-faredeil",
+            "level": "lower",
+            "bounty": "npc-krelvin-faredeil",
+            "vendor": "Shady merchant",
+            "wikiId": "npc-krelvin-faredeil",
+            "category": "Vendor"
+          },
+          "credit": true
         }
       }
     ]

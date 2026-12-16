@@ -10,5 +10,55 @@
       "name": "ocombe",
       "what": "moved"
     }
+  ],
+  "marker:community-2684": [
+    {
+      "name": "arcull",
+      "what": "added"
+    },
+    {
+      "name": "roostah",
+      "what": "edited"
+    }
+  ],
+  "marker:community-2685": [
+    {
+      "name": "arcull",
+      "what": "added"
+    }
+  ],
+  "marker:community-2686": [
+    {
+      "name": null,
+      "what": "added"
+    },
+    {
+      "name": "roostah",
+      "what": "edited"
+    }
+  ],
+  "marker:community-2724": [
+    {
+      "name": "roostah",
+      "what": "added"
+    }
+  ],
+  "marker:community-2727": [
+    {
+      "name": "roostah",
+      "what": "added"
+    }
+  ],
+  "marker:community-2730": [
+    {
+      "name": "roostah",
+      "what": "added"
+    }
+  ],
+  "marker:community-2822": [
+    {
+      "name": "mogbert",
+      "what": "added"
+    }
   ]
 }

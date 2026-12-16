@@ -913,6 +913,10 @@
     {
       "name": "seldrath",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-780": [
@@ -1291,6 +1295,10 @@
     {
       "name": ".anduri",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-1011": [
@@ -1511,6 +1519,10 @@
     {
       "name": "mogbert",
       "what": "added"
+    },
+    {
+      "name": "mogbert",
+      "what": "removed"
     }
   ],
   "marker:community-1535": [

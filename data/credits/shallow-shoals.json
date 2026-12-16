@@ -199,6 +199,10 @@
     {
       "name": "nicny86",
       "what": "moved"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "label:boat-zaedins-landing": [
@@ -333,6 +337,10 @@
     {
       "name": null,
       "what": "edited"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2119": [
@@ -411,6 +419,10 @@
     {
       "name": "_hericium_",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2414": [
@@ -461,6 +473,10 @@
     {
       "name": "j_rook_75",
       "what": "moved"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2636": [
@@ -473,6 +489,10 @@
     {
       "name": "darkhayn",
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:community-2674": [
@@ -485,6 +505,34 @@
     {
       "name": null,
       "what": "added"
+    }
+  ],
+  "marker:werejackal-named": [
+    {
+      "name": "velnox",
+      "what": "moved"
+    },
+    {
+      "name": "velnox",
+      "what": "edited"
+    }
+  ],
+  "marker:community-2692": [
+    {
+      "name": "holzweg",
+      "what": "added"
+    }
+  ],
+  "marker:community-2729": [
+    {
+      "name": "roostah",
+      "what": "added"
+    }
+  ],
+  "marker:realtor-wafai": [
+    {
+      "name": null,
+      "what": "edited"
     }
   ]
 }

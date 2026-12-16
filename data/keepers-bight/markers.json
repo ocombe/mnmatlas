@@ -610,7 +610,9 @@
   "category": "Vendor",
   "note": "Sells Ritual Oil (1gp 23sp)",
   "x": 2114,
-  "y": 4295
+  "y": 4295,
+  "wiki": "https://monstersandmemories.wiki/npcs/sacristan-lorik",
+  "wikiId": "npc-sacristan-lorik"
  },
  {
   "id": "community-742",
@@ -1233,5 +1235,14 @@
     ]
    ]
   }
+ },
+ {
+  "id": "community-2682",
+  "community": true,
+  "name": "Secret Path",
+  "note": "Unmarked path up the cliff safe for Deep Elves to get to the river",
+  "x": 1722,
+  "y": 4237,
+  "category": "Secret"
  }
 ]

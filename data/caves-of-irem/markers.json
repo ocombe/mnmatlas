@@ -193,8 +193,8 @@
     "name": "Vizier Zarakh",
     "category": "Named mob",
     "note": "yellow to 38",
-    "x": 1124,
-    "y": 4272,
+    "x": 971,
+    "y": 3906,
     "levels": [
       40,
       40
@@ -1367,7 +1367,9 @@
     "x": 1351,
     "y": 5301,
     "category": "Notable NPC",
-    "color": "#b5861f"
+    "color": "#b5861f",
+    "wiki": "https://monstersandmemories.wiki/npcs/waterseeder-ohmvuun",
+    "wikiId": "npc-waterseeder-ohmvuun"
   },
   {
     "id": "community-2175",
@@ -1376,7 +1378,9 @@
     "note": "When hailed in common: : \"New on the ground. Gills, in the rows.:\"",
     "x": 1364,
     "y": 5347,
-    "category": "Notable NPC"
+    "category": "Notable NPC",
+    "wiki": "https://monstersandmemories.wiki/npcs/culler-of-sporelings",
+    "wikiId": "npc-culler-of-sporelings"
   },
   {
     "id": "community-2176",

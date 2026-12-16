@@ -93,6 +93,10 @@
     {
       "name": null,
       "what": "added"
+    },
+    {
+      "name": null,
+      "what": "edited"
     }
   ],
   "marker:lumberjacks-brother-juro": [
@@ -426,6 +430,12 @@
   "label:community-2572": [
     {
       "name": "geaeren",
+      "what": "added"
+    }
+  ],
+  "marker:community-2682": [
+    {
+      "name": "packatk",
       "what": "added"
     }
   ]

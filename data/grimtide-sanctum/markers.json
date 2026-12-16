@@ -227,5 +227,18 @@
     "category": "Notable NPC",
     "wiki": "https://monstersandmemories.wiki/npcs/venomfang",
     "wikiId": "npc-venomfang"
+  },
+  {
+    "id": "community-2689",
+    "community": true,
+    "name": "Ghostodon",
+    "note": "A giant ghost shark. There are Sacrifice adds which if consumed by Ghostodon give a feeding frenzy buff which increases attack speed and physical damage. There is also a chance for a Spectral Shark add.",
+    "x": 2967,
+    "y": 4489,
+    "level": "floor-3",
+    "category": "Named mob",
+    "wiki": "https://monstersandmemories.wiki/npcs/ghostodon",
+    "wikiId": "npc-ghostodon",
+    "ambush": false
   }
 ]

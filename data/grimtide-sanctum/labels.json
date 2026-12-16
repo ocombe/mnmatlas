@@ -139,8 +139,8 @@
       "id": "to-shallow-shoals",
       "name": "to Shallow Shoals",
       "level": "floor-1",
-      "x": 690,
-      "y": 2210,
+      "x": 1467,
+      "y": 2729,
       "kind": "exit",
       "priority": 95,
       "minZoom": 1.5,
@@ -149,7 +149,8 @@
       "toMap": "shallow-shoals",
       "toPlace": "to-grimtide-sanctum",
       "approximate": true,
-      "note": ""
+      "note": "",
+      "community": true
     }
   ],
   "trainers": []

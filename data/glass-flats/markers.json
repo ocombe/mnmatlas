@@ -611,7 +611,9 @@
   "note": "Part of the \"Joining the Red Mantle\" questline.\nAsk's to search 4 spots marked by coloured flagpoles around the fallen structure north. Must be in a specific order.",
   "x": 8858,
   "y": 6818,
-  "category": "Quest NPC"
+  "category": "Quest NPC",
+  "wiki": "https://monstersandmemories.wiki/npcs/anlisia-silvereye",
+  "wikiId": "npc-anlisia-silvereye"
  },
  {
   "id": "community-1914",
@@ -709,7 +711,9 @@
   "x": 3917,
   "y": 5135,
   "category": "Named mob",
-  "ambush": false
+  "ambush": false,
+  "wiki": "https://monstersandmemories.wiki/npcs/porbin-o-the-patch",
+  "wikiId": "npc-porbin-o-the-patch"
  },
  {
   "id": "community-2387",
@@ -755,5 +759,14 @@
   "wiki": "https://monstersandmemories.wiki/npcs/esaneq",
   "wikiId": "npc-esaneq",
   "ambush": false
+ },
+ {
+  "id": "community-2677",
+  "community": true,
+  "name": "Wizard Exodus",
+  "note": "Wizard exodus spell takes you here.",
+  "x": 7409,
+  "y": 7326,
+  "category": "Respawn point"
  }
 ]

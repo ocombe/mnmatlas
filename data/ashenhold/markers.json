@@ -24,5 +24,93 @@
   "toLevel": "outside",
   "toMarker": "tower-ladder-down",
   "direction": "up"
+ },
+ {
+  "id": "community-2684",
+  "community": true,
+  "name": "Nirina Varros",
+  "note": "In front of the cart at the back wall, behind the bonfire. Several placeholder types, including a Sangrel bloodraiser.",
+  "x": 1592,
+  "y": 972,
+  "level": "tunnels",
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/nirina-varros",
+  "wikiId": "npc-nirina-varros",
+  "ambush": false
+ },
+ {
+  "id": "community-2685",
+  "community": true,
+  "name": "Eyzin the Favored",
+  "note": "At the top of the tower.",
+  "x": 1676,
+  "y": 3545,
+  "level": "outside",
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/eyzin-the-favored",
+  "wikiId": "npc-eyzin-the-favored",
+  "ambush": false
+ },
+ {
+  "id": "community-2686",
+  "community": true,
+  "name": "Violet Bloodember",
+  "note": "Pack of four, at the elven spire bonfire. Another player found her south-west of the Central Tower.",
+  "x": 1898,
+  "y": 2909,
+  "level": "outside",
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/violet-bloodember",
+  "wikiId": "npc-violet-bloodember-ashenhold",
+  "ambush": false,
+  "levels": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "community-2724",
+  "community": true,
+  "name": "A Sangrel Warlock",
+  "note": "Third tunnel room. The placeholder is a Sangrel bloodraiser.",
+  "x": 882,
+  "y": 705,
+  "level": "tunnels",
+  "category": "Named mob",
+  "wiki": "https://monstersandmemories.wiki/npcs/a-sangrel-warlock",
+  "wikiId": "npc-a-sangrel-warlock",
+  "ambush": false
+ },
+ {
+  "id": "community-2727",
+  "community": true,
+  "name": "Ladder - up to the tower loft",
+  "note": "The loft has a lockbox and Eyzin the Favored.",
+  "x": 1682,
+  "y": 3524,
+  "level": "outside",
+  "category": "Ladder",
+  "travel": "Ladder",
+  "direction": "up"
+ },
+ {
+  "id": "community-2730",
+  "community": true,
+  "name": "Crate with Stolen Goods",
+  "note": "/take goods to loot the Stolen Goods. A locked elven box stands nearby; no known use yet.",
+  "x": 1600,
+  "y": 916,
+  "level": "tunnels",
+  "category": "Secret"
+ },
+ {
+  "id": "community-2822",
+  "community": true,
+  "name": "Exodus/Evac",
+  "note": "using exodus/evac sends you here",
+  "x": 1339,
+  "y": 1555,
+  "level": "outside",
+  "category": "Respawn point"
  }
 ]
