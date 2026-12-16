@@ -209,7 +209,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-3",
-    "direction": "down"
+    "direction": "down",
+    "toMarker": "community-2704"
   },
   {
     "id": "community-2045",
@@ -687,7 +688,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-4",
-    "direction": "up"
+    "direction": "up",
+    "toMarker": "community-2701"
   },
   {
     "id": "community-2701",
@@ -700,7 +702,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-5",
-    "direction": "down"
+    "direction": "down",
+    "toMarker": "community-2700"
   },
   {
     "id": "community-2702",
@@ -713,7 +716,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-3",
-    "direction": "up"
+    "direction": "up",
+    "toMarker": "community-2703"
   },
   {
     "id": "community-2703",
@@ -726,7 +730,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-4",
-    "direction": "down"
+    "direction": "down",
+    "toMarker": "community-2702"
   },
   {
     "id": "community-2704",
@@ -753,7 +758,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-4",
-    "direction": "down"
+    "direction": "down",
+    "toMarker": "community-2706"
   },
   {
     "id": "community-2706",
@@ -766,7 +772,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-3",
-    "direction": "up"
+    "direction": "up",
+    "toMarker": "community-2705"
   },
   {
     "id": "community-2709",
@@ -779,7 +786,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-4",
-    "direction": "up"
+    "direction": "up",
+    "toMarker": "community-2710"
   },
   {
     "id": "community-2710",
@@ -792,7 +800,8 @@
     "category": "Stairs",
     "travel": "Stairs",
     "toLevel": "level-5",
-    "direction": "down"
+    "direction": "down",
+    "toMarker": "community-2709"
   },
   {
     "id": "community-2711",
@@ -815,7 +824,8 @@
     "category": "Ladder",
     "travel": "Ladder",
     "toLevel": "level-3",
-    "direction": "up"
+    "direction": "up",
+    "toMarker": "community-2713"
   },
   {
     "id": "community-2713",
@@ -828,7 +838,8 @@
     "category": "Ladder",
     "travel": "Ladder",
     "toLevel": "level-5",
-    "direction": "down"
+    "direction": "down",
+    "toMarker": "community-2712"
   },
   {
     "id": "community-2714",
@@ -881,7 +892,8 @@
     "category": "Passage",
     "toLevel": "level-4",
     "way": "Tunnel",
-    "oneWay": false
+    "oneWay": false,
+    "toMarker": "community-2718"
   },
   {
     "id": "community-2718",
@@ -894,7 +906,8 @@
     "category": "Passage",
     "toLevel": "level-5",
     "way": "Tunnel",
-    "oneWay": false
+    "oneWay": false,
+    "toMarker": "community-2717"
   },
   {
     "id": "community-2721",

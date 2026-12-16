@@ -1,101 +1,5 @@
 [
   {
-    "at": "2026-10-27T21:20:57.051Z",
-    "rows": [
-      {
-        "id": 1593,
-        "payloadHash": "ce16f14357619e62bf908abecc12e8c5830e9501e3b8a4839799b9f6a1421207",
-        "updatedAt": "2026-10-27T21:04:13.843425+00:00",
-        "version": {
-          "map": "night-harbor",
-          "level": null,
-          "kind": "new-marker",
-          "target_id": null,
-          "payload": {
-            "x": 1592,
-            "y": 2032,
-            "fish": [
-              {
-                "name": "Soggy Marble Rye",
-                "wiki": "https://monstersandmemories.wiki/items/soggy-marble-rye",
-                "wikiId": "item-soggy-marble-rye"
-              },
-              {
-                "name": "Whitefish",
-                "wiki": "https://monstersandmemories.wiki/items/whitefish",
-                "wikiId": "item-whitefish"
-              },
-              {
-                "name": "Grouper",
-                "wiki": "https://monstersandmemories.wiki/items/grouper",
-                "wikiId": "item-grouper"
-              },
-              {
-                "name": "Basa",
-                "wiki": "https://monstersandmemories.wiki/items/basa",
-                "wikiId": "item-basa"
-              }
-            ],
-            "name": "Fishing",
-            "note": "",
-            "category": "Fishing spot"
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1597,
-        "payloadHash": "8a2d10e1d777e59658ebeefbde47bdf63fa0a890bbc2e4f6537c4f83fca7b0d1",
-        "updatedAt": "2026-10-27T20:59:15.851675+00:00",
-        "version": {
-          "map": "great-cavern-sea",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "community-1307",
-          "payload": {
-            "from": {
-              "name": "Ruin Bats",
-              "note": "Red con to Lvl 19",
-              "levels": null
-            },
-            "name": "Ruin Bats",
-            "note": "dark blue to 47",
-            "levels": [
-              42,
-              45
-            ]
-          },
-          "credit": false
-        }
-      },
-      {
-        "id": 1598,
-        "payloadHash": "d39c04f64aeb09a9115c4b1c5a6a02e7d55eefea660544c742de69f9782d3546",
-        "updatedAt": "2026-10-27T21:03:54.313234+00:00",
-        "version": {
-          "map": "great-cavern-sea",
-          "level": null,
-          "kind": "edit-marker",
-          "target_id": "community-1308",
-          "payload": {
-            "from": {
-              "name": "Drowned Sentries",
-              "note": "Undead, red con to Lvl 19",
-              "levels": null
-            },
-            "name": "Drowned Sentries",
-            "note": "Undead, dark blue con to 47",
-            "levels": [
-              42,
-              45
-            ]
-          },
-          "credit": false
-        }
-      }
-    ]
-  },
-  {
     "at": "2026-10-28T07:25:24.727Z",
     "rows": [
       {
@@ -24695,6 +24599,258 @@
             "category": "Vendor"
           },
           "credit": true
+        }
+      }
+    ]
+  },
+  {
+    "at": "2026-12-16T18:32:37.480Z",
+    "rows": [
+      {
+        "id": 2825,
+        "payloadHash": "f1cbb2ea1faa1685a35052e1dab646788de439a083f7bded5886777686cfba85",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "edit-marker",
+          "target_id": "community-2700",
+          "payload": {
+            "from": {
+              "name": "Stairs up to floor -2"
+            },
+            "name": "Stairs up to floor -2",
+            "toMarker": "community-2701"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2826,
+        "payloadHash": "654dcdedda9dd9b12fad487050086194207183c6a25d8fbf7b3a4a7dc44f7faa",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "edit-marker",
+          "target_id": "community-2701",
+          "payload": {
+            "from": {
+              "name": "Stairs down to floor -3"
+            },
+            "name": "Stairs down to floor -3",
+            "toMarker": "community-2700"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2827,
+        "payloadHash": "9052589ee148037b3fdf6d124b0e769abb034a8679fd1727394a518fca09995e",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "edit-marker",
+          "target_id": "community-2702",
+          "payload": {
+            "from": {
+              "name": "Stairs up to floor -1"
+            },
+            "name": "Stairs up to floor -1",
+            "toMarker": "community-2703"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2828,
+        "payloadHash": "e9aa5d28a84e4cfc6c27b548495fd21773872b15e15c739afeabecac0b8f6dfe",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "edit-marker",
+          "target_id": "community-2703",
+          "payload": {
+            "from": {
+              "name": "Stairs down to floor -2"
+            },
+            "name": "Stairs down to floor -2",
+            "toMarker": "community-2702"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2829,
+        "payloadHash": "2f82f528a168cd76aae22d03ed8a1a9e0e675672933128183a8126f9d8e70775",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "edit-marker",
+          "target_id": "community-2705",
+          "payload": {
+            "from": {
+              "name": "Stairs down to the Kitchen (floor -2)"
+            },
+            "name": "Stairs down to the Kitchen (floor -2)",
+            "toMarker": "community-2706"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2830,
+        "payloadHash": "c0defd12c9ab4a3016886f2ea69e1b64e7e2385c54ec8006abcac7401c400ffc",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "edit-marker",
+          "target_id": "community-2706",
+          "payload": {
+            "from": {
+              "name": "Stairs up to floor -1"
+            },
+            "name": "Stairs up to floor -1",
+            "toMarker": "community-2705"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2831,
+        "payloadHash": "44a11d65865b3dbd15a7da37c7185e62cd7e9e1304bbef85ad17b97b01043f10",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "edit-marker",
+          "target_id": "community-2709",
+          "payload": {
+            "from": {
+              "name": "Stairs up to the Keg room (floor -2)"
+            },
+            "name": "Stairs up to the Keg room (floor -2)",
+            "toMarker": "community-2710"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2832,
+        "payloadHash": "12414340619352a8fea12c38174c0a219ada0b06d1d22f721d9db01bef6a0688",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "edit-marker",
+          "target_id": "community-2710",
+          "payload": {
+            "from": {
+              "name": "Stairs down to floor -3"
+            },
+            "name": "Stairs down to floor -3",
+            "toMarker": "community-2709"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2833,
+        "payloadHash": "d0b9f09e101fd1e835ca3072689b37c448125b044f105b5f9ec1571c93e923bb",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "edit-marker",
+          "target_id": "community-2712",
+          "payload": {
+            "from": {
+              "name": "Root climb - up to floor -1"
+            },
+            "name": "Root climb - up to floor -1",
+            "toMarker": "community-2713"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2834,
+        "payloadHash": "76247c0d9f19931496ade620f98024afec3b6c18d937cd7021375ac5029f0413",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-3",
+          "kind": "edit-marker",
+          "target_id": "community-2713",
+          "payload": {
+            "from": {
+              "name": "Root climb - down to floor -3"
+            },
+            "name": "Root climb - down to floor -3",
+            "toMarker": "community-2712"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2835,
+        "payloadHash": "dcb1456636ce3d98b827a438e30f3b3cbc561f7b5faa2d276b427e0a82d53da3",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-5",
+          "kind": "edit-marker",
+          "target_id": "community-2717",
+          "payload": {
+            "from": {
+              "name": "Passage to floor -2"
+            },
+            "name": "Passage to floor -2",
+            "toMarker": "community-2718"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2836,
+        "payloadHash": "0bab9f430778041dbd285fbe682ced3c847d5bb5c48ad7a7f405b6f5c826e024",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-4",
+          "kind": "edit-marker",
+          "target_id": "community-2718",
+          "payload": {
+            "from": {
+              "name": "Passage to floor -3"
+            },
+            "name": "Passage to floor -3",
+            "toMarker": "community-2717"
+          },
+          "credit": false
+        }
+      },
+      {
+        "id": 2837,
+        "payloadHash": "c163a627716dd3d9cd6fd964ffec468531f70abd50143da3673d315938bc372c",
+        "updatedAt": "2026-12-16T18:14:56.059695+00:00",
+        "version": {
+          "map": "rothold",
+          "level": "level-2",
+          "kind": "edit-marker",
+          "target_id": "community-1937",
+          "payload": {
+            "from": {
+              "name": "Stairwell Down"
+            },
+            "name": "Stairwell Down",
+            "toMarker": "community-2704"
+          },
+          "credit": false
         }
       }
     ]
